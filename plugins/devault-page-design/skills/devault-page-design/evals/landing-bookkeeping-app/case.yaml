@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: landing-bookkeeping-app
+expected_outcome: |
+  One self-contained HTML page for Tallyhand that a freelancer would take for the work of a designer: a first screen that says what the product is and offers the free trial, sections that follow from what a bookkeeping buyer needs to know, and a close that repeats the one action. It states only what the brief gave (price, trial, about 2,400 customers), declares anything invented as a placeholder, uses no third-party image, works at phone width and is accessible.

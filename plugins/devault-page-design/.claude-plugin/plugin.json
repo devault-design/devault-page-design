@@ -1,0 +1,27 @@
+{
+  "name": "devault-page-design",
+  "displayName": "devault-page-design",
+  "version": "1.0.0",
+  "description": "Devault's method for designing web pages: landing, pricing and waitlist pages, clones of a site or screenshot, critique and polish, motion with GSAP and Motion, three.js scenes and shaders, plus slides, diagrams and brand collateral.",
+  "author": {
+    "name": "Devault",
+    "email": "founder@devault.design",
+    "url": "https://devault.design"
+  },
+  "homepage": "https://github.com/devault-design/devault-page-design",
+  "repository": "https://github.com/devault-design/devault-page-design",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "landing-page",
+    "pricing-page",
+    "web-design",
+    "ui",
+    "motion",
+    "gsap",
+    "threejs",
+    "shaders",
+    "accessibility",
+    "design-systems"
+  ]
+}

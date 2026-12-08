@@ -1,0 +1,2556 @@
+{
+  "version": 1,
+  "about": "Fifty complete page themes, Devault's own: palette by token role, type by role, radius, surfaces, imagery, motion, one signature move and the fit by business kind, visitor mode and page type; the skill fills only what the brief, brand kit and evidence leave open from them, and names the theme as a default when used.",
+  "themes": [
+    {
+      "id": "quiet-instrument",
+      "name": "Quiet instrument",
+      "summary": "A cool, exact light theme for finance and operations software where the figures do the persuading.",
+      "fits": {
+        "kinds": ["software", "service"],
+        "visitor_modes": ["persuade", "operate"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [2, 5],
+        "motion": [1, 4],
+        "density": [5, 8]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.004 250)",
+        "foreground": "oklch(0.190 0.010 250)",
+        "card": "oklch(1.000 0.000 250)",
+        "card-foreground": "oklch(0.190 0.010 250)",
+        "muted": "oklch(0.955 0.007 250)",
+        "muted-foreground": "oklch(0.470 0.013 250)",
+        "primary": "oklch(0.470 0.150 257)",
+        "primary-foreground": "oklch(0.985 0.006 257)",
+        "secondary": "oklch(0.940 0.025 257)",
+        "secondary-foreground": "oklch(0.220 0.022 257)",
+        "accent": "oklch(0.955 0.015 257)",
+        "accent-foreground": "oklch(0.220 0.030 257)",
+        "border": "oklch(0.905 0.008 250)",
+        "ring": "oklch(0.470 0.150 257)"
+      },
+      "type": {
+        "display": {
+          "trait": "a neo-grotesque with tabular figures and a tall x-height",
+          "families": ["IBM Plex Sans", "Public Sans"]
+        },
+        "text": {
+          "trait": "the display family at 400, figures set tabular",
+          "families": ["IBM Plex Sans", "Public Sans"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "sharp",
+      "surfaces": "White ground with hairline tables and cards at foreground 8%, one muted band for pricing, no shadow anywhere.",
+      "imagery": "The product's own tables and reports in a plain browser frame, every figure legible at 1440.",
+      "motion": "Feedback only up to 3 (fill step 150ms, press 0.97); at 4, the CSS hero entrance and one moment where a totals row settles once.",
+      "signature_move": "A live statement table as the hero visual, its totals set at item-title size in tabular figures beside the headline.",
+      "avoid": ["Charts with invented numbers dressed up as proof", "Pill buttons and soft corners, which blur the exact tone"]
+    },
+    {
+      "id": "sunday-market",
+      "name": "Sunday market",
+      "summary": "Warm white, tomato red and generous food photography for grocers, delis and weekly markets.",
+      "fits": {
+        "kinds": ["product", "place"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [3, 6],
+        "motion": [1, 4],
+        "density": [4, 6]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.985 0.012 75)",
+        "foreground": "oklch(0.200 0.019 75)",
+        "card": "oklch(1.000 0.000 75)",
+        "card-foreground": "oklch(0.200 0.019 75)",
+        "muted": "oklch(0.945 0.014 75)",
+        "muted-foreground": "oklch(0.470 0.026 75)",
+        "primary": "oklch(0.540 0.200 30)",
+        "primary-foreground": "oklch(0.985 0.006 30)",
+        "secondary": "oklch(0.930 0.045 135)",
+        "secondary-foreground": "oklch(0.220 0.033 135)",
+        "accent": "oklch(0.950 0.020 30)",
+        "accent-foreground": "oklch(0.220 0.035 30)",
+        "border": "oklch(0.900 0.017 75)",
+        "ring": "oklch(0.540 0.200 30)"
+      },
+      "type": {
+        "display": {
+          "trait": "a soft, sturdy serif with round terminals",
+          "families": ["Young Serif", "Gelasio"]
+        },
+        "text": {
+          "trait": "a friendly humanist sans for prices and opening times",
+          "families": ["Figtree", "Karla"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "round",
+      "surfaces": "Ground steps only: white cards on a faintly warm background, muted bands for the weekly list, no hairlines.",
+      "imagery": "Overhead photographs of the actual stock on plain boards, shot in daylight, one produce photograph per card.",
+      "motion": "Feedback only at 1 to 3; at 4, the hero entrance and one moment where this week's list slides in once as a group.",
+      "signature_move": "This week's produce as a photographed strip, each picture captioned with its name and price in the display serif.",
+      "avoid": ["Chalkboard textures or fake paper behind the prices", "Leaf and fruit icons scattered as decoration"]
+    },
+    {
+      "id": "clinic-calm",
+      "name": "Clinic calm",
+      "summary": "A quiet, legible teal theme for clinics and practices where booking and reassurance come first.",
+      "fits": {
+        "kinds": ["service", "place"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [2, 4],
+        "motion": [1, 3],
+        "density": [3, 5]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.008 195)",
+        "foreground": "oklch(0.200 0.013 195)",
+        "card": "oklch(1.000 0.000 195)",
+        "card-foreground": "oklch(0.200 0.013 195)",
+        "muted": "oklch(0.960 0.010 195)",
+        "muted-foreground": "oklch(0.470 0.018 195)",
+        "primary": "oklch(0.500 0.086 195)",
+        "primary-foreground": "oklch(0.985 0.009 195)",
+        "secondary": "oklch(0.940 0.030 195)",
+        "secondary-foreground": "oklch(0.220 0.025 195)",
+        "accent": "oklch(0.955 0.020 195)",
+        "accent-foreground": "oklch(0.220 0.035 195)",
+        "border": "oklch(0.900 0.011 195)",
+        "ring": "oklch(0.500 0.086 195)"
+      },
+      "type": {
+        "display": {
+          "trait": "one highly legible grotesque, open counters and clear figures",
+          "families": ["Atkinson Hyperlegible", "Lexend"]
+        },
+        "text": {
+          "trait": "the same family, 18px lead and 16px body",
+          "families": ["Atkinson Hyperlegible", "Lexend"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "soft",
+      "surfaces": "Pale grey bands alternate with white; cards carry a 1px hairline and no lift.",
+      "imagery": "Photographs of the real rooms and team in natural light, faces at ease, no clinical close-ups.",
+      "motion": "State feedback only: fill steps on hover in 150ms, a 0.97 press, disclosure for the FAQ in 200ms.",
+      "signature_move": "Opening hours, address and the booking action side by side in the first screen, the hours set at item-title size.",
+      "avoid": ["Stock smiles and gloved hands", "Any motion that could unsettle an anxious visitor"]
+    },
+    {
+      "id": "broadsheet",
+      "name": "Broadsheet",
+      "summary": "A newspaper-led reading theme: one serif family, crimson marks and hairline column rules.",
+      "fits": {
+        "kinds": ["service", "software"],
+        "visitor_modes": ["read", "persuade"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [3, 6],
+        "motion": [1, 3],
+        "density": [5, 8]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.985 0.005 85)",
+        "foreground": "oklch(0.170 0.008 85)",
+        "card": "oklch(1.000 0.000 85)",
+        "card-foreground": "oklch(0.170 0.008 85)",
+        "muted": "oklch(0.950 0.006 85)",
+        "muted-foreground": "oklch(0.450 0.011 85)",
+        "primary": "oklch(0.480 0.180 24)",
+        "primary-foreground": "oklch(0.985 0.006 24)",
+        "secondary": "oklch(0.930 0.012 85)",
+        "secondary-foreground": "oklch(0.220 0.016 85)",
+        "accent": "oklch(0.950 0.020 24)",
+        "accent-foreground": "oklch(0.220 0.035 24)",
+        "border": "oklch(0.880 0.007 85)",
+        "ring": "oklch(0.480 0.180 24)"
+      },
+      "type": {
+        "display": {
+          "trait": "a text serif with a display optical size for big heads",
+          "families": ["Newsreader", "Source Serif 4"]
+        },
+        "text": {
+          "trait": "the same serif at 18px for long reading",
+          "families": ["Newsreader", "Source Serif 4"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "square",
+      "surfaces": "No cards: content is parted by 1px rules in foreground 12%, with one muted panel for the subscription box.",
+      "imagery": "Photographs with captions and credits from the brief, cropped to the column, plus charts drawn in code.",
+      "motion": "Feedback only: underlines thicken on hover in 150ms; nothing enters, nothing loops.",
+      "signature_move": "A front-page first screen: a lead column at 65ch beside a narrow column of dated notes, divided by hairline rules.",
+      "avoid": ["Drop caps and ornaments standing in for editing", "Card grids, which break the column rhythm"]
+    },
+    {
+      "id": "workshop-floor",
+      "name": "Workshop floor",
+      "summary": "Safety orange on warm grey with condensed figures, for tools, kit and engineered hardware.",
+      "fits": {
+        "kinds": ["hardware", "product"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [4, 7],
+        "motion": [2, 6],
+        "density": [5, 8]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.980 0.006 60)",
+        "foreground": "oklch(0.190 0.010 60)",
+        "card": "oklch(1.000 0.000 60)",
+        "card-foreground": "oklch(0.190 0.010 60)",
+        "muted": "oklch(0.940 0.007 60)",
+        "muted-foreground": "oklch(0.460 0.013 60)",
+        "primary": "oklch(0.700 0.180 48)",
+        "primary-foreground": "oklch(0.180 0.040 48)",
+        "secondary": "oklch(0.930 0.012 60)",
+        "secondary-foreground": "oklch(0.220 0.016 60)",
+        "accent": "oklch(0.950 0.026 48)",
+        "accent-foreground": "oklch(0.220 0.045 48)",
+        "border": "oklch(0.900 0.008 60)",
+        "ring": "oklch(0.560 0.160 45)"
+      },
+      "type": {
+        "display": {
+          "trait": "a condensed grotesque for specifications and heads",
+          "families": ["Barlow Condensed", "Archivo Narrow"]
+        },
+        "text": {
+          "trait": "its normal-width companion for body",
+          "families": ["Barlow", "Archivo"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "sharp",
+      "surfaces": "Light grey ground, white spec cards with a hairline, and a darker muted band behind the comparison table.",
+      "imagery": "Studio photographs of the device on a grey sweep and exploded technical drawings drawn in code.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment; at 6, one fade and 12px rise on three sections at most.",
+      "signature_move": "A specification strip under the hero: four measured figures with their units, set condensed at section-head size.",
+      "avoid": ["Orange text on white, which fails contrast: orange fills carry a near-black label", "Hazard stripes as decoration"]
+    },
+    {
+      "id": "small-press",
+      "name": "Small press",
+      "summary": "Ink-only typography on warm white for publishers, bookshops and stationery makers.",
+      "fits": {
+        "kinds": ["product", "service"],
+        "visitor_modes": ["persuade", "read"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [4, 7],
+        "motion": [1, 4],
+        "density": [3, 5]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.985 0.010 70)",
+        "foreground": "oklch(0.200 0.016 70)",
+        "card": "oklch(1.000 0.000 70)",
+        "card-foreground": "oklch(0.200 0.016 70)",
+        "muted": "oklch(0.950 0.012 70)",
+        "muted-foreground": "oklch(0.470 0.022 70)",
+        "primary": "oklch(0.250 0.020 70)",
+        "primary-foreground": "oklch(0.985 0.002 70)",
+        "secondary": "oklch(0.930 0.020 40)",
+        "secondary-foreground": "oklch(0.220 0.020 40)",
+        "accent": "oklch(0.955 0.012 70)",
+        "accent-foreground": "oklch(0.220 0.027 70)",
+        "border": "oklch(0.900 0.014 70)",
+        "ring": "oklch(0.250 0.020 70)"
+      },
+      "type": {
+        "display": {
+          "trait": "a classical old-style serif at large sizes",
+          "families": ["Cormorant Garamond", "EB Garamond"]
+        },
+        "text": {
+          "trait": "a plain grotesque for prices, forms and small text",
+          "families": ["Karla", "Work Sans"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "square",
+      "surfaces": "One warm ground, rules instead of boxes, the order form on a single muted panel.",
+      "imagery": "Book covers and objects photographed flat at true proportion on a neutral board.",
+      "motion": "Feedback only at 1 to 3; at 4, the hero entrance and one moment where the featured cover turns to its spread.",
+      "signature_move": "A three-column shelf of covers at true proportion, each with a colophon line in small type beneath it.",
+      "avoid": ["Cream ground with terracotta, the generated bookish look", "Faux paper grain or torn edges"]
+    },
+    {
+      "id": "studio-linen",
+      "name": "Studio linen",
+      "summary": "Stone neutrals, olive marks and large interior photographs for design and architecture studios.",
+      "fits": {
+        "kinds": ["service", "place"],
+        "visitor_modes": ["experience", "persuade"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [5, 8],
+        "motion": [2, 5],
+        "density": [2, 4]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.975 0.010 95)",
+        "foreground": "oklch(0.200 0.016 95)",
+        "card": "oklch(0.990 0.010 95)",
+        "card-foreground": "oklch(0.200 0.016 95)",
+        "muted": "oklch(0.940 0.012 95)",
+        "muted-foreground": "oklch(0.460 0.022 95)",
+        "primary": "oklch(0.460 0.080 115)",
+        "primary-foreground": "oklch(0.985 0.008 115)",
+        "secondary": "oklch(0.920 0.020 95)",
+        "secondary-foreground": "oklch(0.220 0.020 95)",
+        "accent": "oklch(0.950 0.020 115)",
+        "accent-foreground": "oklch(0.220 0.035 115)",
+        "border": "oklch(0.900 0.014 95)",
+        "ring": "oklch(0.460 0.080 115)"
+      },
+      "type": {
+        "display": {
+          "trait": "a high-contrast display serif used large and sparingly",
+          "families": ["Instrument Serif", "Gloock"]
+        },
+        "text": {
+          "trait": "a quiet grotesque for captions and body",
+          "families": ["Instrument Sans", "Hanken Grotesk"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "square",
+      "surfaces": "Stone background with near-white cards only for project facts; otherwise photographs sit straight on the ground.",
+      "imagery": "Full-width project photographs in their own light, two portrait details beside each wide view.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment where a project photograph widens to full bleed once.",
+      "signature_move": "One project per screen: a photograph at full width with its location, year and floor area as a three-line caption.",
+      "avoid": ["Overlaid text on busy interiors", "A logo wall of clients in a portfolio page"]
+    },
+    {
+      "id": "plain-figures",
+      "name": "Plain figures",
+      "summary": "A friendly green theme built around a readable price table for small-business software.",
+      "fits": {
+        "kinds": ["software", "service"],
+        "visitor_modes": ["persuade", "operate"],
+        "page_types": ["pricing", "landing"]
+      },
+      "dials": {
+        "variance": [2, 5],
+        "motion": [1, 4],
+        "density": [5, 7]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.006 160)",
+        "foreground": "oklch(0.190 0.010 160)",
+        "card": "oklch(1.000 0.000 160)",
+        "card-foreground": "oklch(0.190 0.010 160)",
+        "muted": "oklch(0.960 0.007 160)",
+        "muted-foreground": "oklch(0.470 0.013 160)",
+        "primary": "oklch(0.500 0.130 152)",
+        "primary-foreground": "oklch(0.985 0.012 152)",
+        "secondary": "oklch(0.940 0.035 152)",
+        "secondary-foreground": "oklch(0.220 0.028 152)",
+        "accent": "oklch(0.960 0.020 152)",
+        "accent-foreground": "oklch(0.220 0.035 152)",
+        "border": "oklch(0.900 0.008 160)",
+        "ring": "oklch(0.500 0.130 152)"
+      },
+      "type": {
+        "display": {
+          "trait": "a rounded-corner grotesque with open figures",
+          "families": ["Rethink Sans", "Manrope"]
+        },
+        "text": {
+          "trait": "the same family at 400",
+          "families": ["Rethink Sans", "Manrope"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "soft",
+      "surfaces": "White plan cards with a hairline on a pale grey band; the recommended plan gains a 0 1px 2px lift, nothing more.",
+      "imagery": "Screens of the product at real size inside a quiet frame, and short screen recordings where the brief supplies them.",
+      "motion": "Feedback at 1 to 3; at 4, the hero entrance and one moment where the billing switch slides the prices in 200ms.",
+      "signature_move": "A price table whose monthly and yearly figures change in place, the saving stated in words beside the switch.",
+      "avoid": ["A highlighted plan in a different colour from the rest of the page", "Ticks in three colours in the comparison table"]
+    },
+    {
+      "id": "lesson-plan",
+      "name": "Lesson plan",
+      "summary": "A bright, steady blue theme with one character typeface for courses, tutoring and learning apps.",
+      "fits": {
+        "kinds": ["service", "software"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "pricing", "waitlist"]
+      },
+      "dials": {
+        "variance": [4, 7],
+        "motion": [2, 5],
+        "density": [4, 6]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.004 240)",
+        "foreground": "oklch(0.200 0.016 240)",
+        "card": "oklch(1.000 0.000 240)",
+        "card-foreground": "oklch(0.200 0.016 240)",
+        "muted": "oklch(0.955 0.012 240)",
+        "muted-foreground": "oklch(0.470 0.022 240)",
+        "primary": "oklch(0.530 0.158 252)",
+        "primary-foreground": "oklch(0.985 0.006 252)",
+        "secondary": "oklch(0.930 0.050 85)",
+        "secondary-foreground": "oklch(0.220 0.035 85)",
+        "accent": "oklch(0.950 0.023 252)",
+        "accent-foreground": "oklch(0.220 0.040 252)",
+        "border": "oklch(0.900 0.014 240)",
+        "ring": "oklch(0.530 0.158 252)"
+      },
+      "type": {
+        "display": {
+          "trait": "a grotesque with character and optical sizes",
+          "families": ["Bricolage Grotesque", "Gabarito"]
+        },
+        "text": {
+          "trait": "the same family at text size",
+          "families": ["Bricolage Grotesque", "Gabarito"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "round",
+      "surfaces": "White cards on a cool pale ground with a hairline; the course outline sits on one muted panel.",
+      "imagery": "Photographs of real lessons and screens of the course, with the teacher named as the brief gives them.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment where the course outline opens week by week.",
+      "signature_move": "A week-by-week syllabus as the second section, each week a row with its outcome in one plain sentence.",
+      "avoid": ["Cartoon mascots and confetti", "Progress bars showing invented completion rates"]
+    },
+    {
+      "id": "potting-shed",
+      "name": "Potting shed",
+      "summary": "Leaf green and straw on a soft white for garden centres, nurseries and plant shops.",
+      "fits": {
+        "kinds": ["place", "product"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [3, 6],
+        "motion": [1, 4],
+        "density": [4, 6]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.985 0.010 130)",
+        "foreground": "oklch(0.200 0.016 130)",
+        "card": "oklch(1.000 0.000 130)",
+        "card-foreground": "oklch(0.200 0.016 130)",
+        "muted": "oklch(0.950 0.012 130)",
+        "muted-foreground": "oklch(0.470 0.022 130)",
+        "primary": "oklch(0.480 0.120 142)",
+        "primary-foreground": "oklch(0.985 0.012 142)",
+        "secondary": "oklch(0.930 0.035 95)",
+        "secondary-foreground": "oklch(0.220 0.028 95)",
+        "accent": "oklch(0.950 0.025 142)",
+        "accent-foreground": "oklch(0.220 0.040 142)",
+        "border": "oklch(0.900 0.014 130)",
+        "ring": "oklch(0.480 0.120 142)"
+      },
+      "type": {
+        "display": {
+          "trait": "a calligraphic book serif for heads",
+          "families": ["Lora", "Alegreya"]
+        },
+        "text": {
+          "trait": "a sturdy sans for plant names, prices and care notes",
+          "families": ["Rubik", "Asap"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "soft",
+      "surfaces": "Soft white ground, white product cards with a hairline, a straw-tinted band for seasonal advice.",
+      "imagery": "Photographs of plants in the shop's own beds and pots, roots and labels visible, in daylight.",
+      "motion": "Feedback at 1 to 3; at 4, the hero entrance and one moment where the season picker swaps the featured plants.",
+      "signature_move": "A month strip under the hero: what to plant now, each with a photograph, height and light needs.",
+      "avoid": ["Watercolour leaves and organic blobs", "Script faces for plant names"]
+    },
+    {
+      "id": "gallery-wall",
+      "name": "Gallery wall",
+      "summary": "White walls, black type and nothing else, so that the work on show is the only colour.",
+      "fits": {
+        "kinds": ["place", "service"],
+        "visitor_modes": ["experience", "persuade"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [5, 9],
+        "motion": [1, 4],
+        "density": [2, 4]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(1.000 0.000 250)",
+        "foreground": "oklch(0.170 0.005 250)",
+        "card": "oklch(0.980 0.003 250)",
+        "card-foreground": "oklch(0.170 0.005 250)",
+        "muted": "oklch(0.960 0.004 250)",
+        "muted-foreground": "oklch(0.460 0.007 250)",
+        "primary": "oklch(0.220 0.008 250)",
+        "primary-foreground": "oklch(0.985 0.001 250)",
+        "secondary": "oklch(0.940 0.004 250)",
+        "secondary-foreground": "oklch(0.220 0.012 250)",
+        "accent": "oklch(0.965 0.004 250)",
+        "accent-foreground": "oklch(0.220 0.019 250)",
+        "border": "oklch(0.900 0.004 250)",
+        "ring": "oklch(0.220 0.008 250)"
+      },
+      "type": {
+        "display": {
+          "trait": "a high-contrast didone for exhibition titles",
+          "families": ["Bodoni Moda", "Libre Caslon Display"]
+        },
+        "text": {
+          "trait": "a neutral grotesque for labels and dates",
+          "families": ["Hanken Grotesk", "Schibsted Grotesk"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "square",
+      "surfaces": "Pure white ground, no cards; the visit information sits in a single near-white column at the end.",
+      "imagery": "Installation photographs and works shot square to the camera, colour-true, with full captions.",
+      "motion": "Feedback only at 1 to 3; at 4, the hero entrance and one moment where the current exhibition image fills the screen.",
+      "signature_move": "The current exhibition as one uncropped work on the first screen, its wall label set beside it at body size.",
+      "avoid": ["Any tint or accent colour competing with the work", "Cropping artworks to fit a card"]
+    },
+    {
+      "id": "reference-manual",
+      "name": "Reference manual",
+      "summary": "A cool documentation theme for developer tools: long reading, clear code and a calm sidebar.",
+      "fits": {
+        "kinds": ["software"],
+        "visitor_modes": ["read", "operate"],
+        "page_types": ["other", "landing"]
+      },
+      "dials": {
+        "variance": [1, 4],
+        "motion": [1, 3],
+        "density": [6, 9]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.006 225)",
+        "foreground": "oklch(0.200 0.013 225)",
+        "card": "oklch(1.000 0.000 225)",
+        "card-foreground": "oklch(0.200 0.013 225)",
+        "muted": "oklch(0.960 0.010 225)",
+        "muted-foreground": "oklch(0.470 0.018 225)",
+        "primary": "oklch(0.500 0.094 225)",
+        "primary-foreground": "oklch(0.985 0.008 225)",
+        "secondary": "oklch(0.940 0.020 225)",
+        "secondary-foreground": "oklch(0.220 0.020 225)",
+        "accent": "oklch(0.955 0.020 225)",
+        "accent-foreground": "oklch(0.220 0.035 225)",
+        "border": "oklch(0.900 0.011 225)",
+        "ring": "oklch(0.500 0.094 225)"
+      },
+      "type": {
+        "display": {
+          "trait": "one humanist sans that holds up at every size",
+          "families": ["Source Sans 3", "Fira Sans"]
+        },
+        "text": {
+          "trait": "the same family, code in the system monospace stack",
+          "families": ["Source Sans 3", "Fira Sans"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "sharp",
+      "surfaces": "White page with a muted sidebar; code blocks on the muted ground with a hairline; no shadow.",
+      "imagery": "Diagrams drawn in code and annotated screens of the tool, never decorative pictures.",
+      "motion": "State feedback only: link colour on hover in 150ms, copy confirmation as text, the sidebar sections open in 200ms.",
+      "signature_move": "Every code sample shows its result directly beneath it, input and output parted by one hairline.",
+      "avoid": ["Dark code blocks on a light page, which make two themes", "Marketing heroes on a reference page"]
+    },
+    {
+      "id": "hotel-morning",
+      "name": "Hotel morning",
+      "summary": "Sea blue on warm stone with a literary serif for small hotels and guest houses.",
+      "fits": {
+        "kinds": ["place", "service"],
+        "visitor_modes": ["persuade", "experience"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [4, 7],
+        "motion": [2, 5],
+        "density": [3, 5]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.985 0.010 80)",
+        "foreground": "oklch(0.200 0.016 80)",
+        "card": "oklch(1.000 0.000 80)",
+        "card-foreground": "oklch(0.200 0.016 80)",
+        "muted": "oklch(0.950 0.012 80)",
+        "muted-foreground": "oklch(0.470 0.022 80)",
+        "primary": "oklch(0.420 0.080 235)",
+        "primary-foreground": "oklch(0.985 0.008 235)",
+        "secondary": "oklch(0.930 0.020 235)",
+        "secondary-foreground": "oklch(0.220 0.020 235)",
+        "accent": "oklch(0.950 0.015 80)",
+        "accent-foreground": "oklch(0.220 0.030 80)",
+        "border": "oklch(0.900 0.014 80)",
+        "ring": "oklch(0.420 0.080 235)"
+      },
+      "type": {
+        "display": {
+          "trait": "an elegant garamond-like serif for room names and heads",
+          "families": ["Cormorant", "Bellefair"]
+        },
+        "text": {
+          "trait": "a geometric sans for prices, dates and the booking form",
+          "families": ["Jost", "Albert Sans"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "soft",
+      "surfaces": "Warm stone ground, white cards for rooms with a hairline, one muted band for getting here.",
+      "imagery": "Photographs of the rooms and views in morning light, a person present but never posed.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment where the room photographs cross-fade once on choosing a room.",
+      "signature_move": "A room picker whose photograph, size and nightly price change together, the dates field always in view.",
+      "avoid": ["Gold foil effects and script logotypes", "Carousels that hide most rooms"]
+    },
+    {
+      "id": "counting-house",
+      "name": "Counting house",
+      "summary": "Bottle green and a bookish serif for accountants, advisers and other firms that sell trust.",
+      "fits": {
+        "kinds": ["service", "software"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [2, 5],
+        "motion": [1, 3],
+        "density": [4, 6]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.008 165)",
+        "foreground": "oklch(0.190 0.013 165)",
+        "card": "oklch(1.000 0.000 165)",
+        "card-foreground": "oklch(0.190 0.013 165)",
+        "muted": "oklch(0.955 0.010 165)",
+        "muted-foreground": "oklch(0.460 0.018 165)",
+        "primary": "oklch(0.400 0.080 165)",
+        "primary-foreground": "oklch(0.985 0.008 165)",
+        "secondary": "oklch(0.930 0.030 85)",
+        "secondary-foreground": "oklch(0.220 0.025 85)",
+        "accent": "oklch(0.955 0.020 165)",
+        "accent-foreground": "oklch(0.220 0.035 165)",
+        "border": "oklch(0.900 0.011 165)",
+        "ring": "oklch(0.400 0.080 165)"
+      },
+      "type": {
+        "display": {
+          "trait": "a transitional serif with steady figures",
+          "families": ["Libre Baskerville", "Spectral"]
+        },
+        "text": {
+          "trait": "a plain public-information sans",
+          "families": ["Public Sans", "Source Sans 3"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "sharp",
+      "surfaces": "White ground, a pale green-grey muted band, cards drawn with a hairline and no lift.",
+      "imagery": "Photographs of the actual team at work, and plain tables of the services and fees.",
+      "motion": "State feedback only: fill steps on hover in 150ms and a 0.97 press; the FAQ opens in 200ms.",
+      "signature_move": "A fees table in the first two screens, each service with its fixed price and what it includes in one line.",
+      "avoid": ["Handshake and skyline photographs", "Gold accents meant to signal wealth"]
+    },
+    {
+      "id": "good-dog",
+      "name": "Good dog",
+      "summary": "A warm copper theme with a rounded family for vets, groomers and pet care services.",
+      "fits": {
+        "kinds": ["service", "place"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [3, 6],
+        "motion": [2, 5],
+        "density": [3, 5]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.006 60)",
+        "foreground": "oklch(0.210 0.019 60)",
+        "card": "oklch(1.000 0.000 60)",
+        "card-foreground": "oklch(0.210 0.019 60)",
+        "muted": "oklch(0.955 0.014 60)",
+        "muted-foreground": "oklch(0.470 0.026 60)",
+        "primary": "oklch(0.520 0.130 55)",
+        "primary-foreground": "oklch(0.985 0.008 55)",
+        "secondary": "oklch(0.930 0.040 220)",
+        "secondary-foreground": "oklch(0.220 0.030 220)",
+        "accent": "oklch(0.950 0.028 55)",
+        "accent-foreground": "oklch(0.220 0.045 55)",
+        "border": "oklch(0.900 0.017 60)",
+        "ring": "oklch(0.520 0.130 55)"
+      },
+      "type": {
+        "display": {
+          "trait": "a rounded sans with soft terminals",
+          "families": ["Nunito", "Varela Round"]
+        },
+        "text": {
+          "trait": "the same rounded family at 400",
+          "families": ["Nunito", "Varela Round"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "round",
+      "surfaces": "White cards with a hairline on a lightly warm ground; a pale sky band for opening hours.",
+      "imagery": "Photographs of the animals and staff actually there, at eye level with the animal.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment where the services list opens to prices.",
+      "signature_move": "A first screen led by one photograph of a patient and the practice's emergency number at item-title size.",
+      "avoid": ["Paw-print patterns and bone icons", "Bouncy overshoot on every button"]
+    },
+    {
+      "id": "cosy-harvest",
+      "name": "Cosy harvest",
+      "summary": "Rose and leaf green on soft white for gentle farming, crafting and life games.",
+      "fits": {
+        "kinds": ["gaming", "product"],
+        "visitor_modes": ["persuade", "experience"],
+        "page_types": ["landing", "waitlist"]
+      },
+      "dials": {
+        "variance": [5, 8],
+        "motion": [3, 7],
+        "density": [3, 5]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.004 355)",
+        "foreground": "oklch(0.200 0.019 355)",
+        "card": "oklch(1.000 0.000 355)",
+        "card-foreground": "oklch(0.200 0.019 355)",
+        "muted": "oklch(0.955 0.014 355)",
+        "muted-foreground": "oklch(0.470 0.026 355)",
+        "primary": "oklch(0.530 0.180 358)",
+        "primary-foreground": "oklch(0.985 0.008 358)",
+        "secondary": "oklch(0.930 0.050 140)",
+        "secondary-foreground": "oklch(0.220 0.035 140)",
+        "accent": "oklch(0.950 0.025 358)",
+        "accent-foreground": "oklch(0.220 0.040 358)",
+        "border": "oklch(0.900 0.017 355)",
+        "ring": "oklch(0.530 0.180 358)"
+      },
+      "type": {
+        "display": {
+          "trait": "a rounded display face with weight",
+          "families": ["Fredoka", "Baloo 2"]
+        },
+        "text": {
+          "trait": "a humanist sans for patch notes and store text",
+          "families": ["Nunito Sans", "Mulish"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "round",
+      "surfaces": "White cards with a hairline on a faintly rose ground; the wishlist band on the muted step.",
+      "imagery": "The game's own screenshots and key art from the brief, framed square, one short gameplay clip.",
+      "motion": "Feedback at 3; at 4 to 5, the hero entrance and one moment; at 6 to 7, one reveal family on the season sections.",
+      "signature_move": "The game's four seasons as a row of screenshots, each with the one thing a player does then.",
+      "avoid": ["Drawn mascots the brief did not supply", "Particles or sparkles over key art"]
+    },
+    {
+      "id": "kitchen-counter",
+      "name": "Kitchen counter",
+      "summary": "A soft teal theme for home appliances and kitchen devices shown in real homes.",
+      "fits": {
+        "kinds": ["hardware", "product"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [3, 6],
+        "motion": [2, 5],
+        "density": [4, 6]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.006 205)",
+        "foreground": "oklch(0.200 0.010 205)",
+        "card": "oklch(1.000 0.000 205)",
+        "card-foreground": "oklch(0.200 0.010 205)",
+        "muted": "oklch(0.955 0.007 205)",
+        "muted-foreground": "oklch(0.470 0.013 205)",
+        "primary": "oklch(0.460 0.078 205)",
+        "primary-foreground": "oklch(0.985 0.009 205)",
+        "secondary": "oklch(0.940 0.020 205)",
+        "secondary-foreground": "oklch(0.220 0.020 205)",
+        "accent": "oklch(0.955 0.020 205)",
+        "accent-foreground": "oklch(0.220 0.035 205)",
+        "border": "oklch(0.900 0.008 205)",
+        "ring": "oklch(0.460 0.078 205)"
+      },
+      "type": {
+        "display": {
+          "trait": "a friendly grotesque with clear numerals",
+          "families": ["Onest", "Golos Text"]
+        },
+        "text": {
+          "trait": "the same family at text sizes",
+          "families": ["Onest", "Golos Text"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "round",
+      "surfaces": "White ground with muted bands; product cards have a hairline and the price card one 0 1px 2px lift.",
+      "imagery": "The appliance photographed in a lived-in kitchen and as a cut-out on white for the spec table.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment where the colour picker recolours the product photograph.",
+      "signature_move": "A finish picker in the hero that swaps between the supplied photographs of each colourway.",
+      "avoid": ["Rendered splashes and steam effects", "Lifestyle shots in which the product is hard to see"]
+    },
+    {
+      "id": "counsel",
+      "name": "Counsel",
+      "summary": "Deep navy and an old-style serif for law firms and regulated advisers.",
+      "fits": {
+        "kinds": ["service"],
+        "visitor_modes": ["persuade", "read"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [2, 4],
+        "motion": [1, 3],
+        "density": [4, 6]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.985 0.006 252)",
+        "foreground": "oklch(0.190 0.013 252)",
+        "card": "oklch(1.000 0.000 252)",
+        "card-foreground": "oklch(0.190 0.013 252)",
+        "muted": "oklch(0.950 0.010 252)",
+        "muted-foreground": "oklch(0.460 0.018 252)",
+        "primary": "oklch(0.360 0.090 252)",
+        "primary-foreground": "oklch(0.985 0.007 252)",
+        "secondary": "oklch(0.930 0.020 252)",
+        "secondary-foreground": "oklch(0.220 0.020 252)",
+        "accent": "oklch(0.950 0.015 252)",
+        "accent-foreground": "oklch(0.220 0.030 252)",
+        "border": "oklch(0.900 0.011 252)",
+        "ring": "oklch(0.360 0.090 252)"
+      },
+      "type": {
+        "display": {
+          "trait": "a book serif with a steady rhythm",
+          "families": ["Crimson Pro", "Cardo"]
+        },
+        "text": {
+          "trait": "a plain humanist sans for forms and lists",
+          "families": ["Source Sans 3", "Public Sans"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "sharp",
+      "surfaces": "White ground, a muted band for practice areas, hairline cards for people, no shadow.",
+      "imagery": "Portraits of the partners in the same light and crop, and the office photographed plainly.",
+      "motion": "State feedback only: underline on hover in 150ms, practice areas open in 200ms.",
+      "signature_move": "Practice areas as a plain list with one named partner and a direct telephone line beside each.",
+      "avoid": ["Gavels, scales and columns as imagery", "Claims of outcomes the brief does not support"]
+    },
+    {
+      "id": "florist",
+      "name": "Florist",
+      "summary": "Berry pink with stem green on white for florists, wedding stylists and flower subscriptions.",
+      "fits": {
+        "kinds": ["product", "service"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [4, 7],
+        "motion": [2, 5],
+        "density": [3, 5]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.004 350)",
+        "foreground": "oklch(0.200 0.016 350)",
+        "card": "oklch(1.000 0.000 350)",
+        "card-foreground": "oklch(0.200 0.016 350)",
+        "muted": "oklch(0.955 0.012 350)",
+        "muted-foreground": "oklch(0.470 0.022 350)",
+        "primary": "oklch(0.480 0.150 348)",
+        "primary-foreground": "oklch(0.985 0.008 348)",
+        "secondary": "oklch(0.930 0.040 145)",
+        "secondary-foreground": "oklch(0.220 0.030 145)",
+        "accent": "oklch(0.950 0.020 348)",
+        "accent-foreground": "oklch(0.220 0.035 348)",
+        "border": "oklch(0.900 0.014 350)",
+        "ring": "oklch(0.480 0.150 348)"
+      },
+      "type": {
+        "display": {
+          "trait": "a sharp display serif with ball terminals",
+          "families": ["DM Serif Display", "Prata"]
+        },
+        "text": {
+          "trait": "a low-contrast sans for prices and delivery dates",
+          "families": ["Albert Sans", "Alexandria"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "soft",
+      "surfaces": "White cards with a hairline on white; one pale green band for delivery and subscription details.",
+      "imagery": "Bouquets photographed against plain walls in the same light, one hand or vase for scale.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment where the size picker resizes the bouquet photograph.",
+      "signature_move": "This week's bouquet as a large photograph with three sizes and their prices directly under it.",
+      "avoid": ["Petal and confetti animations", "Script typefaces for headings"]
+    },
+    {
+      "id": "corner-bistro",
+      "name": "Corner bistro",
+      "summary": "Wine red and a fat display serif for neighbourhood restaurants and wine bars by day.",
+      "fits": {
+        "kinds": ["place"],
+        "visitor_modes": ["persuade", "experience"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [4, 7],
+        "motion": [1, 4],
+        "density": [3, 5]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.985 0.006 40)",
+        "foreground": "oklch(0.200 0.016 40)",
+        "card": "oklch(1.000 0.000 40)",
+        "card-foreground": "oklch(0.200 0.016 40)",
+        "muted": "oklch(0.945 0.012 40)",
+        "muted-foreground": "oklch(0.460 0.022 40)",
+        "primary": "oklch(0.420 0.130 15)",
+        "primary-foreground": "oklch(0.985 0.006 15)",
+        "secondary": "oklch(0.930 0.030 90)",
+        "secondary-foreground": "oklch(0.220 0.025 90)",
+        "accent": "oklch(0.950 0.020 15)",
+        "accent-foreground": "oklch(0.220 0.035 15)",
+        "border": "oklch(0.900 0.014 40)",
+        "ring": "oklch(0.420 0.130 15)"
+      },
+      "type": {
+        "display": {
+          "trait": "a high-contrast fat face for the name and section heads",
+          "families": ["Abril Fatface", "Rozha One"]
+        },
+        "text": {
+          "trait": "a plain grotesque for the menu and hours",
+          "families": ["Libre Franklin", "Karla"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "square",
+      "surfaces": "One warm white ground; the menu set in two columns parted by a hairline; no cards.",
+      "imagery": "Photographs of the dining room, the kitchen and three dishes from the current menu.",
+      "motion": "Feedback at 1 to 3; at 4, the hero entrance and one moment where the menu switches between lunch and dinner.",
+      "signature_move": "The menu itself as the second section, prices aligned, today's specials marked in wine red.",
+      "avoid": ["Menus published as images or PDFs only", "Chalkboard and wood textures"]
+    },
+    {
+      "id": "trail-map",
+      "name": "Trail map",
+      "summary": "Ochre and moss on a warm ground with condensed heads, for outdoor gear and visitor centres.",
+      "fits": {
+        "kinds": ["product", "place"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [4, 7],
+        "motion": [2, 6],
+        "density": [4, 6]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.985 0.012 85)",
+        "foreground": "oklch(0.200 0.019 85)",
+        "card": "oklch(1.000 0.000 85)",
+        "card-foreground": "oklch(0.200 0.019 85)",
+        "muted": "oklch(0.945 0.014 85)",
+        "muted-foreground": "oklch(0.470 0.026 85)",
+        "primary": "oklch(0.720 0.140 78)",
+        "primary-foreground": "oklch(0.180 0.040 78)",
+        "secondary": "oklch(0.930 0.030 150)",
+        "secondary-foreground": "oklch(0.220 0.025 150)",
+        "accent": "oklch(0.950 0.030 78)",
+        "accent-foreground": "oklch(0.220 0.045 78)",
+        "border": "oklch(0.900 0.017 85)",
+        "ring": "oklch(0.520 0.110 75)"
+      },
+      "type": {
+        "display": {
+          "trait": "a tall condensed display face",
+          "families": ["Big Shoulders Display", "Oswald"]
+        },
+        "text": {
+          "trait": "a clear sans with good figures for distances",
+          "families": ["Overpass", "Hind"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "soft",
+      "surfaces": "Warm white ground, hairline cards for routes or products, a moss-tinted band for conditions.",
+      "imagery": "Photographs taken on the trail in real weather, and route profiles drawn in code from supplied data.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment; at 6, the route line draws once as it enters.",
+      "signature_move": "A route drawn in code as one line, with distance, climb and time in condensed figures beside it.",
+      "avoid": ["Contour-line patterns as background decoration", "Ochre text on the light ground, which fails contrast"]
+    },
+    {
+      "id": "maker-kit",
+      "name": "Maker kit",
+      "summary": "Signal teal on white with a two-cut superfamily for development boards and build kits.",
+      "fits": {
+        "kinds": ["hardware", "software"],
+        "visitor_modes": ["persuade", "read"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [3, 6],
+        "motion": [2, 5],
+        "density": [5, 8]
+      },
+      "colour_strategy": "restrained",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.008 185)",
+        "foreground": "oklch(0.200 0.013 185)",
+        "card": "oklch(1.000 0.000 185)",
+        "card-foreground": "oklch(0.200 0.013 185)",
+        "muted": "oklch(0.955 0.010 185)",
+        "muted-foreground": "oklch(0.470 0.018 185)",
+        "primary": "oklch(0.740 0.130 178)",
+        "primary-foreground": "oklch(0.180 0.039 178)",
+        "secondary": "oklch(0.940 0.020 185)",
+        "secondary-foreground": "oklch(0.220 0.020 185)",
+        "accent": "oklch(0.955 0.025 178)",
+        "accent-foreground": "oklch(0.220 0.040 178)",
+        "border": "oklch(0.900 0.011 185)",
+        "ring": "oklch(0.500 0.088 185)"
+      },
+      "type": {
+        "display": {
+          "trait": "the display cut of a two-cut superfamily",
+          "families": ["Red Hat Display", "Sora"]
+        },
+        "text": {
+          "trait": "the text cut of the same superfamily",
+          "families": ["Red Hat Text", "Sora"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "sharp",
+      "surfaces": "White ground, hairline cards for kits, the pinout and spec tables on the muted ground.",
+      "imagery": "The board photographed top-down at true scale, and wiring diagrams drawn in code.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment where hovering a pin highlights its row in the table.",
+      "signature_move": "A pinout drawing beside its table, each pin label linked to its row.",
+      "avoid": ["Circuit-trace patterns as decoration", "Teal text on white: teal fills take a near-black label"]
+    },
+    {
+      "id": "lido",
+      "name": "Lido",
+      "summary": "Pool blue held across whole bands, for public pools, swim schools and seaside venues.",
+      "fits": {
+        "kinds": ["place", "service"],
+        "visitor_modes": ["persuade", "experience"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [6, 9],
+        "motion": [2, 6],
+        "density": [3, 5]
+      },
+      "colour_strategy": "committed",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.006 225)",
+        "foreground": "oklch(0.200 0.016 225)",
+        "card": "oklch(1.000 0.000 225)",
+        "card-foreground": "oklch(0.200 0.016 225)",
+        "muted": "oklch(0.950 0.012 225)",
+        "muted-foreground": "oklch(0.470 0.022 225)",
+        "primary": "oklch(0.420 0.106 245)",
+        "primary-foreground": "oklch(0.985 0.006 245)",
+        "secondary": "oklch(0.800 0.100 222)",
+        "secondary-foreground": "oklch(0.220 0.044 222)",
+        "accent": "oklch(0.950 0.030 222)",
+        "accent-foreground": "oklch(0.220 0.043 222)",
+        "border": "oklch(0.900 0.014 225)",
+        "ring": "oklch(0.420 0.106 245)"
+      },
+      "type": {
+        "display": {
+          "trait": "a wide display face that holds a short name",
+          "families": ["Unbounded", "Syne"]
+        },
+        "text": {
+          "trait": "a clear sans for timetables and prices",
+          "families": ["Figtree", "Outfit"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "round",
+      "surfaces": "White and pool-blue bands alternate; cards sit white on blue with no lift.",
+      "imagery": "Photographs of the water and swimmers from the poolside, at the hour the brief names.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment; at 6, one reveal family on three sections at most.",
+      "signature_move": "The day's session timetable as a full-width blue band, lanes and times in large figures.",
+      "avoid": ["Wave shapes and bubbles as decoration", "Below variance 8, use only when the venue already owns this blue"]
+    },
+    {
+      "id": "citrus-press",
+      "name": "Citrus press",
+      "summary": "Orange grounds with ink type for juice bars, drinks brands and cafes with one bright product.",
+      "fits": {
+        "kinds": ["product", "place"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [7, 10],
+        "motion": [3, 7],
+        "density": [3, 5]
+      },
+      "colour_strategy": "committed",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.006 70)",
+        "foreground": "oklch(0.200 0.019 70)",
+        "card": "oklch(1.000 0.000 70)",
+        "card-foreground": "oklch(0.200 0.019 70)",
+        "muted": "oklch(0.950 0.014 70)",
+        "muted-foreground": "oklch(0.470 0.026 70)",
+        "primary": "oklch(0.240 0.030 60)",
+        "primary-foreground": "oklch(0.985 0.003 60)",
+        "secondary": "oklch(0.800 0.140 62)",
+        "secondary-foreground": "oklch(0.220 0.050 62)",
+        "accent": "oklch(0.950 0.032 62)",
+        "accent-foreground": "oklch(0.220 0.045 62)",
+        "border": "oklch(0.900 0.017 70)",
+        "ring": "oklch(0.240 0.030 60)"
+      },
+      "type": {
+        "display": {
+          "trait": "a heavy, playful display face",
+          "families": ["Shrikhand", "Caprasimo"]
+        },
+        "text": {
+          "trait": "a geometric sans for ingredients and prices",
+          "families": ["Outfit", "Urbanist"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "round",
+      "surfaces": "Orange bands take about half the page; white cards hold the menu; buttons are ink.",
+      "imagery": "The drinks photographed on orange and on white, ingredients as cut-outs from supplied photographs.",
+      "motion": "Feedback at 3; at 4 to 5, the hero entrance and one moment; at 6 to 7, one reveal family on the flavour sections.",
+      "signature_move": "Each flavour as an orange band with its bottle, ingredients and price, the bottle photographed straight on.",
+      "avoid": ["Splash renders and drawn fruit", "Below variance 8, only when the brand owns the orange"]
+    },
+    {
+      "id": "spoke-and-chain",
+      "name": "Spoke and chain",
+      "summary": "Signal yellow bands and black condensed type for bicycles, scooters and their workshops.",
+      "fits": {
+        "kinds": ["hardware", "product"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [7, 10],
+        "motion": [3, 7],
+        "density": [5, 7]
+      },
+      "colour_strategy": "committed",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.010 100)",
+        "foreground": "oklch(0.190 0.016 100)",
+        "card": "oklch(1.000 0.000 100)",
+        "card-foreground": "oklch(0.190 0.016 100)",
+        "muted": "oklch(0.950 0.012 100)",
+        "muted-foreground": "oklch(0.460 0.022 100)",
+        "primary": "oklch(0.210 0.020 100)",
+        "primary-foreground": "oklch(0.985 0.002 100)",
+        "secondary": "oklch(0.890 0.170 100)",
+        "secondary-foreground": "oklch(0.220 0.050 100)",
+        "accent": "oklch(0.950 0.040 100)",
+        "accent-foreground": "oklch(0.220 0.045 100)",
+        "border": "oklch(0.900 0.014 100)",
+        "ring": "oklch(0.210 0.020 100)"
+      },
+      "type": {
+        "display": {
+          "trait": "a black-weight grotesque for short heads",
+          "families": ["Archivo Black", "Anton"]
+        },
+        "text": {
+          "trait": "a sturdy grotesque for specs and body",
+          "families": ["Archivo", "Chivo"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "sharp",
+      "surfaces": "Yellow bands for the model range and service plan; white for specs; ink buttons; hairlines in tables.",
+      "imagery": "The bike side-on against yellow, details in close-up, and riders photographed on real streets.",
+      "motion": "Feedback at 3; at 4 to 5, the hero entrance and one moment; at 6 to 7, a scroll-linked frame swap across the components.",
+      "signature_move": "The bike side-on across the full width of a yellow band, parts called out with lines drawn in code.",
+      "avoid": ["Yellow text on white, which no one can read", "Below variance 8, only when the brand owns the yellow"]
+    },
+    {
+      "id": "clay-court",
+      "name": "Clay court",
+      "summary": "Clay red grounds trimmed with court green, for tennis clubs, padel venues and coaching.",
+      "fits": {
+        "kinds": ["place", "service"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [7, 10],
+        "motion": [2, 6],
+        "density": [4, 6]
+      },
+      "colour_strategy": "committed",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.985 0.008 50)",
+        "foreground": "oklch(0.200 0.019 50)",
+        "card": "oklch(1.000 0.000 50)",
+        "card-foreground": "oklch(0.200 0.019 50)",
+        "muted": "oklch(0.945 0.014 50)",
+        "muted-foreground": "oklch(0.470 0.026 50)",
+        "primary": "oklch(0.400 0.090 155)",
+        "primary-foreground": "oklch(0.985 0.009 155)",
+        "secondary": "oklch(0.680 0.140 42)",
+        "secondary-foreground": "oklch(0.170 0.040 42)",
+        "accent": "oklch(0.950 0.025 42)",
+        "accent-foreground": "oklch(0.220 0.040 42)",
+        "border": "oklch(0.900 0.017 50)",
+        "ring": "oklch(0.400 0.090 155)"
+      },
+      "type": {
+        "display": {
+          "trait": "a capitals-only condensed display face",
+          "families": ["Bebas Neue", "Anton"]
+        },
+        "text": {
+          "trait": "a grotesque with good figures for court times",
+          "families": ["Work Sans", "Epilogue"]
+        },
+        "weights": [400, 500],
+        "case": "capitals for display heads only (a capitals face); everything at 15px and under in sentence case"
+      },
+      "radius": "square",
+      "surfaces": "Clay bands hold the booking and membership sections; white elsewhere; hairlines part the timetable rows.",
+      "imagery": "Photographs of play on the actual courts, with the surface and lines in frame.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment; at 6, one reveal family on three sections at most.",
+      "signature_move": "A court booking grid on a clay band, free slots in white, the next free hour named in the headline.",
+      "avoid": ["Ball and racket icons as decoration", "Below variance 8, only when the club already owns this colour"]
+    },
+    {
+      "id": "mint-wallet",
+      "name": "Mint wallet",
+      "summary": "Mint grounds and deep green type for consumer money apps that want to feel calm, not corporate.",
+      "fits": {
+        "kinds": ["software"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "waitlist", "pricing"]
+      },
+      "dials": {
+        "variance": [7, 10],
+        "motion": [3, 7],
+        "density": [3, 5]
+      },
+      "colour_strategy": "committed",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.010 170)",
+        "foreground": "oklch(0.200 0.016 170)",
+        "card": "oklch(1.000 0.000 170)",
+        "card-foreground": "oklch(0.200 0.016 170)",
+        "muted": "oklch(0.955 0.012 170)",
+        "muted-foreground": "oklch(0.470 0.022 170)",
+        "primary": "oklch(0.420 0.082 172)",
+        "primary-foreground": "oklch(0.985 0.009 172)",
+        "secondary": "oklch(0.880 0.090 168)",
+        "secondary-foreground": "oklch(0.220 0.048 168)",
+        "accent": "oklch(0.950 0.030 168)",
+        "accent-foreground": "oklch(0.220 0.045 168)",
+        "border": "oklch(0.900 0.014 170)",
+        "ring": "oklch(0.420 0.082 172)"
+      },
+      "type": {
+        "display": {
+          "trait": "a grotesque with a sharpness axis and friendly figures",
+          "families": ["Geologica", "Be Vietnam Pro"]
+        },
+        "text": {
+          "trait": "the same family at 400, figures tabular in amounts",
+          "families": ["Geologica", "Be Vietnam Pro"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "round",
+      "surfaces": "Mint bands for the hero and the closing call; white cards with a hairline elsewhere.",
+      "imagery": "The app on a phone held in a hand, screens from the brief only, balances marked as placeholders.",
+      "motion": "Feedback at 3; at 4 to 5, the hero entrance and one moment; at 6 to 7, the phone screens step through as a scroll-linked moment.",
+      "signature_move": "A phone in the hero whose screen steps through three supplied app states as the page moves.",
+      "avoid": ["Coins, piggy banks and rising arrows", "Below variance 8, only when the brand owns the mint"]
+    },
+    {
+      "id": "conservatory",
+      "name": "Conservatory",
+      "summary": "Deep botanical green bands with an engraved serif, for skincare, tea and plant-based products.",
+      "fits": {
+        "kinds": ["product"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [7, 10],
+        "motion": [2, 5],
+        "density": [3, 5]
+      },
+      "colour_strategy": "committed",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.985 0.010 145)",
+        "foreground": "oklch(0.200 0.016 145)",
+        "card": "oklch(1.000 0.000 145)",
+        "card-foreground": "oklch(0.200 0.016 145)",
+        "muted": "oklch(0.950 0.012 145)",
+        "muted-foreground": "oklch(0.470 0.022 145)",
+        "primary": "oklch(0.450 0.090 148)",
+        "primary-foreground": "oklch(0.985 0.009 148)",
+        "secondary": "oklch(0.340 0.060 150)",
+        "secondary-foreground": "oklch(0.960 0.012 150)",
+        "accent": "oklch(0.950 0.025 148)",
+        "accent-foreground": "oklch(0.220 0.040 148)",
+        "border": "oklch(0.900 0.014 145)",
+        "ring": "oklch(0.450 0.090 148)"
+      },
+      "type": {
+        "display": {
+          "trait": "a revival serif with engraved detail",
+          "families": ["Ibarra Real Nova", "Libre Caslon Display"]
+        },
+        "text": {
+          "trait": "a soft sans for ingredients and prices",
+          "families": ["Mulish", "Nunito Sans"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "soft",
+      "surfaces": "Deep green bands with light type for story and ingredients; white cards with a hairline for products.",
+      "imagery": "Products photographed on green and on stone, ingredients as real photographs, never drawn.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment where the ingredient list opens beside the product.",
+      "signature_move": "An ingredients panel on a deep green band: each ingredient named, where it is grown, and why it is there.",
+      "avoid": ["Leaf silhouettes as decoration", "Below variance 8, only when the brand owns the green"]
+    },
+    {
+      "id": "poster-yellow",
+      "name": "Poster yellow",
+      "summary": "The whole page in yellow with black type, like a street poster, for festivals, events and loud brands.",
+      "fits": {
+        "kinds": ["place", "service", "product"],
+        "visitor_modes": ["persuade", "experience"],
+        "page_types": ["landing", "waitlist"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [3, 7],
+        "density": [3, 6]
+      },
+      "colour_strategy": "drenched",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.910 0.150 100)",
+        "foreground": "oklch(0.200 0.040 100)",
+        "card": "oklch(0.960 0.070 100)",
+        "card-foreground": "oklch(0.200 0.040 100)",
+        "muted": "oklch(0.860 0.150 100)",
+        "muted-foreground": "oklch(0.380 0.060 100)",
+        "primary": "oklch(0.220 0.030 100)",
+        "primary-foreground": "oklch(0.985 0.003 100)",
+        "secondary": "oklch(0.530 0.200 28)",
+        "secondary-foreground": "oklch(0.960 0.015 28)",
+        "accent": "oklch(0.870 0.150 100)",
+        "accent-foreground": "oklch(0.220 0.045 100)",
+        "border": "oklch(0.750 0.120 100)",
+        "ring": "oklch(0.220 0.030 100)"
+      },
+      "type": {
+        "display": {
+          "trait": "a heavy grotesque made for large sizes",
+          "families": ["Dela Gothic One", "Bowlby One"]
+        },
+        "text": {
+          "trait": "a plain grotesque for line-ups and practical details",
+          "families": ["Epilogue", "Chivo"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "square",
+      "surfaces": "Yellow everywhere; ink rules part sections; a paler yellow card for tickets; no shadow.",
+      "imagery": "Photographs of the event or product treated in full colour, set on the yellow with a 1px ink edge.",
+      "motion": "Feedback at 3; at 4 to 5, the hero entrance and one moment; at 6 to 7, the date line slides once as the visitor reaches it.",
+      "signature_move": "The date, place and headline set at poster scale across the first screen, nothing else above the fold but the ticket button.",
+      "avoid": ["Yellow on white anywhere on the page", "Halftone or grunge overlays standing in for photographs"]
+    },
+    {
+      "id": "sugar-pink",
+      "name": "Sugar pink",
+      "summary": "A pale pink ground with raspberry buttons for bakeries, sweet shops and cosmetics.",
+      "fits": {
+        "kinds": ["product", "place"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [2, 6],
+        "density": [3, 5]
+      },
+      "colour_strategy": "drenched",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.910 0.050 355)",
+        "foreground": "oklch(0.210 0.040 355)",
+        "card": "oklch(0.960 0.021 355)",
+        "card-foreground": "oklch(0.210 0.040 355)",
+        "muted": "oklch(0.870 0.065 355)",
+        "muted-foreground": "oklch(0.420 0.070 355)",
+        "primary": "oklch(0.450 0.170 0)",
+        "primary-foreground": "oklch(0.985 0.006 0)",
+        "secondary": "oklch(0.930 0.050 165)",
+        "secondary-foreground": "oklch(0.220 0.035 165)",
+        "accent": "oklch(0.880 0.060 355)",
+        "accent-foreground": "oklch(0.220 0.045 355)",
+        "border": "oklch(0.800 0.070 355)",
+        "ring": "oklch(0.450 0.170 0)"
+      },
+      "type": {
+        "display": {
+          "trait": "a sharp, high-contrast display serif",
+          "families": ["Gloock", "Yeseva One"]
+        },
+        "text": {
+          "trait": "a rounded geometric sans for prices and allergens",
+          "families": ["Urbanist", "Outfit"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "round",
+      "surfaces": "Pink throughout; lighter pink cards; a mint band only for delivery details.",
+      "imagery": "Cakes and products photographed on pink, overhead and at 45 degrees, in the same light.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment; at 6, one reveal family on three sections at most.",
+      "signature_move": "This week's bakes as a grid of overhead photographs on the pink, each with name, price and allergens.",
+      "avoid": ["Sprinkles and sparkles drawn in code", "Pink on white text anywhere"]
+    },
+    {
+      "id": "open-sky",
+      "name": "Open sky",
+      "summary": "A pale sky ground with deep blue actions for consumer apps and simple services opening a waitlist.",
+      "fits": {
+        "kinds": ["software", "service"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["waitlist", "landing"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [3, 6],
+        "density": [1, 3]
+      },
+      "colour_strategy": "drenched",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.910 0.050 230)",
+        "foreground": "oklch(0.200 0.040 230)",
+        "card": "oklch(0.970 0.016 230)",
+        "card-foreground": "oklch(0.200 0.040 230)",
+        "muted": "oklch(0.870 0.060 230)",
+        "muted-foreground": "oklch(0.420 0.060 232)",
+        "primary": "oklch(0.400 0.114 250)",
+        "primary-foreground": "oklch(0.985 0.006 250)",
+        "secondary": "oklch(0.950 0.030 230)",
+        "secondary-foreground": "oklch(0.220 0.025 230)",
+        "accent": "oklch(0.880 0.060 230)",
+        "accent-foreground": "oklch(0.220 0.045 230)",
+        "border": "oklch(0.800 0.060 230)",
+        "ring": "oklch(0.400 0.114 250)"
+      },
+      "type": {
+        "display": {
+          "trait": "one wide geometric sans with a large x-height",
+          "families": ["Readex Pro", "Sora"]
+        },
+        "text": {
+          "trait": "the same family at 400",
+          "families": ["Readex Pro", "Sora"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "round",
+      "surfaces": "Sky ground; one lighter card for the sign-up; no other surfaces.",
+      "imagery": "One supplied screen of the app in a phone, or none at all on a type-led waitlist.",
+      "motion": "Feedback at 3; at 4 to 5, the hero entrance and one moment where the sign-up confirms in place; at 6, one quiet reveal.",
+      "signature_move": "A single sentence of what the app does at poster size, with the email field directly under it.",
+      "avoid": ["Clouds and sky illustrations", "Counters of people waiting that the brief did not supply"]
+    },
+    {
+      "id": "apricot-shop",
+      "name": "Apricot shop",
+      "summary": "Apricot grounds and brick-brown actions for direct-to-customer goods sold from one page.",
+      "fits": {
+        "kinds": ["product"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [2, 6],
+        "density": [3, 6]
+      },
+      "colour_strategy": "drenched",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.900 0.060 62)",
+        "foreground": "oklch(0.210 0.030 62)",
+        "card": "oklch(0.960 0.024 62)",
+        "card-foreground": "oklch(0.210 0.030 62)",
+        "muted": "oklch(0.860 0.075 62)",
+        "muted-foreground": "oklch(0.420 0.060 58)",
+        "primary": "oklch(0.400 0.100 35)",
+        "primary-foreground": "oklch(0.985 0.006 35)",
+        "secondary": "oklch(0.920 0.040 160)",
+        "secondary-foreground": "oklch(0.220 0.030 160)",
+        "accent": "oklch(0.870 0.070 62)",
+        "accent-foreground": "oklch(0.220 0.045 62)",
+        "border": "oklch(0.790 0.070 62)",
+        "ring": "oklch(0.400 0.100 35)"
+      },
+      "type": {
+        "display": {
+          "trait": "a sturdy text serif with display weights",
+          "families": ["Petrona", "Brygada 1918"]
+        },
+        "text": {
+          "trait": "a clear grotesque for specifications",
+          "families": ["Figtree", "Instrument Sans"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "soft",
+      "surfaces": "Apricot ground, lighter apricot cards with a hairline, a pale green band for delivery and returns.",
+      "imagery": "The product photographed on apricot and in use at home, the same light in every shot.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment; at 6, one reveal family on three sections at most.",
+      "signature_move": "A product stage in the hero: the item photographed straight on, with price, size and delivery date beside it.",
+      "avoid": ["Rating stars with invented scores", "A second accent colour for sale labels"]
+    },
+    {
+      "id": "sage-room",
+      "name": "Sage room",
+      "summary": "A soft sage ground and a fine roman for spas, therapists and wellness studios.",
+      "fits": {
+        "kinds": ["service", "place"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [1, 4],
+        "density": [2, 4]
+      },
+      "colour_strategy": "drenched",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.910 0.040 155)",
+        "foreground": "oklch(0.210 0.030 155)",
+        "card": "oklch(0.960 0.020 155)",
+        "card-foreground": "oklch(0.210 0.030 155)",
+        "muted": "oklch(0.870 0.050 155)",
+        "muted-foreground": "oklch(0.420 0.050 155)",
+        "primary": "oklch(0.380 0.070 160)",
+        "primary-foreground": "oklch(0.985 0.007 160)",
+        "secondary": "oklch(0.940 0.020 80)",
+        "secondary-foreground": "oklch(0.220 0.020 80)",
+        "accent": "oklch(0.880 0.050 155)",
+        "accent-foreground": "oklch(0.220 0.045 155)",
+        "border": "oklch(0.800 0.050 155)",
+        "ring": "oklch(0.380 0.070 160)"
+      },
+      "type": {
+        "display": {
+          "trait": "a refined roman with flared strokes",
+          "families": ["Marcellus", "Italiana"]
+        },
+        "text": {
+          "trait": "a gentle geometric sans for treatments and prices",
+          "families": ["Mulish", "Jost"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "soft",
+      "surfaces": "Sage throughout, lighter sage cards for treatments, a pale stone band for booking.",
+      "imagery": "Photographs of the rooms and hands at work, soft daylight, no faces with closed eyes.",
+      "motion": "Feedback only at 1 to 3; at 4, the hero entrance and one moment where the treatment list opens to durations.",
+      "signature_move": "A treatment menu with duration and price set like a restaurant menu, one booking button per treatment.",
+      "avoid": ["Lotus, stones and water drops as imagery", "Slow drifting motion meant to feel calming"]
+    },
+    {
+      "id": "terminal-night",
+      "name": "Terminal night",
+      "summary": "A green-tinted dark theme with a lime action for command-line tools and developer platforms.",
+      "fits": {
+        "kinds": ["software"],
+        "visitor_modes": ["persuade", "operate"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [4, 8],
+        "motion": [3, 8],
+        "density": [5, 8]
+      },
+      "colour_strategy": "restrained",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.160 0.008 150)",
+        "foreground": "oklch(0.940 0.006 150)",
+        "card": "oklch(0.190 0.008 150)",
+        "card-foreground": "oklch(0.940 0.006 150)",
+        "muted": "oklch(0.210 0.010 150)",
+        "muted-foreground": "oklch(0.720 0.018 150)",
+        "primary": "oklch(0.820 0.170 142)",
+        "primary-foreground": "oklch(0.170 0.040 142)",
+        "secondary": "oklch(0.270 0.020 150)",
+        "secondary-foreground": "oklch(0.960 0.004 150)",
+        "accent": "oklch(0.230 0.020 142)",
+        "accent-foreground": "oklch(0.950 0.006 142)",
+        "border": "oklch(0.270 0.011 150)",
+        "ring": "oklch(0.820 0.170 142)"
+      },
+      "type": {
+        "display": {
+          "trait": "one tight grotesque with a technical feel",
+          "families": ["Familjen Grotesk", "Schibsted Grotesk"]
+        },
+        "text": {
+          "trait": "the same family, commands in the system monospace stack",
+          "families": ["Familjen Grotesk", "Schibsted Grotesk"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "sharp",
+      "surfaces": "Raised panels 3% lighter than the ground, a white ring at 8% on cards, no drop shadow.",
+      "imagery": "Real terminal sessions and screens of the product, recorded or set as live text, never pictures of code.",
+      "motion": "Feedback at 3; at 4 to 5, the hero entrance and one moment; at 6 to 7, one reveal family; at 8, a pinned three-step install sequence.",
+      "signature_move": "An install command in the hero that copies on click and shows its real output underneath.",
+      "avoid": ["Matrix-style rain or glowing text", "Green body text, which tires the eye: green is for actions only"]
+    },
+    {
+      "id": "server-room",
+      "name": "Server room",
+      "summary": "A cool blue-black theme with a cyan action for infrastructure, observability and data tools.",
+      "fits": {
+        "kinds": ["software", "hardware"],
+        "visitor_modes": ["persuade", "operate"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [3, 7],
+        "motion": [2, 7],
+        "density": [6, 9]
+      },
+      "colour_strategy": "restrained",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.170 0.012 220)",
+        "foreground": "oklch(0.950 0.010 220)",
+        "card": "oklch(0.200 0.012 220)",
+        "card-foreground": "oklch(0.950 0.010 220)",
+        "muted": "oklch(0.220 0.014 220)",
+        "muted-foreground": "oklch(0.730 0.026 220)",
+        "primary": "oklch(0.800 0.110 212)",
+        "primary-foreground": "oklch(0.170 0.033 212)",
+        "secondary": "oklch(0.280 0.030 220)",
+        "secondary-foreground": "oklch(0.960 0.006 220)",
+        "accent": "oklch(0.240 0.025 212)",
+        "accent-foreground": "oklch(0.950 0.007 212)",
+        "border": "oklch(0.280 0.017 220)",
+        "ring": "oklch(0.800 0.110 212)"
+      },
+      "type": {
+        "display": {
+          "trait": "a squared, technical display face",
+          "families": ["Chakra Petch", "Tomorrow"]
+        },
+        "text": {
+          "trait": "a neutral grotesque for dense tables and docs",
+          "families": ["IBM Plex Sans", "Fira Sans"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "sharp",
+      "surfaces": "Panels in 3% steps above the ground with a white ring at 8%; tables on the card step.",
+      "imagery": "Dashboards and topology diagrams of the real product; diagrams drawn in code where the brief gives the parts.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment; at 6 to 7, one reveal family on three sections at most.",
+      "signature_move": "A live-looking status board in the hero: services, latency and uptime from supplied figures, set tabular.",
+      "avoid": ["Glowing world maps with arcs", "Uptime figures the brief did not supply"]
+    },
+    {
+      "id": "deep-field",
+      "name": "Deep field",
+      "summary": "A deep navy theme with a sky-blue action and one declared light, for AI and data products.",
+      "fits": {
+        "kinds": ["software"],
+        "visitor_modes": ["persuade", "experience"],
+        "page_types": ["landing", "waitlist"]
+      },
+      "dials": {
+        "variance": [5, 9],
+        "motion": [4, 9],
+        "density": [3, 6]
+      },
+      "colour_strategy": "restrained",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.150 0.015 245)",
+        "foreground": "oklch(0.950 0.012 245)",
+        "card": "oklch(0.180 0.015 245)",
+        "card-foreground": "oklch(0.950 0.012 245)",
+        "muted": "oklch(0.200 0.018 245)",
+        "muted-foreground": "oklch(0.720 0.033 245)",
+        "primary": "oklch(0.760 0.120 238)",
+        "primary-foreground": "oklch(0.170 0.036 238)",
+        "secondary": "oklch(0.270 0.040 238)",
+        "secondary-foreground": "oklch(0.960 0.008 238)",
+        "accent": "oklch(0.230 0.030 238)",
+        "accent-foreground": "oklch(0.950 0.009 238)",
+        "border": "oklch(0.270 0.021 245)",
+        "ring": "oklch(0.760 0.120 238)"
+      },
+      "type": {
+        "display": {
+          "trait": "a contemporary grotesque with a distinct display cut",
+          "families": ["Funnel Display", "Sora"]
+        },
+        "text": {
+          "trait": "its text companion for long lines",
+          "families": ["Funnel Sans", "Figtree"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "soft",
+      "surfaces": "Lightness steps of 3% for raised panels, a white ring at 8%, an opaque nav; the declared light is the page's one effect.",
+      "imagery": "The product's own outputs shown at full size, one supplied example per section.",
+      "motion": "Hero entrance and one moment at 4 to 5; one reveal family at 6 to 7; at 8 to 9, one pinned sequence and one ambient light loop of 8s or longer.",
+      "signature_move": "One soft light declared as the signature, sitting behind the hero output and nowhere else.",
+      "avoid": ["Neural-network node drawings and floating orbs", "Purple-to-blue gradients"]
+    },
+    {
+      "id": "after-hours",
+      "name": "After hours",
+      "summary": "Emerald on near-black for fintech dashboards, trading tools and budgeting software.",
+      "fits": {
+        "kinds": ["software"],
+        "visitor_modes": ["persuade", "operate"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [3, 6],
+        "motion": [2, 6],
+        "density": [6, 9]
+      },
+      "colour_strategy": "restrained",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.150 0.010 170)",
+        "foreground": "oklch(0.950 0.008 170)",
+        "card": "oklch(0.180 0.010 170)",
+        "card-foreground": "oklch(0.950 0.008 170)",
+        "muted": "oklch(0.200 0.012 170)",
+        "muted-foreground": "oklch(0.720 0.022 170)",
+        "primary": "oklch(0.780 0.140 162)",
+        "primary-foreground": "oklch(0.170 0.040 162)",
+        "secondary": "oklch(0.270 0.030 165)",
+        "secondary-foreground": "oklch(0.960 0.006 165)",
+        "accent": "oklch(0.230 0.025 162)",
+        "accent-foreground": "oklch(0.950 0.007 162)",
+        "border": "oklch(0.270 0.014 170)",
+        "ring": "oklch(0.780 0.140 162)"
+      },
+      "type": {
+        "display": {
+          "trait": "the display cut of a two-cut grotesque",
+          "families": ["Wix Madefor Display", "Manrope"]
+        },
+        "text": {
+          "trait": "the text cut, figures tabular",
+          "families": ["Wix Madefor Text", "Manrope"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "sharp",
+      "surfaces": "Panels 3% above the ground with a white ring at 8%; data tables on the card step; no shadow.",
+      "imagery": "Screens of the dashboard at real size with figures marked as placeholders unless supplied.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment; at 6, a chart line draws once on entering.",
+      "signature_move": "A chart drawn in code from supplied data, the one emerald line against neutral grid values.",
+      "avoid": ["Red and green as the only signal of loss and gain", "Invented returns or performance claims"]
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "summary": "Neutral graphite with a cool blue action for laptops, phones and their accessories.",
+      "fits": {
+        "kinds": ["hardware", "product"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [4, 8],
+        "motion": [3, 9],
+        "density": [2, 5]
+      },
+      "colour_strategy": "restrained",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.180 0.004 255)",
+        "foreground": "oklch(0.960 0.003 255)",
+        "card": "oklch(0.210 0.004 255)",
+        "card-foreground": "oklch(0.960 0.003 255)",
+        "muted": "oklch(0.230 0.005 255)",
+        "muted-foreground": "oklch(0.740 0.009 255)",
+        "primary": "oklch(0.720 0.130 252)",
+        "primary-foreground": "oklch(0.170 0.039 252)",
+        "secondary": "oklch(0.290 0.010 255)",
+        "secondary-foreground": "oklch(0.960 0.002 255)",
+        "accent": "oklch(0.250 0.010 252)",
+        "accent-foreground": "oklch(0.950 0.003 252)",
+        "border": "oklch(0.300 0.006 255)",
+        "ring": "oklch(0.720 0.130 252)"
+      },
+      "type": {
+        "display": {
+          "trait": "a rational grotesque that holds large sizes",
+          "families": ["Hanken Grotesk", "Albert Sans"]
+        },
+        "text": {
+          "trait": "the same family at 400",
+          "families": ["Hanken Grotesk", "Albert Sans"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "soft",
+      "surfaces": "Graphite steps 3% apart for each raised surface, a white ring at 8%, product shots set straight on the ground.",
+      "imagery": "Product renders or studio photographs on near-black, lit from one side, the material legible.",
+      "motion": "Hero entrance and one moment at 4 to 5; one reveal family at 6 to 7; at 8 to 9, one pinned product turn of three views.",
+      "signature_move": "The device turning through three supplied views as one pinned sequence, a fact beside each view.",
+      "avoid": ["Glowing outlines around the product", "Dark text on the dark ground for spec tables"]
+    },
+    {
+      "id": "observatory",
+      "name": "Observatory",
+      "summary": "Amber on deep blue-black, the colour of a red-lit dome, for optics, cameras and instruments.",
+      "fits": {
+        "kinds": ["hardware"],
+        "visitor_modes": ["persuade", "read"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [4, 8],
+        "motion": [2, 8],
+        "density": [4, 7]
+      },
+      "colour_strategy": "restrained",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.140 0.012 255)",
+        "foreground": "oklch(0.940 0.010 255)",
+        "card": "oklch(0.170 0.012 255)",
+        "card-foreground": "oklch(0.940 0.010 255)",
+        "muted": "oklch(0.190 0.014 255)",
+        "muted-foreground": "oklch(0.710 0.026 255)",
+        "primary": "oklch(0.800 0.140 75)",
+        "primary-foreground": "oklch(0.170 0.040 75)",
+        "secondary": "oklch(0.270 0.030 255)",
+        "secondary-foreground": "oklch(0.960 0.006 255)",
+        "accent": "oklch(0.220 0.025 75)",
+        "accent-foreground": "oklch(0.950 0.007 75)",
+        "border": "oklch(0.260 0.017 255)",
+        "ring": "oklch(0.800 0.140 75)"
+      },
+      "type": {
+        "display": {
+          "trait": "a wide, engineered display face",
+          "families": ["Michroma", "Oxanium"]
+        },
+        "text": {
+          "trait": "a technical sans for specifications",
+          "families": ["Saira", "Barlow"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "sharp",
+      "surfaces": "Panels 3% above the ground, white ring at 8%; spec tables on the card step with hairline rows.",
+      "imagery": "Images made with the instrument, credited, beside the instrument photographed in the dark.",
+      "motion": "Feedback at 2 to 3; hero entrance and one moment at 4 to 5; one reveal family at 6 to 7; at 8, one pinned comparison of images.",
+      "signature_move": "A pair of images taken with and without the instrument, compared by a drag handle.",
+      "avoid": ["Star fields as background decoration", "Amber body text: amber is for actions and marks"]
+    },
+    {
+      "id": "cockpit",
+      "name": "Cockpit",
+      "summary": "Signal yellow on warm black for drones, electric vehicles and field equipment.",
+      "fits": {
+        "kinds": ["hardware", "gaming"],
+        "visitor_modes": ["persuade", "experience"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [5, 9],
+        "motion": [3, 9],
+        "density": [4, 7]
+      },
+      "colour_strategy": "restrained",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.170 0.006 95)",
+        "foreground": "oklch(0.950 0.005 95)",
+        "card": "oklch(0.200 0.006 95)",
+        "card-foreground": "oklch(0.950 0.005 95)",
+        "muted": "oklch(0.220 0.007 95)",
+        "muted-foreground": "oklch(0.730 0.013 95)",
+        "primary": "oklch(0.880 0.160 100)",
+        "primary-foreground": "oklch(0.170 0.040 100)",
+        "secondary": "oklch(0.280 0.020 95)",
+        "secondary-foreground": "oklch(0.960 0.004 95)",
+        "accent": "oklch(0.240 0.030 100)",
+        "accent-foreground": "oklch(0.950 0.009 100)",
+        "border": "oklch(0.290 0.008 95)",
+        "ring": "oklch(0.880 0.160 100)"
+      },
+      "type": {
+        "display": {
+          "trait": "a condensed technical face for readouts",
+          "families": ["Saira Condensed", "Barlow Semi Condensed"]
+        },
+        "text": {
+          "trait": "a squared sans for body and specs",
+          "families": ["Titillium Web", "Exo 2"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "sharp",
+      "surfaces": "Lightness steps for panels, a white ring at 8%; readouts in yellow on the card step.",
+      "imagery": "Footage stills and photographs of the machine in use outdoors, plus readouts drawn in code.",
+      "motion": "Hero entrance and one moment at 4 to 5; one reveal family at 6 to 7; at 8 to 9, a pinned three-screen flight sequence and one ambient readout loop.",
+      "signature_move": "A readout strip under the hero (range, speed, weight) in condensed yellow figures.",
+      "avoid": ["HUD frames and crosshairs around everything", "Yellow text smaller than 18px on the dark ground for long reading"]
+    },
+    {
+      "id": "studio-monitor",
+      "name": "Studio monitor",
+      "summary": "Warm black and an off-white action, for audio equipment and quiet, serious hardware.",
+      "fits": {
+        "kinds": ["hardware", "product"],
+        "visitor_modes": ["persuade", "experience"],
+        "page_types": ["landing", "pricing"]
+      },
+      "dials": {
+        "variance": [4, 8],
+        "motion": [2, 7],
+        "density": [3, 5]
+      },
+      "colour_strategy": "restrained",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.160 0.008 60)",
+        "foreground": "oklch(0.940 0.006 60)",
+        "card": "oklch(0.190 0.008 60)",
+        "card-foreground": "oklch(0.940 0.006 60)",
+        "muted": "oklch(0.210 0.010 60)",
+        "muted-foreground": "oklch(0.720 0.018 60)",
+        "primary": "oklch(0.920 0.012 70)",
+        "primary-foreground": "oklch(0.170 0.004 70)",
+        "secondary": "oklch(0.270 0.015 60)",
+        "secondary-foreground": "oklch(0.960 0.003 60)",
+        "accent": "oklch(0.230 0.010 60)",
+        "accent-foreground": "oklch(0.950 0.003 60)",
+        "border": "oklch(0.280 0.011 60)",
+        "ring": "oklch(0.920 0.012 70)"
+      },
+      "type": {
+        "display": {
+          "trait": "a grotesque with tight, even rhythm",
+          "families": ["Epilogue", "Archivo"]
+        },
+        "text": {
+          "trait": "the same family at 400",
+          "families": ["Epilogue", "Archivo"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "square",
+      "surfaces": "Warm black with raised steps of 3% and a white ring at 8%; buttons are off-white with dark labels.",
+      "imagery": "Equipment photographed in a real studio, controls in close-up, cables visible.",
+      "motion": "Feedback at 2 to 3; hero entrance and one moment at 4 to 5; at 6 to 7, a sample player whose waveform draws from the supplied audio.",
+      "signature_move": "A listening section with three supplied audio samples and a plain player for each.",
+      "avoid": ["Sound waves as decoration", "Autoplaying audio"]
+    },
+    {
+      "id": "racing-line",
+      "name": "Racing line",
+      "summary": "Hot red on charcoal with a slanted display face for racing games and sim hardware.",
+      "fits": {
+        "kinds": ["gaming", "hardware"],
+        "visitor_modes": ["persuade", "experience"],
+        "page_types": ["landing", "waitlist"]
+      },
+      "dials": {
+        "variance": [5, 9],
+        "motion": [4, 9],
+        "density": [4, 7]
+      },
+      "colour_strategy": "restrained",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.160 0.006 25)",
+        "foreground": "oklch(0.950 0.005 25)",
+        "card": "oklch(0.190 0.006 25)",
+        "card-foreground": "oklch(0.950 0.005 25)",
+        "muted": "oklch(0.210 0.007 25)",
+        "muted-foreground": "oklch(0.720 0.013 25)",
+        "primary": "oklch(0.660 0.210 28)",
+        "primary-foreground": "oklch(0.170 0.040 28)",
+        "secondary": "oklch(0.270 0.015 25)",
+        "secondary-foreground": "oklch(0.960 0.003 25)",
+        "accent": "oklch(0.230 0.020 28)",
+        "accent-foreground": "oklch(0.950 0.006 28)",
+        "border": "oklch(0.280 0.008 25)",
+        "ring": "oklch(0.660 0.210 28)"
+      },
+      "type": {
+        "display": {
+          "trait": "a forward-leaning heavy display face",
+          "families": ["Russo One", "Racing Sans One"]
+        },
+        "text": {
+          "trait": "a squared sans for specs and patch notes",
+          "families": ["Exo 2", "Rajdhani"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "sharp",
+      "surfaces": "Charcoal steps 3% apart, a white ring at 8%; no shadow; red only on actions and lap marks.",
+      "imagery": "The game's own captures or the rig photographed in use, one supplied clip in the hero.",
+      "motion": "Hero entrance and one moment at 4 to 5; one reveal family at 6 to 7; at 8 to 9, a pinned three-corner sequence and one ambient loop.",
+      "signature_move": "A lap-time board drawn in code from supplied times, the fastest line in red.",
+      "avoid": ["Speed lines and motion blur effects", "Invented lap records"]
+    },
+    {
+      "id": "night-venue",
+      "name": "Night venue",
+      "summary": "Brass on warm black for cocktail bars, jazz clubs and evening venues seen at night.",
+      "fits": {
+        "kinds": ["place", "service"],
+        "visitor_modes": ["experience", "persuade"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [4, 8],
+        "motion": [1, 5],
+        "density": [3, 5]
+      },
+      "colour_strategy": "restrained",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.150 0.012 50)",
+        "foreground": "oklch(0.940 0.010 50)",
+        "card": "oklch(0.180 0.012 50)",
+        "card-foreground": "oklch(0.940 0.010 50)",
+        "muted": "oklch(0.200 0.014 50)",
+        "muted-foreground": "oklch(0.720 0.026 50)",
+        "primary": "oklch(0.800 0.110 82)",
+        "primary-foreground": "oklch(0.170 0.033 82)",
+        "secondary": "oklch(0.270 0.030 20)",
+        "secondary-foreground": "oklch(0.960 0.006 20)",
+        "accent": "oklch(0.230 0.020 50)",
+        "accent-foreground": "oklch(0.950 0.006 50)",
+        "border": "oklch(0.270 0.017 50)",
+        "ring": "oklch(0.800 0.110 82)"
+      },
+      "type": {
+        "display": {
+          "trait": "a high-contrast serif with sharp joins",
+          "families": ["Hedvig Letters Serif", "Castoro"]
+        },
+        "text": {
+          "trait": "a quiet sans for the programme and opening hours",
+          "families": ["Afacad", "Radio Canada"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "square",
+      "surfaces": "Warm black throughout with 3% steps; a wine band only for private hire; no shadow.",
+      "imagery": "Photographs of the room at night in its own light, the band or bar staff mid-work.",
+      "motion": "Feedback at 1 to 3; at 4 to 5, the hero entrance and one moment where the programme switches between weeks.",
+      "signature_move": "This week's programme as a dated list with the doors time and price beside each night.",
+      "avoid": ["Neon glow and smoke effects", "Dark theme chosen for mood alone when the venue opens by day"]
+    },
+    {
+      "id": "cinema-house",
+      "name": "Cinema house",
+      "summary": "A deep red action on near-black with tall heads for independent cinemas and screening rooms.",
+      "fits": {
+        "kinds": ["place"],
+        "visitor_modes": ["experience", "persuade"],
+        "page_types": ["landing", "other"]
+      },
+      "dials": {
+        "variance": [4, 8],
+        "motion": [2, 6],
+        "density": [5, 8]
+      },
+      "colour_strategy": "restrained",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.140 0.010 20)",
+        "foreground": "oklch(0.950 0.008 20)",
+        "card": "oklch(0.170 0.010 20)",
+        "card-foreground": "oklch(0.950 0.008 20)",
+        "muted": "oklch(0.190 0.012 20)",
+        "muted-foreground": "oklch(0.720 0.022 20)",
+        "primary": "oklch(0.660 0.200 27)",
+        "primary-foreground": "oklch(0.170 0.040 27)",
+        "secondary": "oklch(0.270 0.020 20)",
+        "secondary-foreground": "oklch(0.960 0.004 20)",
+        "accent": "oklch(0.220 0.030 27)",
+        "accent-foreground": "oklch(0.950 0.009 27)",
+        "border": "oklch(0.260 0.014 20)",
+        "ring": "oklch(0.660 0.200 27)"
+      },
+      "type": {
+        "display": {
+          "trait": "a tall condensed grotesque for film titles",
+          "families": ["League Gothic", "Fjalla One"]
+        },
+        "text": {
+          "trait": "a neutral sans for times and certificates",
+          "families": ["Reddit Sans", "Gantari"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "square",
+      "surfaces": "Near-black with raised steps of 3% and a white ring at 8% on listing rows; no cards.",
+      "imagery": "Film stills supplied by the distributor, credited, and photographs of the screens and seats.",
+      "motion": "Feedback at 2 to 3; hero entrance and one moment at 4 to 5; at 6, the listings for a chosen day replace in place.",
+      "signature_move": "Today's screenings as a timetable of tall titles with times in a row beneath each.",
+      "avoid": ["Film reel and clapperboard icons", "Trailers that autoplay with sound"]
+    },
+    {
+      "id": "synth-lab",
+      "name": "Synth lab",
+      "summary": "Deep orange bands on warm black with a stencil-like display face for synthesisers and music hardware.",
+      "fits": {
+        "kinds": ["hardware", "product"],
+        "visitor_modes": ["persuade", "experience"],
+        "page_types": ["landing", "waitlist"]
+      },
+      "dials": {
+        "variance": [7, 10],
+        "motion": [4, 9],
+        "density": [4, 7]
+      },
+      "colour_strategy": "committed",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.160 0.012 50)",
+        "foreground": "oklch(0.950 0.010 50)",
+        "card": "oklch(0.190 0.012 50)",
+        "card-foreground": "oklch(0.950 0.010 50)",
+        "muted": "oklch(0.210 0.014 50)",
+        "muted-foreground": "oklch(0.720 0.026 50)",
+        "primary": "oklch(0.760 0.160 52)",
+        "primary-foreground": "oklch(0.170 0.040 52)",
+        "secondary": "oklch(0.420 0.120 45)",
+        "secondary-foreground": "oklch(0.960 0.015 45)",
+        "accent": "oklch(0.240 0.030 52)",
+        "accent-foreground": "oklch(0.950 0.009 52)",
+        "border": "oklch(0.280 0.017 50)",
+        "ring": "oklch(0.760 0.160 52)"
+      },
+      "type": {
+        "display": {
+          "trait": "a capitals display face with a signage feel",
+          "families": ["Bungee", "Tilt Warp"]
+        },
+        "text": {
+          "trait": "a round-shouldered sans for specs",
+          "families": ["Rubik", "Kanit"]
+        },
+        "weights": [400, 500],
+        "case": "capitals for the display face only (a capitals face); text in sentence case"
+      },
+      "radius": "round",
+      "surfaces": "Warm black with deep orange bands for each instrument; panels 3% lighter with a white ring at 8%.",
+      "imagery": "The instrument photographed top-down at true scale, patch cables and hands in frame.",
+      "motion": "Hero entrance and one moment at 4 to 5; one reveal family at 6 to 7; at 8 to 9, a pinned control tour and one ambient loop.",
+      "signature_move": "A playable sample of the instrument's sound tied to a photograph of its panel, each control labelled.",
+      "avoid": ["Waveform wallpaper", "Below variance 8, only when the brand owns the orange"]
+    },
+    {
+      "id": "forge-and-rune",
+      "name": "Forge and rune",
+      "summary": "Gold on oxblood and black with an inscriptional capitals face, for fantasy and role-playing games.",
+      "fits": {
+        "kinds": ["gaming"],
+        "visitor_modes": ["experience", "persuade"],
+        "page_types": ["landing", "waitlist"]
+      },
+      "dials": {
+        "variance": [7, 10],
+        "motion": [4, 9],
+        "density": [3, 6]
+      },
+      "colour_strategy": "committed",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.150 0.015 30)",
+        "foreground": "oklch(0.940 0.012 30)",
+        "card": "oklch(0.180 0.015 30)",
+        "card-foreground": "oklch(0.940 0.012 30)",
+        "muted": "oklch(0.200 0.018 30)",
+        "muted-foreground": "oklch(0.720 0.033 30)",
+        "primary": "oklch(0.800 0.120 85)",
+        "primary-foreground": "oklch(0.170 0.036 85)",
+        "secondary": "oklch(0.320 0.090 22)",
+        "secondary-foreground": "oklch(0.960 0.015 22)",
+        "accent": "oklch(0.230 0.030 85)",
+        "accent-foreground": "oklch(0.950 0.009 85)",
+        "border": "oklch(0.270 0.021 30)",
+        "ring": "oklch(0.800 0.120 85)"
+      },
+      "type": {
+        "display": {
+          "trait": "an inscriptional capitals serif",
+          "families": ["Cinzel", "Cinzel Decorative"]
+        },
+        "text": {
+          "trait": "a humanist sans with a calligraphic flavour for lore and store text",
+          "families": ["Alegreya Sans", "Spectral"]
+        },
+        "weights": [400, 500, 600],
+        "case": "capitals for the display face only (a capitals face); text in sentence case"
+      },
+      "radius": "square",
+      "surfaces": "Oxblood bands for each faction or chapter, black between, panels 3% lighter with a white ring at 8%.",
+      "imagery": "Key art and in-game captures from the brief, a supplied map where the game has one.",
+      "motion": "Hero entrance and one moment at 4 to 5; one reveal family at 6 to 7; at 8 to 9, one pinned chapter sequence and one ambient loop of 8s or longer from supplied key art.",
+      "signature_move": "The world map as a pinned sequence: three regions in turn, each with one line of lore and a capture.",
+      "avoid": ["Parchment textures and torn edges", "Below variance 8, only when the game owns this palette"]
+    },
+    {
+      "id": "esports-arena",
+      "name": "Esports arena",
+      "summary": "Acid lime actions over electric blue bands, for competitive games, teams and tournaments.",
+      "fits": {
+        "kinds": ["gaming"],
+        "visitor_modes": ["persuade", "experience"],
+        "page_types": ["landing", "waitlist", "other"]
+      },
+      "dials": {
+        "variance": [7, 10],
+        "motion": [5, 9],
+        "density": [5, 8]
+      },
+      "colour_strategy": "committed",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.150 0.012 258)",
+        "foreground": "oklch(0.950 0.010 258)",
+        "card": "oklch(0.180 0.012 258)",
+        "card-foreground": "oklch(0.950 0.010 258)",
+        "muted": "oklch(0.200 0.014 258)",
+        "muted-foreground": "oklch(0.720 0.026 258)",
+        "primary": "oklch(0.900 0.190 118)",
+        "primary-foreground": "oklch(0.170 0.040 118)",
+        "secondary": "oklch(0.360 0.136 258)",
+        "secondary-foreground": "oklch(0.960 0.015 258)",
+        "accent": "oklch(0.240 0.030 258)",
+        "accent-foreground": "oklch(0.950 0.009 258)",
+        "border": "oklch(0.270 0.017 258)",
+        "ring": "oklch(0.900 0.190 118)"
+      },
+      "type": {
+        "display": {
+          "trait": "a squared display face with angled cuts",
+          "families": ["Oxanium", "Orbitron"]
+        },
+        "text": {
+          "trait": "a condensed-leaning sans for brackets and stats",
+          "families": ["Anek Latin", "Bai Jamjuree"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "sharp",
+      "surfaces": "Electric blue bands for match days and the bracket; near-black elsewhere with 3% steps and a white ring at 8%.",
+      "imagery": "Match captures and player photographs supplied by the team, never stock gamers.",
+      "motion": "Hero entrance and one moment at 5; one reveal family at 6 to 7; at 8 to 9, a pinned bracket walk and one ambient loop.",
+      "signature_move": "The tournament bracket drawn in code on a blue band, the next match highlighted in lime.",
+      "avoid": ["Lightning bolts and glitch effects", "Below variance 8, only when the team owns these colours"]
+    },
+    {
+      "id": "arcade-cabinet",
+      "name": "Arcade cabinet",
+      "summary": "A deep blue ground, pink actions and a pixel display face for retro and indie arcade games.",
+      "fits": {
+        "kinds": ["gaming"],
+        "visitor_modes": ["experience", "persuade"],
+        "page_types": ["landing", "waitlist"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [4, 9],
+        "density": [3, 6]
+      },
+      "colour_strategy": "drenched",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.240 0.080 265)",
+        "foreground": "oklch(0.960 0.015 265)",
+        "card": "oklch(0.280 0.090 265)",
+        "card-foreground": "oklch(0.960 0.015 265)",
+        "muted": "oklch(0.300 0.090 265)",
+        "muted-foreground": "oklch(0.800 0.050 265)",
+        "primary": "oklch(0.800 0.136 350)",
+        "primary-foreground": "oklch(0.170 0.040 350)",
+        "secondary": "oklch(0.850 0.120 195)",
+        "secondary-foreground": "oklch(0.220 0.040 195)",
+        "accent": "oklch(0.320 0.090 265)",
+        "accent-foreground": "oklch(0.950 0.015 265)",
+        "border": "oklch(0.380 0.090 265)",
+        "ring": "oklch(0.800 0.136 350)"
+      },
+      "type": {
+        "display": {
+          "trait": "a pixel face used only at 32px and above",
+          "families": ["Press Start 2P", "Silkscreen"]
+        },
+        "text": {
+          "trait": "a plain geometric sans for everything readable",
+          "families": ["Sen", "Lexend"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "square",
+      "surfaces": "Blue throughout with lighter blue panels and a white ring at 8%; no shadow.",
+      "imagery": "Captures of the game at its native resolution, scaled by whole numbers so pixels stay square.",
+      "motion": "Hero entrance and one moment at 4 to 5; one reveal family at 6 to 7; at 8 to 9, one sprite loop of 8s or longer with a pause control.",
+      "signature_move": "A capture of the first level playing at integer scale, framed like a screen with the controls listed beside it.",
+      "avoid": ["Scanlines and CRT glow over the whole page", "Pixel type for body text"]
+    },
+    {
+      "id": "launch-countdown",
+      "name": "Launch countdown",
+      "summary": "A deep blue ground with white actions and gold figures for software waitlists before launch.",
+      "fits": {
+        "kinds": ["software", "gaming"],
+        "visitor_modes": ["persuade"],
+        "page_types": ["waitlist"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [3, 7],
+        "density": [1, 3]
+      },
+      "colour_strategy": "drenched",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.260 0.078 250)",
+        "foreground": "oklch(0.970 0.010 250)",
+        "card": "oklch(0.300 0.088 250)",
+        "card-foreground": "oklch(0.970 0.010 250)",
+        "muted": "oklch(0.320 0.090 250)",
+        "muted-foreground": "oklch(0.820 0.040 250)",
+        "primary": "oklch(0.970 0.010 250)",
+        "primary-foreground": "oklch(0.260 0.078 250)",
+        "secondary": "oklch(0.850 0.130 85)",
+        "secondary-foreground": "oklch(0.220 0.050 85)",
+        "accent": "oklch(0.330 0.090 250)",
+        "accent-foreground": "oklch(0.950 0.015 250)",
+        "border": "oklch(0.400 0.080 250)",
+        "ring": "oklch(0.970 0.010 250)"
+      },
+      "type": {
+        "display": {
+          "trait": "one wide grotesque with sturdy figures",
+          "families": ["Commissioner", "Golos Text"]
+        },
+        "text": {
+          "trait": "the same family at 400",
+          "families": ["Commissioner", "Golos Text"]
+        },
+        "weights": [400, 500],
+        "case": "sentence case throughout"
+      },
+      "radius": "round",
+      "surfaces": "Blue throughout; one lighter panel for the sign-up with a white ring at 8%.",
+      "imagery": "One supplied screen of the product, or no image at all.",
+      "motion": "Feedback at 3; hero entrance and one moment at 4 to 5 (the sign-up confirming in place); at 6 to 7, one quiet reveal.",
+      "signature_move": "The launch date in large gold figures above the email field, written as a date, not a ticking timer.",
+      "avoid": ["A ticking countdown, which reads as false urgency", "Rocket illustrations"]
+    },
+    {
+      "id": "deep-sea",
+      "name": "Deep sea",
+      "summary": "Dark teal water with coral actions for exploration games and ocean-themed products.",
+      "fits": {
+        "kinds": ["gaming", "hardware"],
+        "visitor_modes": ["experience", "persuade"],
+        "page_types": ["landing", "waitlist"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [4, 9],
+        "density": [3, 6]
+      },
+      "colour_strategy": "drenched",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.250 0.046 215)",
+        "foreground": "oklch(0.960 0.015 215)",
+        "card": "oklch(0.290 0.053 215)",
+        "card-foreground": "oklch(0.960 0.015 215)",
+        "muted": "oklch(0.310 0.056 215)",
+        "muted-foreground": "oklch(0.800 0.040 215)",
+        "primary": "oklch(0.780 0.130 35)",
+        "primary-foreground": "oklch(0.170 0.040 35)",
+        "secondary": "oklch(0.850 0.100 180)",
+        "secondary-foreground": "oklch(0.220 0.042 180)",
+        "accent": "oklch(0.330 0.060 215)",
+        "accent-foreground": "oklch(0.950 0.015 215)",
+        "border": "oklch(0.390 0.060 215)",
+        "ring": "oklch(0.780 0.130 35)"
+      },
+      "type": {
+        "display": {
+          "trait": "a slab serif with a sturdy, salty character",
+          "families": ["Zilla Slab", "Bitter"]
+        },
+        "text": {
+          "trait": "a clear sans for store text and specs",
+          "families": ["Encode Sans", "Asap"]
+        },
+        "weights": [400, 500, 600],
+        "case": "sentence case throughout"
+      },
+      "radius": "soft",
+      "surfaces": "Teal throughout, lighter teal panels with a white ring at 8%; no shadow.",
+      "imagery": "Captures from the game or photographs of the device under water, supplied by the brief.",
+      "motion": "Hero entrance and one moment at 4 to 5; one reveal family at 6 to 7; at 8 to 9, a pinned descent of three depths and one ambient loop.",
+      "signature_move": "A pinned descent: three depths in turn, each with its capture and one line on what lives there.",
+      "avoid": ["Bubble particles and caustic light effects", "Coral text on teal below 18px"]
+    }
+  ]
+}

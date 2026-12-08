@@ -1,0 +1,1744 @@
+{
+  "version": 1,
+  "about": "Seventy-nine visual styles described in Devault's own words: what defines each, where it fits, its dial ranges, how it treats colour, type, surfaces and motion, which effect family it leans on and the house limit on it, and when the house allows it; the skill uses them to name and bound a direction, never as a plan.",
+  "styles": [
+    {
+      "id": "print-editorial",
+      "name": "Print editorial",
+      "summary": "A magazine page carried onto the screen: serif heads, columns of real reading, captions and rules.",
+      "defined_by": ["A serif display at large size against a quieter text face of another class", "Content set in columns with hairline rules between them", "Photographs with captions and credits, cropped with intent", "Pull quotes lifted from the supplied text, never invented", "Section openers that jump sharply in scale from the body"],
+      "fits": {
+        "kinds": ["service", "product", "place", "software"],
+        "visitor_modes": ["read", "persuade"]
+      },
+      "dials": {
+        "variance": [4, 8],
+        "motion": [1, 5],
+        "density": [4, 7]
+      },
+      "colour": "Restrained: near-black ink on white or a quiet tint, one hue for links and marks.",
+      "type": "A display serif with optical sizes and a text face of another class; body 18px in read mode.",
+      "surfaces": "Rules and white space instead of boxes; one muted panel at most.",
+      "motion": "Feedback up to 3; at 4 to 5, the hero entrance and one moment such as a photograph widening once.",
+      "effects": "None: photographs, rules and type carry it (E1, E6).",
+      "house_note": "Freely, on any kind; it fits best where the brief supplies real photographs and long text.",
+      "avoid": ["Drop caps and ornaments standing in for editing", "Justified text, which the house never sets"]
+    },
+    {
+      "id": "swiss-grid",
+      "name": "Swiss grid",
+      "summary": "A strict modular grid, a neutral grotesque and flush-left text, where alignment is the only decoration.",
+      "defined_by": ["Everything aligned to a 12-column grid that is felt, never drawn", "One grotesque family in two or three sizes", "Flush-left, ragged-right text in an asymmetric balance", "Numbers and section labels used as structure", "Photographs cropped to the grid's modules"],
+      "fits": {
+        "kinds": ["software", "hardware", "service", "product"],
+        "visitor_modes": ["persuade", "read"]
+      },
+      "dials": {
+        "variance": [3, 7],
+        "motion": [1, 4],
+        "density": [4, 7]
+      },
+      "colour": "Restrained: white, ink and one strong signal colour on very few elements.",
+      "type": "One neo-grotesque or grotesque family; size, not weight, separates the levels.",
+      "surfaces": "Flat grounds and 1px rules; no shadow; `square` or `sharp` radius.",
+      "motion": "Feedback only up to 3; at 4, a short hero entrance in which blocks arrive on their grid lines.",
+      "effects": "None (E1); the grid is the material.",
+      "house_note": "Freely.",
+      "avoid": ["Grid lines drawn as a background (E6)", "Centred text blocks, which break the system"]
+    },
+    {
+      "id": "poster-type",
+      "name": "Poster type",
+      "summary": "Type at poster scale does the work of a picture: one statement fills the first screen.",
+      "defined_by": ["A headline of two to six words set as large as 128px", "Three elements above the fold at most: statement, one line, one action", "Display leading of 1.0 to 1.05 with tracking down to the house floor", "A strong gap in size between the giant line and everything else"],
+      "fits": {
+        "kinds": ["service", "software", "place", "product"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [2, 6],
+        "density": [1, 3]
+      },
+      "colour": "Restrained or drenched; the headline is `foreground` on a single ground.",
+      "type": "A display face drawn for large sizes, with a plain text face for everything else.",
+      "surfaces": "One ground, no cards in the first screen.",
+      "motion": "Feedback at 2 to 3; at 4 to 6, the CSS hero entrance line by line, 80ms apart; nothing typed or scrambled.",
+      "effects": "None; size is the effect (E3 rules out gradient fills in the headline).",
+      "house_note": "At high variance, or for a type-led hero (the house allows poster sizes there).",
+      "avoid": ["Gradient or outlined headline text", "A sub-line over 12 words under a type-led hero"]
+    },
+    {
+      "id": "kinetic-type",
+      "name": "Kinetic type",
+      "summary": "Words that move with the page, kept for the one statement that earns it.",
+      "defined_by": ["One headline or phrase that moves with scrolling or arrives line by line", "Everything else on the page set still", "Movement built from transform and opacity on whole lines or words", "A finished, readable state that shows first without script"],
+      "fits": {
+        "kinds": ["software", "gaming", "service"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [6, 10],
+        "density": [1, 4]
+      },
+      "colour": "Restrained; colour does not change as part of the motion.",
+      "type": "A display face with several widths or weights, or one strong grotesque.",
+      "surfaces": "One ground behind the moving type.",
+      "motion": "At 6 to 7, one scroll-linked statement; at 8 to 10, one pinned sequence of three lines at most; still under reduced motion.",
+      "effects": "Motion only (M1, X1); no effect family is needed.",
+      "house_note": "At high variance with motion 6 or more; never on body text.",
+      "avoid": ["Typewriter and scramble headlines", "Several moving statements on one page"]
+    },
+    {
+      "id": "broken-grid",
+      "name": "Broken grid",
+      "summary": "Pictures and text step out of their columns and overlap on purpose, like a layout pasted up by hand.",
+      "defined_by": ["Photographs offset across column lines", "Text overlapping picture edges, on calm areas only", "Unequal column widths from one section to the next", "A firm underlying grid that every break is measured against"],
+      "fits": {
+        "kinds": ["service", "product", "place"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [2, 6],
+        "density": [3, 6]
+      },
+      "colour": "Restrained; the photographs bring the colour.",
+      "type": "A display serif or wide grotesque against a neutral text face.",
+      "surfaces": "No cards; the overlaps give depth, not shadows.",
+      "motion": "Feedback at 2 to 3; hero entrance and one moment at 4 to 5; at 6, one reveal family on three sections at most.",
+      "effects": "None (E1).",
+      "house_note": "At high variance; every overlap is checked at 390 and collapses to one column there.",
+      "avoid": ["Text over a busy part of a picture", "Overlaps that hide content at small widths"]
+    },
+    {
+      "id": "long-read",
+      "name": "Long read",
+      "summary": "One calm column for reading at length, with nothing competing for the eye.",
+      "defined_by": ["A single column at 65ch with 18px body", "Headings set in the text face's display size", "Figures and quotations inset in the column", "A reading-progress cue only on long pieces"],
+      "fits": {
+        "kinds": ["service", "software", "product", "place"],
+        "visitor_modes": ["read"]
+      },
+      "dials": {
+        "variance": [1, 4],
+        "motion": [1, 3],
+        "density": [3, 5]
+      },
+      "colour": "Restrained: ink on white or a barely tinted ground, one link colour.",
+      "type": "A text serif or humanist sans built for long reading; italic only for quotations.",
+      "surfaces": "One ground, rules for asides, no cards.",
+      "motion": "State feedback only.",
+      "effects": "None (E1).",
+      "house_note": "Freely; the default shape for `read` mode.",
+      "avoid": ["Sidebars of unrelated links", "Body under 16px or leading under 1.5"]
+    },
+    {
+      "id": "bookish",
+      "name": "Bookish",
+      "summary": "The manners of a well-made book: old-style figures, wide margins and a quiet hierarchy.",
+      "defined_by": ["An old-style serif for heads and text", "Wide outer margins around a narrow measure", "Notes and captions set small but never under 14px", "Section openings marked by space, not ornament"],
+      "fits": {
+        "kinds": ["product", "service"],
+        "visitor_modes": ["read", "persuade"]
+      },
+      "dials": {
+        "variance": [3, 6],
+        "motion": [1, 3],
+        "density": [2, 4]
+      },
+      "colour": "Restrained and ink-led; one warm or deep hue for links.",
+      "type": "A garamond or caslon-like serif, with a plain sans for forms and prices.",
+      "surfaces": "One ground; rules and margins only.",
+      "motion": "State feedback only.",
+      "effects": "None (E1); a paper texture only when the brief names it (E5).",
+      "house_note": "Freely for publishers, bookshops and writers; a cream ground needs a reason from the brief (C4).",
+      "avoid": ["Cream, terracotta and a serif together, the generated bookish look", "Fake page curls and paper grain"]
+    },
+    {
+      "id": "spec-sheet",
+      "name": "Spec sheet",
+      "summary": "The datasheet as a page: tables, units and drawings stated plainly for buyers who compare.",
+      "defined_by": ["Specification tables with units and tabular figures", "Technical drawings made in code, with dimensions", "A compact header with the model name and one photograph", "Downloads and certifications listed as plain rows"],
+      "fits": {
+        "kinds": ["hardware", "product", "software"],
+        "visitor_modes": ["read", "persuade"]
+      },
+      "dials": {
+        "variance": [1, 4],
+        "motion": [1, 3],
+        "density": [6, 9]
+      },
+      "colour": "Restrained: a neutral ramp with one signal hue on actions and highlights.",
+      "type": "A grotesque with tabular figures; the system monospace stack for part codes.",
+      "surfaces": "Hairline rows and a muted header row; no shadow.",
+      "motion": "State feedback only.",
+      "effects": "None (E1).",
+      "house_note": "Freely on hardware and on products bought by specification.",
+      "avoid": ["Figures without their units", "Comparison tables with invented competitor values"]
+    },
+    {
+      "id": "data-story",
+      "name": "Data story",
+      "summary": "A page led by charts drawn from supplied data, each annotated with what it shows.",
+      "defined_by": ["Charts drawn in code from the brief's own figures", "One annotated takeaway per chart in plain words", "Large single figures with their unit and date", "A short note on method at the end"],
+      "fits": {
+        "kinds": ["software", "service"],
+        "visitor_modes": ["read", "persuade"]
+      },
+      "dials": {
+        "variance": [3, 7],
+        "motion": [2, 6],
+        "density": [5, 8]
+      },
+      "colour": "Restrained, plus a small categorical set for charts, each hue with its own job and 15 degrees apart.",
+      "type": "A grotesque with tabular figures; a serif for the story text where the voice is editorial.",
+      "surfaces": "Charts sit directly on a white ground with hairline axes.",
+      "motion": "Feedback at 2 to 3; at 4 to 6, one chart draws once as it enters.",
+      "effects": "None (E1); the charts are content.",
+      "house_note": "Freely, when the brief supplies the data.",
+      "avoid": ["Charts whose numbers the brief did not supply", "Pie charts of more than four slices"]
+    },
+    {
+      "id": "industrial-utility",
+      "name": "Industrial utility",
+      "summary": "Labels, ratings and safety colours borrowed from the workshop, for rugged tools and kit.",
+      "defined_by": ["Condensed heads for short labels at 18px and up", "A safety yellow or orange on actions and warnings, with an ink label", "Part numbers and ratings set as real data", "The product photographed in use, dirt included"],
+      "fits": {
+        "kinds": ["hardware", "product"],
+        "visitor_modes": ["persuade"]
+      },
+      "dials": {
+        "variance": [4, 8],
+        "motion": [2, 5],
+        "density": [5, 8]
+      },
+      "colour": "Restrained: warm grey neutrals with one safety colour; committed only at variance 8 or when the brand owns that colour.",
+      "type": "A condensed grotesque for heads and a sturdy text grotesque.",
+      "surfaces": "Flat grey grounds, hairline spec cards, square corners.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, the hero entrance and one moment.",
+      "effects": "None (E1); no hazard stripes or stencil textures as decoration (E6).",
+      "house_note": "Freely on hardware; capitals only on a capitals face and never at 15px or under.",
+      "avoid": ["Hazard-stripe borders", "Rust and scratch textures"]
+    },
+    {
+      "id": "bento-grid",
+      "name": "Bento grid",
+      "summary": "Features summarised in tiles of mixed sizes, each tile showing one real thing.",
+      "defined_by": ["Tiles of two or three sizes on the 12-column grid", "Each tile one feature with a real screen, figure or short demo", "Even padding and one radius set throughout", "A larger tile for the feature that matters most"],
+      "fits": {
+        "kinds": ["software", "hardware"],
+        "visitor_modes": ["persuade"]
+      },
+      "dials": {
+        "variance": [4, 7],
+        "motion": [2, 7],
+        "density": [5, 8]
+      },
+      "colour": "Restrained: tiles on the muted or card step, `primary` only on marks.",
+      "type": "One grotesque family; tile titles at item-title size.",
+      "surfaces": "Ground steps between tiles, or hairline tiles; one elevation style.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, one tile holds the moment; at 6 to 7, the grid reveals as one group.",
+      "effects": "At most one effect family on a tech kind (E1); usually none.",
+      "house_note": "Freely on tech kinds, once a page.",
+      "avoid": ["Tiles holding an icon and a slogan instead of the product", "Tiles entering one by one"]
+    },
+    {
+      "id": "split-screen",
+      "name": "Split screen",
+      "summary": "Two halves side by side, words on one and the picture on the other, holding the first screen.",
+      "defined_by": ["A two-column first screen with the text on the left", "The picture or demo filling its half to the edge", "Halves that stack at 768 with the picture second", "One job for each half"],
+      "fits": {
+        "kinds": ["software", "product", "service", "place", "hardware"],
+        "visitor_modes": ["persuade"]
+      },
+      "dials": {
+        "variance": [2, 6],
+        "motion": [1, 5],
+        "density": [3, 5]
+      },
+      "colour": "Any strategy; the picture half often carries the colour.",
+      "type": "Any pairing; the headline kept within 20ch.",
+      "surfaces": "The picture half bleeds to the edge; the text half sits on the ground.",
+      "motion": "Feedback up to 3; at 4 to 5, the hero entrance with text and picture 80ms apart.",
+      "effects": "None needed (E1).",
+      "house_note": "Freely; the house keeps the text on the left and does not alternate sides down the page.",
+      "avoid": ["Alternating left and right on every section", "A portrait picture cropped into a landscape half"]
+    },
+    {
+      "id": "product-stage",
+      "name": "Product stage",
+      "summary": "One object large on a plain ground, well lit, with a few facts beside it.",
+      "defined_by": ["A single product photograph or render as the hero", "A plain ground in one tone", "Three or four facts with units placed near the object", "Wide empty space around the object"],
+      "fits": {
+        "kinds": ["hardware", "product"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [3, 7],
+        "motion": [2, 8],
+        "density": [1, 4]
+      },
+      "colour": "Restrained; the product's own colours carry the page.",
+      "type": "A rational grotesque; large heads may drop to 400.",
+      "surfaces": "One ground; spec cards on the card step.",
+      "motion": "Hero entrance at 4 to 5; at 6 to 7, one turn through supplied views; at 8, a pinned three-view sequence.",
+      "effects": "None on `product` (E1); on hardware, one 3D canvas at motion 8 to 10 (E7).",
+      "house_note": "Freely.",
+      "avoid": ["Glows or reflections drawn under the object", "Floating shapes around it"]
+    },
+    {
+      "id": "catalogue-grid",
+      "name": "Catalogue grid",
+      "summary": "A shop page where the products are the design: an even grid, honest prices, quick filters.",
+      "defined_by": ["An even grid of product photographs at one ratio", "Name, price and one variant cue under each", "Filters as a short row of choices", "Nothing decorative between products"],
+      "fits": {
+        "kinds": ["product"],
+        "visitor_modes": ["persuade", "operate"]
+      },
+      "dials": {
+        "variance": [1, 4],
+        "motion": [1, 3],
+        "density": [6, 9]
+      },
+      "colour": "Restrained: a neutral ground so that product colours read true.",
+      "type": "One grotesque family; prices in tabular figures.",
+      "surfaces": "Photographs on the muted step; no card borders.",
+      "motion": "Feedback only, with a 1.03 picture zoom on hover inside `(hover: hover)`.",
+      "effects": "None (E1).",
+      "house_note": "Freely for products.",
+      "avoid": ["Sale badges in a second accent colour", "Ratings or stock counts the brief did not supply"]
+    },
+    {
+      "id": "masonry-portfolio",
+      "name": "Masonry portfolio",
+      "summary": "Work of mixed proportions packed into equal columns, each piece at its own shape.",
+      "defined_by": ["Images kept at their own aspect ratio", "Equal columns packed without gaps", "A caption under each piece with client and year", "A filter by discipline when the brief gives categories"],
+      "fits": {
+        "kinds": ["service"],
+        "visitor_modes": ["experience"]
+      },
+      "dials": {
+        "variance": [5, 8],
+        "motion": [1, 5],
+        "density": [5, 8]
+      },
+      "colour": "Restrained almost to nothing; the work brings the colour.",
+      "type": "A neutral grotesque for captions; the name may take a display face.",
+      "surfaces": "No cards; images sit on the ground with a 1px inner outline.",
+      "motion": "Feedback at 1 to 3; at 4 to 5, the hero entrance and one moment.",
+      "effects": "None (E1).",
+      "house_note": "Freely for portfolios.",
+      "avoid": ["Work cropped into squares", "Hover tilts (E7)"]
+    },
+    {
+      "id": "index-list",
+      "name": "Index list",
+      "summary": "Work or products as a plain text index, where the row in hover or focus shows its picture in one fixed slot.",
+      "defined_by": ["A list of rows: name, kind, year", "One picture slot that shows the hovered or focused row", "Large row type with generous row height", "Every row a link to its anchor"],
+      "fits": {
+        "kinds": ["service", "product"],
+        "visitor_modes": ["experience"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [3, 6],
+        "density": [3, 6]
+      },
+      "colour": "Restrained, close to monochrome.",
+      "type": "A large grotesque or serif for rows; small text in the same family.",
+      "surfaces": "Rows parted by hairlines; one picture slot.",
+      "motion": "Feedback at 3; the picture swaps in 150ms on hover and on keyboard focus alike; hero entrance at 4 to 6.",
+      "effects": "None (E1); the picture never follows the pointer (E7).",
+      "house_note": "At high variance; on phones each row shows its own picture.",
+      "avoid": ["A picture that follows the cursor", "Rows that only work with a mouse"]
+    },
+    {
+      "id": "full-bleed-photo",
+      "name": "Full-bleed photography",
+      "summary": "Photographs at the full width of the screen carry the page; the type stays small beside them.",
+      "defined_by": ["Full-width photographs opening each section", "Text only on calm areas, contrast measured on the pixels", "A sequence that walks through the place or product", "Captions where a picture needs one"],
+      "fits": {
+        "kinds": ["place", "product", "service"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [4, 8],
+        "motion": [1, 6],
+        "density": [2, 4]
+      },
+      "colour": "Restrained; the colour comes from the photographs.",
+      "type": "Any pairing; heads at 400 to 500.",
+      "surfaces": "Photographs bleed; text sections sit on the ground between them.",
+      "motion": "Feedback and hero entrance up to 5; at 6, a 1.03 zoom on one photograph as it enters.",
+      "effects": "None (E1); scrims only as tone fades within one hue (E2).",
+      "house_note": "Freely, when the brief supplies the photographs.",
+      "avoid": ["Words over a busy region", "Generic photographs standing in for the real place"]
+    },
+    {
+      "id": "instructional",
+      "name": "Instructional",
+      "summary": "Numbered steps, clear diagrams and callouts, for products and services that have to be learnt.",
+      "defined_by": ["Numbered steps with one action each", "A diagram or screen for every step", "Notes and warnings as text with an icon, never colour alone", "A checklist summary at the end"],
+      "fits": {
+        "kinds": ["software", "hardware", "service"],
+        "visitor_modes": ["read", "operate"]
+      },
+      "dials": {
+        "variance": [1, 4],
+        "motion": [1, 4],
+        "density": [5, 8]
+      },
+      "colour": "Restrained: one link and action colour; the tokens carry no status colours.",
+      "type": "One humanist sans; step numbers large and tabular.",
+      "surfaces": "Step cards with a hairline, or steps parted by rules.",
+      "motion": "Feedback up to 3; at 4, the current step may highlight as the reader moves.",
+      "effects": "None (E1).",
+      "house_note": "Freely.",
+      "avoid": ["Steps hidden in tabs or carousels", "Warnings carried by colour alone"]
+    },
+    {
+      "id": "docs-shell",
+      "name": "Docs shell",
+      "summary": "A sidebar, a reading column and an index of headings, for documentation and help centres.",
+      "defined_by": ["A left sidebar of sections", "A reading column at 65ch", "An index of headings on wide screens", "Code samples with a copy action"],
+      "fits": {
+        "kinds": ["software"],
+        "visitor_modes": ["read", "operate"]
+      },
+      "dials": {
+        "variance": [1, 3],
+        "motion": [1, 3],
+        "density": [6, 9]
+      },
+      "colour": "Restrained: neutrals with one link colour; code on the muted ground.",
+      "type": "One humanist sans; code in the system monospace stack.",
+      "surfaces": "A muted sidebar, hairline separators, no shadow.",
+      "motion": "State feedback only; sidebar groups open in 200ms.",
+      "effects": "None (E1).",
+      "house_note": "Freely for documentation.",
+      "avoid": ["Dark code blocks on a light page", "Marketing heroes on reference pages"]
+    },
+    {
+      "id": "dense-dashboard",
+      "name": "Dense dashboard",
+      "summary": "The working screen shown or built at true density, for tools people operate all day.",
+      "defined_by": ["Tables and small charts at density 7 to 10", "Compact controls with targets of 24px or more", "Tabular figures throughout", "Status shown by text and icon, never colour alone"],
+      "fits": {
+        "kinds": ["software"],
+        "visitor_modes": ["operate"]
+      },
+      "dials": {
+        "variance": [1, 3],
+        "motion": [1, 3],
+        "density": [7, 10]
+      },
+      "colour": "Restrained; `primary` only on selection and actions.",
+      "type": "One grotesque at 14 to 16px; nothing meant to be read below 14.",
+      "surfaces": "Hairlines and ground steps; menus take the floating level.",
+      "motion": "State feedback only, 200ms or less, no stagger (M2).",
+      "effects": "None (E1).",
+      "house_note": "Freely in `operate` mode; a marketing page borrows only its type, palette and density.",
+      "avoid": ["Animated counters", "A different colour for every metric card"]
+    },
+    {
+      "id": "dev-dark",
+      "name": "Developer dark",
+      "summary": "A dark neutral page with one bright action and the real product on screen, for developer tools.",
+      "defined_by": ["A near-black ground in a cool or green-tinted hue", "One bright `primary` for actions and marks", "Real code, commands and output as live text", "Product screens shown at real size"],
+      "fits": {
+        "kinds": ["software"],
+        "visitor_modes": ["persuade", "operate"]
+      },
+      "dials": {
+        "variance": [3, 7],
+        "motion": [2, 7],
+        "density": [5, 8]
+      },
+      "colour": "Restrained dark: lightness steps for surfaces, one hue for `primary`.",
+      "type": "One grotesque; code in the system monospace stack.",
+      "surfaces": "Panels 3% lighter than the ground with a white ring at 8%; no drop shadow.",
+      "motion": "Feedback at 2 to 3; hero entrance and one moment at 4 to 5; one reveal family at 6 to 7.",
+      "effects": "One effect family at most (E1): usually none, sometimes a declared light behind the hero (E5).",
+      "house_note": "Freely on software for developers (C7).",
+      "avoid": ["Pictures of code instead of live text", "Syntax colours spread across the whole page"]
+    },
+    {
+      "id": "map-led",
+      "name": "Map-led",
+      "summary": "A simplified map drawn in code comes first, for places with several sites, routes and local services.",
+      "defined_by": ["A map drawn in code from supplied locations", "Addresses, hours and directions beside it", "Points labelled in text, not colour alone", "A link out to a full map service"],
+      "fits": {
+        "kinds": ["place", "service"],
+        "visitor_modes": ["persuade", "operate"]
+      },
+      "dials": {
+        "variance": [3, 6],
+        "motion": [1, 4],
+        "density": [4, 6]
+      },
+      "colour": "Restrained: the map in the neutral ramp, `primary` for the places.",
+      "type": "A clear grotesque with good figures.",
+      "surfaces": "The map on the muted step; location cards with a hairline.",
+      "motion": "Feedback up to 3; at 4, the map pans to a chosen location in 300ms.",
+      "effects": "None (E1).",
+      "house_note": "Freely for places with more than one site, or for routes.",
+      "avoid": ["Third-party map embeds that load before consent", "Map textures as background decoration"]
+    },
+    {
+      "id": "glass-layer",
+      "name": "Glass layer",
+      "summary": "A translucent, blurred panel floating over a picture, kept to that single layer.",
+      "defined_by": ["Backdrop blur on one floating element over imagery", "A solid fallback colour where blur is unsupported", "Text on the glass measured at its worst region"],
+      "fits": {
+        "kinds": ["software", "hardware", "gaming"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [6, 10],
+        "motion": [3, 8],
+        "density": [2, 5]
+      },
+      "colour": "Restrained, light or dark; the picture behind supplies the colour.",
+      "type": "A grotesque at 400 or more; nothing thin on glass.",
+      "surfaces": "Opaque surfaces everywhere except the one glass layer.",
+      "motion": "Feedback and hero entrance; the blur itself is never animated (M14).",
+      "effects": "Glass on one floating layer that crosses imagery, tech kinds only (E4).",
+      "house_note": "Only when the brief names it as a whole style; otherwise the house allows just the single layer of E4.",
+      "avoid": ["Glass cards in grids", "Glass over flat colour, where it shows nothing"]
+    },
+    {
+      "id": "soft-extrude",
+      "name": "Soft extrude",
+      "summary": "Controls look pressed out of the ground, lit by a paired highlight and shadow.",
+      "defined_by": ["Surfaces the same colour as the ground", "A light and a dark shadow paired on each control", "Low tonal difference between elements"],
+      "fits": {
+        "kinds": ["software", "hardware"],
+        "visitor_modes": ["experience"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [2, 5],
+        "density": [2, 4]
+      },
+      "colour": "Restrained: one hue on a light ground.",
+      "type": "A rounded geometric sans.",
+      "surfaces": "The surfaces are the style: paired light and dark shadows.",
+      "motion": "Feedback: a pressed control swaps its shadow pair in 100ms.",
+      "effects": "CSS bevels, which E6 rules out by default.",
+      "house_note": "Only when the brief names it; control edges must still reach 3:1, so a border is usually added.",
+      "avoid": ["Control edges below 3:1", "Using it for text-heavy sections"]
+    },
+    {
+      "id": "clay-3d",
+      "name": "Soft clay",
+      "summary": "Chunky, rounded objects that look moulded by hand, for playful consumer products.",
+      "defined_by": ["Rounded 3D objects with soft inner shading", "Bright or pastel single-hue objects", "Large corner radii throughout"],
+      "fits": {
+        "kinds": ["software", "gaming", "product"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [3, 7],
+        "density": [2, 4]
+      },
+      "colour": "Committed or drenched in soft hues.",
+      "type": "A rounded display face with a plain text face.",
+      "surfaces": "`round` preset; resting lift on cards.",
+      "motion": "Feedback; at 6 and up, overshoot of 0.1 to 0.3 in one moment of a playful direction (M11).",
+      "effects": "Rendered objects, which must be supplied assets, never drawn as decoration (E6, E7).",
+      "house_note": "Only when the brief names it and supplies the rendered objects.",
+      "avoid": ["Clay shading faked in CSS on buttons", "Coloured shadows"]
+    },
+    {
+      "id": "flat-blocks",
+      "name": "Flat colour blocks",
+      "summary": "Large fields of flat colour divide the page, each block holding one idea.",
+      "defined_by": ["Bands of strong flat colour", "No gradient, shadow or texture anywhere", "Type in the band's partner colour", "Few elements in each block"],
+      "fits": {
+        "kinds": ["product", "service", "software", "place"],
+        "visitor_modes": ["persuade"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [2, 6],
+        "density": [2, 5]
+      },
+      "colour": "Committed: one colour across 30 to 60% of the page, or two with separate jobs and 15 degrees apart.",
+      "type": "A sturdy grotesque or display face that holds on colour.",
+      "surfaces": "The blocks are the surfaces; cards sit flat on them.",
+      "motion": "Feedback at 2 to 3; hero entrance and one moment at 4 to 5; at 6, one reveal family.",
+      "effects": "None (E1).",
+      "house_note": "At high variance, or when the brand already owns the colour (C2).",
+      "avoid": ["Pale text on a mid-tone colour", "A dark band directly under the hero (C9)"]
+    },
+    {
+      "id": "layered-paper",
+      "name": "Layered sheets",
+      "summary": "Surfaces stacked at three clear heights with soft shadows, the way an app interface layers its sheets.",
+      "defined_by": ["Three elevation levels: flat, resting, floating", "Cards with a 0 1px 2px lift and a ring", "Menus and dialogs on the floating level", "One radius preset applied by level"],
+      "fits": {
+        "kinds": ["software", "service"],
+        "visitor_modes": ["operate", "persuade"]
+      },
+      "dials": {
+        "variance": [2, 5],
+        "motion": [1, 5],
+        "density": [4, 7]
+      },
+      "colour": "Restrained.",
+      "type": "One grotesque family.",
+      "surfaces": "The house elevation set (S2): resting at 5%, floating 0 8px 24px at 6% plus the ring; none on dark.",
+      "motion": "Feedback; floating layers open in 200 to 300ms with the house ease-out; hero entrance at 4 to 5.",
+      "effects": "None (E1).",
+      "house_note": "Freely, within the house's three levels.",
+      "avoid": ["A wide blurred shadow together with a border", "Coloured or hard offset shadows"]
+    },
+    {
+      "id": "hairline-rational",
+      "name": "Hairline rational",
+      "summary": "Every boundary drawn with a 1px line on flat grounds, exact and calm.",
+      "defined_by": ["1px hairlines at foreground 6 to 10% for every boundary", "No shadows at all", "`sharp` or `square` radius", "Even spacing on the 4px scale"],
+      "fits": {
+        "kinds": ["software", "hardware", "service"],
+        "visitor_modes": ["persuade", "operate", "read"]
+      },
+      "dials": {
+        "variance": [2, 6],
+        "motion": [1, 5],
+        "density": [4, 8]
+      },
+      "colour": "Restrained.",
+      "type": "A grotesque, or a serif and grotesque pair.",
+      "surfaces": "Hairlines drawn as rings; ground steps for bands.",
+      "motion": "Feedback up to 3; hero entrance and one moment at 4 to 5.",
+      "effects": "None (E1).",
+      "house_note": "Freely; a steady base for most tech pages.",
+      "avoid": ["Hairlines mixed with wide shadows", "Lines heavier than 1px"]
+    },
+    {
+      "id": "raw-brutalist",
+      "name": "Raw web",
+      "summary": "The browser's own materials shown plainly: system type, visible structure, links that look like links.",
+      "defined_by": ["The system font stack or one plain grotesque", "Underlined links in their default manner", "Visible 1px borders and boxes", "Little or no imagery", "Structure exposed rather than styled"],
+      "fits": {
+        "kinds": ["software", "service"],
+        "visitor_modes": ["read", "experience"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [1, 3],
+        "density": [5, 9]
+      },
+      "colour": "Restrained to monochrome, sometimes one raw primary colour.",
+      "type": "The system stack or a plain grotesque, still on the house size steps.",
+      "surfaces": "Borders, no shadows, `square` radius.",
+      "motion": "State feedback only.",
+      "effects": "None (E1).",
+      "house_note": "At high variance; the accessibility floor and the house scale still hold.",
+      "avoid": ["Unreadable contrast as a pose", "Layouts that break at 390"]
+    },
+    {
+      "id": "neo-brutalist",
+      "name": "Bold blocks",
+      "summary": "Thick ink outlines, flat bright fills and hard offset shadows: loud and playful.",
+      "defined_by": ["Ink outlines of 2px or more on cards and buttons", "Hard offset shadows in ink", "Bright flat fills", "Chunky display type"],
+      "fits": {
+        "kinds": ["software", "product", "gaming"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [2, 6],
+        "density": [3, 6]
+      },
+      "colour": "Committed: two or three bright fills with ink.",
+      "type": "A heavy grotesque display with a plain text face.",
+      "surfaces": "Hard offset shadows, which the house allows only in a direction declared print or playful (S2).",
+      "motion": "Feedback: a pressed control moves into its shadow in 100ms; hero entrance and one moment at 4 to 6.",
+      "effects": "None of the effect families; the offsets are a surface choice outside the house default.",
+      "house_note": "At high variance, in a direction declared playful.",
+      "avoid": ["Outlines thinner on some components than others", "Using it for clinics, law or finance"]
+    },
+    {
+      "id": "tactile-hardware",
+      "name": "Tactile controls",
+      "summary": "Interface parts drawn like physical knobs, switches and meters.",
+      "defined_by": ["Controls imitating physical hardware", "Material shading on dials and switches", "Readouts styled like an instrument panel"],
+      "fits": {
+        "kinds": ["hardware", "gaming"],
+        "visitor_modes": ["experience"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [3, 8],
+        "density": [3, 6]
+      },
+      "colour": "Restrained, taken from the hardware's real finish.",
+      "type": "A technical sans for labels.",
+      "surfaces": "Shaded material surfaces, which the house counts as decoration.",
+      "motion": "Controls respond in 100 to 200ms; no ambient motion below 8.",
+      "effects": "Faux material and bevels (E6), unless they are photographs of the real product.",
+      "house_note": "Only when the brief names it; photographs of the real controls are preferred.",
+      "avoid": ["Drawn wood or metal grain", "Controls that look operable but are not"]
+    },
+    {
+      "id": "monochrome-ink",
+      "name": "Monochrome ink",
+      "summary": "Black, white and greys only, so that type, photographs and structure carry everything.",
+      "defined_by": ["No hue in the palette, or one below chroma 0.01", "Black and white photographs, or colour only inside the pictures", "A strong typographic hierarchy"],
+      "fits": {
+        "kinds": ["service", "product", "place", "software"],
+        "visitor_modes": ["persuade", "read", "experience"]
+      },
+      "dials": {
+        "variance": [3, 8],
+        "motion": [1, 5],
+        "density": [3, 6]
+      },
+      "colour": "Restrained: `primary` is ink.",
+      "type": "Any strong pairing; differences in size do the work.",
+      "surfaces": "Ground steps of 3 to 5% and hairlines.",
+      "motion": "Feedback up to 3; hero entrance and one moment at 4 to 5.",
+      "effects": "None (E1).",
+      "house_note": "Freely.",
+      "avoid": ["Grey text below 4.5:1", "Pure #000 on pure #fff without a reason (C4)"]
+    },
+    {
+      "id": "duotone-photo",
+      "name": "Duotone photography",
+      "summary": "Photographs printed in two inks, binding mixed pictures into one look.",
+      "defined_by": ["Every photograph mapped to the same two colours", "Type in one of the two inks", "Flat grounds in a third, neutral tone"],
+      "fits": {
+        "kinds": ["service", "place", "software"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [1, 5],
+        "density": [3, 5]
+      },
+      "colour": "Committed: the two inks are the palette.",
+      "type": "A grotesque or slab that holds on colour.",
+      "surfaces": "Flat grounds; no cards over pictures.",
+      "motion": "Feedback up to 3; hero entrance and one moment at 4 to 5.",
+      "effects": "An image treatment of supplied photographs rather than an effect family; never on products whose true colour matters.",
+      "house_note": "At high variance.",
+      "avoid": ["Duotone on products the buyer needs to see in true colour", "Ink pairs too close in lightness to read"]
+    },
+    {
+      "id": "riso-print",
+      "name": "Riso print",
+      "summary": "Two or three spot inks, slight misregistration and a fine grain, like a stencil-duplicator print.",
+      "defined_by": ["Two or three flat spot colours that overprint", "One static texture at opacity 0.08 or less", "Illustrations or photographs printed in one ink", "Small offsets between colour layers"],
+      "fits": {
+        "kinds": ["service", "product", "software"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [1, 4],
+        "density": [3, 6]
+      },
+      "colour": "Committed: the spot inks are the palette.",
+      "type": "A grotesque or rounded display face with a plain text face.",
+      "surfaces": "Flat grounds with one texture family.",
+      "motion": "Feedback only up to 3; the hero entrance at 4.",
+      "effects": "One named texture family, static, at 0.08 or less, never over a photograph (E5).",
+      "house_note": "Only when the brief names it on product, service and place (E1); at high variance on tech kinds.",
+      "avoid": ["Grain over photographs", "Animated grain"]
+    },
+    {
+      "id": "halftone-pop",
+      "name": "Halftone pop",
+      "summary": "Comic-book dots, framed panels and bold outlines for loud, playful brands.",
+      "defined_by": ["Halftone dot fields on pictures", "Panels with heavy ink borders", "Bold capitals display type"],
+      "fits": {
+        "kinds": ["gaming", "product"],
+        "visitor_modes": ["experience"]
+      },
+      "dials": {
+        "variance": [9, 10],
+        "motion": [3, 7],
+        "density": [4, 7]
+      },
+      "colour": "Committed: bright primary fills with ink.",
+      "type": "A heavy capitals display face; a plain text face for reading.",
+      "surfaces": "Ink-outlined panels.",
+      "motion": "Feedback at 3; one moment at 4 and up; no shake or flash.",
+      "effects": "A pattern texture, which counts as decoration (E6) unless it is part of the supplied art.",
+      "house_note": "Only when the brief names it.",
+      "avoid": ["Dots behind body text", "Comic lettering faces for paragraphs"]
+    },
+    {
+      "id": "wood-type-bill",
+      "name": "Wood-type bill",
+      "summary": "Stacked lines of condensed and slab type in mixed sizes, like a printed handbill.",
+      "defined_by": ["Lines of type in several sizes stacked as one block", "Condensed and slab faces from one family or two", "Rules between the lines"],
+      "fits": {
+        "kinds": ["place", "service", "product"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [1, 4],
+        "density": [3, 6]
+      },
+      "colour": "Restrained: ink on a light ground, one second ink.",
+      "type": "A condensed display face and a slab, both open-licensed; a plain sans for text.",
+      "surfaces": "Flat; rules only.",
+      "motion": "Feedback up to 3; the hero entrance at 4.",
+      "effects": "None (E1); no paper or wood texture (E6).",
+      "house_note": "At high variance; the stacked block is one moment and the rest of the page stays plain.",
+      "avoid": ["Fake paper and ink-bleed textures", "Stacked type for body content"]
+    },
+    {
+      "id": "photocopy-zine",
+      "name": "Photocopy zine",
+      "summary": "Cut-and-paste black and white pages with handwritten notes, for underground and do-it-yourself brands.",
+      "defined_by": ["High-contrast black and white photographs", "Cut-out pieces that look taped on", "Mixed type sizes and rotated labels"],
+      "fits": {
+        "kinds": ["service", "product", "gaming"],
+        "visitor_modes": ["experience"]
+      },
+      "dials": {
+        "variance": [9, 10],
+        "motion": [1, 4],
+        "density": [4, 7]
+      },
+      "colour": "Monochrome plus one fluorescent spot colour.",
+      "type": "A plain grotesque and one supplied piece of hand lettering.",
+      "surfaces": "Pieces overlap on a flat ground.",
+      "motion": "Feedback only up to 3; the hero entrance at 4.",
+      "effects": "Fake paper, tape and toner textures, which E6 rules out unless they are supplied assets.",
+      "house_note": "Only when the brief names it and supplies the material.",
+      "avoid": ["Rotated body text", "Toner noise over reading text"]
+    },
+    {
+      "id": "cut-out-collage",
+      "name": "Cut-out collage",
+      "summary": "Products and people cut from their backgrounds and composed together on flat colour.",
+      "defined_by": ["Cut-outs made from supplied photographs", "Overlaps between cut-outs and type", "Flat colour grounds", "Strong contrasts of scale between objects"],
+      "fits": {
+        "kinds": ["product", "service"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [2, 6],
+        "density": [3, 5]
+      },
+      "colour": "Committed or drenched flat grounds.",
+      "type": "A weighty display face with a plain text face.",
+      "surfaces": "No cards; the collage is the surface.",
+      "motion": "Feedback at 2 to 3; hero entrance at 4 to 5; at 6, the pieces of one collage settle once.",
+      "effects": "None of the effect families; every cut-out comes from a supplied picture (the floor on rights).",
+      "house_note": "At high variance.",
+      "avoid": ["Cut-outs of people the brief did not supply", "Drop shadows under cut-outs"]
+    },
+    {
+      "id": "hand-drawn",
+      "name": "Hand-drawn",
+      "summary": "Sketched illustrations, arrows and notes that make a page feel made by a person.",
+      "defined_by": ["Illustrations drawn by hand and supplied as assets", "Annotations and arrows that point at real content", "A friendly text face"],
+      "fits": {
+        "kinds": ["service", "software", "product"],
+        "visitor_modes": ["persuade", "read"]
+      },
+      "dials": {
+        "variance": [6, 9],
+        "motion": [1, 5],
+        "density": [3, 6]
+      },
+      "colour": "Restrained, with one marker colour.",
+      "type": "A humanist sans; handwriting appears only inside supplied artwork.",
+      "surfaces": "Flat grounds, `round` or `soft` radius.",
+      "motion": "Feedback up to 3; at 4 to 5, one drawn line traces once.",
+      "effects": "None (E1); drawings are content in slots.",
+      "house_note": "Only when the brief names it and supplies the drawings; the house draws no sketches as decoration.",
+      "avoid": ["Handwriting fonts for headings", "Doodles as filler"]
+    },
+    {
+      "id": "isometric",
+      "name": "Isometric diagram",
+      "summary": "Systems and products drawn in code at 30 degrees, explaining how the parts fit together.",
+      "defined_by": ["Isometric drawings of a real structure", "A small set of flat colours for the parts", "Labels outside the drawing with leader lines"],
+      "fits": {
+        "kinds": ["software", "hardware"],
+        "visitor_modes": ["persuade", "read"]
+      },
+      "dials": {
+        "variance": [5, 8],
+        "motion": [2, 6],
+        "density": [4, 7]
+      },
+      "colour": "Restrained, with a small categorical set: one job per hue.",
+      "type": "A grotesque for labels.",
+      "surfaces": "Drawings sit on the ground with no frame.",
+      "motion": "Feedback at 2 to 3; at 4 to 6, one part lifts out of the drawing once.",
+      "effects": "None (E1); the drawing carries content (E6).",
+      "house_note": "Freely when it explains the product; never as decoration.",
+      "avoid": ["Isometric people and offices as filler", "More than five colours in one drawing"]
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint",
+      "summary": "Light linework on a deep blue ground, like an engineering print.",
+      "defined_by": ["A deep blue ground with light linework", "Technical drawings with dimensions", "Grid lines in the background"],
+      "fits": {
+        "kinds": ["hardware", "software"],
+        "visitor_modes": ["experience", "read"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [1, 5],
+        "density": [4, 7]
+      },
+      "colour": "Drenched dark blue.",
+      "type": "A technical grotesque with tabular figures.",
+      "surfaces": "Flat; lines are the structure.",
+      "motion": "Feedback up to 3; at 4 and up, one line drawing traces once.",
+      "effects": "Grid-line grounds, which E6 rules out unless the brief names them.",
+      "house_note": "Only when the brief names it; without the grid it becomes the house's ordinary drawn diagram.",
+      "avoid": ["A grid behind text", "Blueprint styling on something that is not engineered"]
+    },
+    {
+      "id": "terminal-console",
+      "name": "Terminal console",
+      "summary": "The page looks and reads like a command line, with monospace as its material.",
+      "defined_by": ["Monospace for heads and body", "Prompts and command output as content", "A dark or paper-white console ground", "Keyboard-first interaction"],
+      "fits": {
+        "kinds": ["software"],
+        "visitor_modes": ["experience", "read"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [1, 5],
+        "density": [5, 8]
+      },
+      "colour": "Restrained, dark or light, with one action colour.",
+      "type": "A monospace family as the direction's declared material (T2); body never under 16px.",
+      "surfaces": "Flat console panels with a hairline or ring.",
+      "motion": "Feedback up to 3; output appears in one step, never typed out character by character.",
+      "effects": "None (E1).",
+      "house_note": "At high variance on software, with the direction stating that mono is the material (T2).",
+      "avoid": ["Typing animations", "Terminal output not taken from the product"]
+    },
+    {
+      "id": "retro-pixel",
+      "name": "Retro pixel",
+      "summary": "Pixel type and art scaled by whole numbers, for games made in that manner.",
+      "defined_by": ["Pixel display type at 32px and up", "Art scaled by whole numbers with nearest-neighbour sampling", "A limited palette taken from the game", "Plain readable text for anything long"],
+      "fits": {
+        "kinds": ["gaming"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [7, 10],
+        "motion": [3, 8],
+        "density": [3, 6]
+      },
+      "colour": "The game's own palette, committed or drenched.",
+      "type": "A pixel face for display only; a plain sans for text.",
+      "surfaces": "`square` radius, flat panels.",
+      "motion": "Feedback at 3; hero entrance at 4 to 5; at 8, one sprite loop of 8s or longer with a pause control.",
+      "effects": "None of the effect families; scanlines only if the game itself has them.",
+      "house_note": "Freely on gaming when the game is pixel art; otherwise only when the brief names it.",
+      "avoid": ["Pixel type for body text", "Blurry, non-integer scaling"]
+    },
+    {
+      "id": "chrome-y2k",
+      "name": "Chrome bubble",
+      "summary": "Glossy chrome, bubble shapes and gradients in the manner of turn-of-the-millennium design.",
+      "defined_by": ["Metallic gradients and reflections", "Bubbly rounded shapes", "Saturated blues and silvers"],
+      "fits": {
+        "kinds": ["product", "gaming", "software"],
+        "visitor_modes": ["experience"]
+      },
+      "dials": {
+        "variance": [9, 10],
+        "motion": [4, 8],
+        "density": [2, 5]
+      },
+      "colour": "Drenched or committed, gradients throughout.",
+      "type": "A wide or rounded display face.",
+      "surfaces": "Glossy surfaces with highlights.",
+      "motion": "Hero entrance and one moment; a loop only at 8 and up on a tech kind.",
+      "effects": "Gradients, gradient text and glow, which E2, E3 and E5 rule out by default.",
+      "house_note": "Only when the brief names it.",
+      "avoid": ["Gradient text at reading sizes", "Chrome on every component"]
+    },
+    {
+      "id": "synthwave",
+      "name": "Night drive",
+      "summary": "Sunset gradients, a perspective grid floor and neon lines from eighties retro film culture.",
+      "defined_by": ["Sunset gradients", "A perspective grid floor", "Neon outlines with glow"],
+      "fits": {
+        "kinds": ["gaming"],
+        "visitor_modes": ["experience"]
+      },
+      "dials": {
+        "variance": [9, 10],
+        "motion": [5, 9],
+        "density": [2, 4]
+      },
+      "colour": "Drenched dark with hot pinks and oranges; the brief has to accept a purple cast.",
+      "type": "A chrome or wide display face supplied by the brief.",
+      "surfaces": "Glowing lines over a dark ground.",
+      "motion": "Hero entrance and one moment; at 8 and up, one ambient loop paused off screen.",
+      "effects": "Gradients, grid grounds and glow (E2, E5, E6).",
+      "house_note": "Only when the brief names it; a purple-to-pink gradient is otherwise ruled out (C5).",
+      "avoid": ["Using it beyond the era the brief names", "Glow on body text"]
+    },
+    {
+      "id": "neon-night",
+      "name": "Neon night",
+      "summary": "A dark ground with one bright light, as if the page were lit by a single sign.",
+      "defined_by": ["A dark ground in one hue", "One declared light behind the hero or the signature element", "Everything else flat and quiet"],
+      "fits": {
+        "kinds": ["software", "gaming", "hardware"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [3, 9],
+        "density": [3, 6]
+      },
+      "colour": "Restrained dark plus one luminous hue.",
+      "type": "A grotesque or condensed display face.",
+      "surfaces": "Lightness steps and a white ring at 8%.",
+      "motion": "Hero entrance and one moment at 4 to 5; one reveal family at 6 to 7; at 8, the light may breathe on a loop of 8s or longer.",
+      "effects": "One declared light as the signature, on a tech kind (E5); never glow on type or buttons.",
+      "house_note": "At high variance on tech kinds; more than one light only when the brief names it.",
+      "avoid": ["Glowing text", "Coloured shadows on cards"]
+    },
+    {
+      "id": "aurora-wash",
+      "name": "Aurora wash",
+      "summary": "Soft, blurred colour fields drifting behind translucent content.",
+      "defined_by": ["Several blurred colour fields", "Translucent panels over them", "Slow drifting motion"],
+      "fits": {
+        "kinds": ["software"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [4, 9],
+        "density": [2, 4]
+      },
+      "colour": "Multi-hue gradients.",
+      "type": "A grotesque.",
+      "surfaces": "Glass over colour.",
+      "motion": "Hero entrance and one moment; at 8 and up, a slow ambient loop.",
+      "effects": "Drawn gradients and glass, which E2 and E4 rule out by default.",
+      "house_note": "Only when the brief names it; the house alternative is a placed Devault gradient asset with a job.",
+      "avoid": ["Purple-to-blue washes (C5)", "Text over the brightest part of the wash"]
+    },
+    {
+      "id": "gradient-asset",
+      "name": "Gradient asset",
+      "summary": "One gradient picture from Devault's own packs, placed in a slot and given a job such as framing a product shot.",
+      "defined_by": ["A single gradient asset per screen, in a slot", "A clear job: framing, a section opener or a card ground", "Text over it measured at its worst region"],
+      "fits": {
+        "kinds": ["software", "hardware", "gaming"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [5, 9],
+        "motion": [2, 7],
+        "density": [2, 5]
+      },
+      "colour": "A restrained page; the asset holds the colour.",
+      "type": "A grotesque; heads at 500.",
+      "surfaces": "The asset is one surface; everything else is flat.",
+      "motion": "Feedback at 2 to 3; hero entrance and one moment at 4 to 5; one reveal family at 6 to 7; the asset is still unless it is a supplied motion.",
+      "effects": "A placed gradient asset with a job, one per screen (E2).",
+      "house_note": "Freely on tech kinds; on product, service and place only when the brief asks (E1).",
+      "avoid": ["Gradients drawn in CSS in place of the asset", "Two gradient assets on one screen"]
+    },
+    {
+      "id": "rendered-3d",
+      "name": "Rendered object",
+      "summary": "A real-time 3D model of the product, turned by the page or by the visitor.",
+      "defined_by": ["One canvas holding the product model", "A still image for phones and reduced motion", "Pixel ratio capped at 2 and rendering paused off screen"],
+      "fits": {
+        "kinds": ["hardware", "gaming", "software"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [8, 10],
+        "density": [2, 4]
+      },
+      "colour": "Restrained; the model brings its finish.",
+      "type": "A rational grotesque.",
+      "surfaces": "The canvas sits on the ground with no frame.",
+      "motion": "At 8 to 10 only: one canvas and one pinned turn of three views at most.",
+      "effects": "3D and WebGL at motion 8 to 10 on a tech kind (E7).",
+      "house_note": "At high variance with motion 8 or more, on a tech kind, with a supplied model.",
+      "avoid": ["Custom cursors and tilt effects", "A model that holds up the first screen while it loads"]
+    },
+    {
+      "id": "cinematic-dark",
+      "name": "Cinematic dark",
+      "summary": "Wide stills or footage in letterbox frames on a dark ground, paced like a trailer.",
+      "defined_by": ["Wide 2.39:1 or 16:9 frames from supplied footage", "Short lines of type between the frames", "A dark ground that lets pictures read without any effect"],
+      "fits": {
+        "kinds": ["gaming", "place", "hardware"],
+        "visitor_modes": ["experience"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [3, 9],
+        "density": [2, 4]
+      },
+      "colour": "Restrained dark; the pictures carry the colour.",
+      "type": "A condensed display face and a neutral text face.",
+      "surfaces": "Frames bleed; no cards.",
+      "motion": "Hero entrance and one moment at 4 to 5; one reveal family at 6 to 7; at 8 and up, one pinned three-frame sequence; clips never play with sound on their own.",
+      "effects": "None of the effect families; footage is content.",
+      "house_note": "At high variance; on a place, dark only when the use scene is night or a screening room (C7).",
+      "avoid": ["Fake film grain and light leaks", "Letterbox bars over text"]
+    },
+    {
+      "id": "scroll-story",
+      "name": "Scroll story",
+      "summary": "A page told in chapters, with one pinned sequence carrying the central idea.",
+      "defined_by": ["Chapters holding one idea each", "One pinned sequence of three screens at most", "Text that stays readable with motion off"],
+      "fits": {
+        "kinds": ["software", "hardware", "gaming", "place"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [8, 10],
+        "density": [2, 5]
+      },
+      "colour": "Any strategy.",
+      "type": "Any pairing; text never moves while it is being read.",
+      "surfaces": "Full-height chapters on flat grounds.",
+      "motion": "At 8 to 10: one pinned sequence, two-layer parallax at 10% travel, one ambient loop on a tech kind; all off below 768 and under reduced motion (X2).",
+      "effects": "Motion only; WebGL only where E7 also allows it.",
+      "house_note": "At high variance with motion 8 or more.",
+      "avoid": ["Scroll-jacking or snapping (X3)", "Parallax on text"]
+    },
+    {
+      "id": "warm-craft",
+      "name": "Warm craft",
+      "summary": "Handmade goods shown honestly: daylight photographs of the maker's work, a warm serif and plain prices.",
+      "defined_by": ["Photographs of the maker's hands and materials", "A warm serif for heads", "Prices and lead times stated plainly", "Natural, low-chroma neutrals"],
+      "fits": {
+        "kinds": ["product", "service"],
+        "visitor_modes": ["persuade"]
+      },
+      "dials": {
+        "variance": [3, 7],
+        "motion": [1, 4],
+        "density": [3, 5]
+      },
+      "colour": "Restrained: warm neutrals and one earthy hue.",
+      "type": "A humanist serif with a plain sans.",
+      "surfaces": "Ground steps and hairline cards.",
+      "motion": "Feedback up to 3; at 4, the hero entrance and one moment.",
+      "effects": "None (E1); a texture only when the brief names the material (E5).",
+      "house_note": "Freely for makers; cream and terracotta together need a reason (C4).",
+      "avoid": ["Kraft-paper backgrounds", "Script fonts for prices"]
+    },
+    {
+      "id": "nordic-light",
+      "name": "Nordic light",
+      "summary": "Pale grounds, light wood tones and soft daylight, with a lot of air between things.",
+      "defined_by": ["Very light grounds, slightly cool or warm", "Photographs in soft daylight", "Low-contrast neutrals for surfaces and full contrast for text", "Generous spacing at density 1 to 3"],
+      "fits": {
+        "kinds": ["product", "place", "service"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [2, 5],
+        "motion": [1, 4],
+        "density": [1, 3]
+      },
+      "colour": "Restrained: pale neutrals and one muted hue.",
+      "type": "A humanist or geometric sans.",
+      "surfaces": "Ground steps only.",
+      "motion": "Feedback up to 3; at 4, the hero entrance.",
+      "effects": "None (E1).",
+      "house_note": "Freely.",
+      "avoid": ["Grey text that fails contrast for the sake of softness", "Wood-grain textures"]
+    },
+    {
+      "id": "still-room",
+      "name": "Still room",
+      "summary": "Deliberate emptiness and asymmetric placement, where each of a few elements has space to be seen.",
+      "defined_by": ["Large empty areas used as composition", "Asymmetric placement of few elements", "Careful type, with large headings used rarely", "Natural materials in the photographs"],
+      "fits": {
+        "kinds": ["place", "product", "service"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [6, 9],
+        "motion": [1, 4],
+        "density": [1, 2]
+      },
+      "colour": "Restrained: one quiet ground and ink.",
+      "type": "A refined serif or a light grotesque; body still 16px.",
+      "surfaces": "One ground, no cards.",
+      "motion": "Feedback up to 3; at 4, a single slow fade in the hero.",
+      "effects": "None (E1).",
+      "house_note": "Freely for `experience`; for `persuade`, keep the action in view in the first screen.",
+      "avoid": ["Text under 14px for the sake of quiet", "Hiding the action"]
+    },
+    {
+      "id": "art-deco",
+      "name": "Art deco",
+      "summary": "Stepped geometric forms, high-contrast capitals and flat metallic tones in the manner of the 1920s and 30s.",
+      "defined_by": ["Stepped and fan-shaped geometric frames", "High-contrast capitals display faces", "Gold or brass as a flat colour, never a gradient", "Symmetry"],
+      "fits": {
+        "kinds": ["place", "service", "product"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [1, 5],
+        "density": [3, 5]
+      },
+      "colour": "Committed: a deep ground with a flat, metal-toned accent.",
+      "type": "A capitals display face with the period's character and a plain text face.",
+      "surfaces": "Flat, with geometric rules.",
+      "motion": "Feedback up to 3; hero entrance and one moment at 4 to 5.",
+      "effects": "Ornament, which counts as decoration (E6) unless it frames real content.",
+      "house_note": "At high variance, for venues and brands with a real link to the period; ornament only as frames for content.",
+      "avoid": ["Gold gradients", "Ornament repeated on every section"]
+    },
+    {
+      "id": "bauhaus-primary",
+      "name": "Bauhaus primary",
+      "summary": "Red, yellow and blue, circles and squares, and a geometric sans arranged with purpose.",
+      "defined_by": ["Red, yellow and blue as flat fills", "Circles, squares and triangles framing or marking content", "A geometric sans", "Asymmetric composition"],
+      "fits": {
+        "kinds": ["service", "product", "software"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [2, 6],
+        "density": [3, 5]
+      },
+      "colour": "Committed: three primaries with separate jobs, at least 15 degrees apart.",
+      "type": "A geometric sans in two sizes.",
+      "surfaces": "Flat.",
+      "motion": "Feedback at 2 to 3; hero entrance and one moment at 4 to 5; at 6, one reveal family led by the shapes.",
+      "effects": "Shapes only where they hold or mark content (E6).",
+      "house_note": "At high variance.",
+      "avoid": ["Shapes as filler", "All three primaries on one small element"]
+    },
+    {
+      "id": "mid-century",
+      "name": "Mid-century",
+      "summary": "Warm muted colours, rounded geometric forms and characterful display type from the 1950s and 60s.",
+      "defined_by": ["Mustard, teal and orange at moderate chroma", "Rounded and boomerang forms framing photographs", "A display face with character"],
+      "fits": {
+        "kinds": ["product", "place", "service"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [1, 5],
+        "density": [3, 5]
+      },
+      "colour": "Committed with two hues, each with its job.",
+      "type": "A characterful display face and a plain sans.",
+      "surfaces": "Flat colour panels.",
+      "motion": "Feedback up to 3; hero entrance and one moment at 4 to 5.",
+      "effects": "Forms only as frames for content (E6).",
+      "house_note": "At high variance, or when the brand comes from that era.",
+      "avoid": ["Starbursts as decoration", "Faded paper textures"]
+    },
+    {
+      "id": "seventies-warm",
+      "name": "Seventies warm",
+      "summary": "Brown, orange and mustard with soft, heavy display type and rounded bands.",
+      "defined_by": ["A warm earth palette", "Heavy soft serifs or rounded display faces", "Rounded bands and pill-shaped frames"],
+      "fits": {
+        "kinds": ["product", "place", "service"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [1, 5],
+        "density": [3, 5]
+      },
+      "colour": "Committed: the warm palette held across bands.",
+      "type": "A soft heavy display face with a plain text face.",
+      "surfaces": "Flat colour, `round` preset.",
+      "motion": "Feedback up to 3; hero entrance and one moment at 4 to 5.",
+      "effects": "None (E1).",
+      "house_note": "At high variance.",
+      "avoid": ["Rainbow stripes as decoration", "Grain over photographs"]
+    },
+    {
+      "id": "memphis-pattern",
+      "name": "Memphis pattern",
+      "summary": "Squiggles, confetti and clashing patterns from 1980s design, all play.",
+      "defined_by": ["Patterned shapes scattered across grounds", "Clashing bright colours", "Black outlines"],
+      "fits": {
+        "kinds": ["product", "gaming"],
+        "visitor_modes": ["experience"]
+      },
+      "dials": {
+        "variance": [9, 10],
+        "motion": [3, 7],
+        "density": [3, 6]
+      },
+      "colour": "Drenched and multi-hue.",
+      "type": "A heavy geometric display face.",
+      "surfaces": "Patterned grounds.",
+      "motion": "Feedback at 3; one moment at 4 and up; nothing moves continuously below 8.",
+      "effects": "Scattered decoration, which E6 rules out.",
+      "house_note": "Only when the brief names it.",
+      "avoid": ["Patterns behind reading text", "Using it as a generic 'fun' look"]
+    },
+    {
+      "id": "corporate-trust",
+      "name": "Corporate trust",
+      "summary": "The conventional business page done well: steady colour, named proof and a predictable order.",
+      "defined_by": ["A conventional section order", "Named proof from the brief: clients, figures, certifications", "A steady blue or green `primary`", "Photographs of real people and places"],
+      "fits": {
+        "kinds": ["service", "software"],
+        "visitor_modes": ["persuade"]
+      },
+      "dials": {
+        "variance": [1, 4],
+        "motion": [1, 4],
+        "density": [4, 6]
+      },
+      "colour": "Restrained.",
+      "type": "A grotesque, or a serif and grotesque pair.",
+      "surfaces": "Hairline cards and ground steps.",
+      "motion": "Feedback up to 3; at 4, the hero entrance and one moment.",
+      "effects": "None (E1).",
+      "house_note": "Freely; it is the convention, so the signature move must still be one thing the brand owns.",
+      "avoid": ["Handshakes and skylines", "Walls of client logos the brief did not supply"]
+    },
+    {
+      "id": "friendly-app",
+      "name": "Friendly app",
+      "summary": "Rounded, bright and simple, showing a consumer app on a phone in one colour.",
+      "defined_by": ["A phone frame showing supplied screens", "One bright `primary`", "`round` radius preset", "Short, warm copy"],
+      "fits": {
+        "kinds": ["software"],
+        "visitor_modes": ["persuade"]
+      },
+      "dials": {
+        "variance": [3, 7],
+        "motion": [2, 7],
+        "density": [2, 5]
+      },
+      "colour": "Restrained, or committed when the brand owns its colour.",
+      "type": "A rounded or geometric sans.",
+      "surfaces": "`round` preset; resting lift on cards.",
+      "motion": "Feedback at 2 to 3; at 4 to 5, one moment where the phone screen changes; one reveal family at 6 to 7.",
+      "effects": "None needed; one family at most (E1).",
+      "house_note": "Freely for consumer apps.",
+      "avoid": ["Floating 3D phones at angles", "App-store ratings the brief did not supply"]
+    },
+    {
+      "id": "software-convention",
+      "name": "Software convention",
+      "summary": "The usual software landing page kept on purpose: headline, product screen, proof, features, pricing.",
+      "defined_by": ["Headline and product screen in the first view", "Supplied customer logos, or none", "Three to six features, each with a real screen", "Pricing and questions before the close"],
+      "fits": {
+        "kinds": ["software"],
+        "visitor_modes": ["persuade"]
+      },
+      "dials": {
+        "variance": [2, 5],
+        "motion": [2, 6],
+        "density": [4, 6]
+      },
+      "colour": "Restrained.",
+      "type": "One grotesque family.",
+      "surfaces": "Hairline cards or ground steps.",
+      "motion": "Feedback at 2 to 3; hero entrance and one moment at 4 to 5; at 6, one reveal family.",
+      "effects": "One effect family at most (E1).",
+      "house_note": "Freely; offer it as the direction that stays near the convention, and say so.",
+      "avoid": ["Feature grids of an icon and a sentence", "Invented metrics in a stats band"]
+    },
+    {
+      "id": "open-source-plain",
+      "name": "Open-source plain",
+      "summary": "A project page as plain as its readme: install, an example, links and the licence.",
+      "defined_by": ["An install command first", "A short working example", "Links to the repository, docs and community", "The licence and maintainers named"],
+      "fits": {
+        "kinds": ["software"],
+        "visitor_modes": ["read", "persuade"]
+      },
+      "dials": {
+        "variance": [1, 4],
+        "motion": [1, 3],
+        "density": [4, 7]
+      },
+      "colour": "Restrained, often monochrome with one link colour.",
+      "type": "One humanist sans; code in the system monospace stack.",
+      "surfaces": "Hairlines; code on the muted step.",
+      "motion": "State feedback only.",
+      "effects": "None (E1).",
+      "house_note": "Freely for open-source projects.",
+      "avoid": ["Star counts the brief did not supply", "Claims beyond the project's own"]
+    },
+    {
+      "id": "quiet-luxury",
+      "name": "Quiet luxury",
+      "summary": "Few words, wide space, an elegant serif and muted earth tones, for costly things sold softly.",
+      "defined_by": ["Very few elements on each screen", "A refined serif at large sizes", "Muted, warm neutrals", "Photographs in soft light with a single subject"],
+      "fits": {
+        "kinds": ["product", "place", "service"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [4, 8],
+        "motion": [1, 4],
+        "density": [1, 3]
+      },
+      "colour": "Restrained: warm neutrals and one deep hue.",
+      "type": "A high-contrast or old-style serif with a light grotesque.",
+      "surfaces": "One ground, rare hairlines.",
+      "motion": "Feedback up to 3; at 4, the hero entrance and one moment.",
+      "effects": "None (E1).",
+      "house_note": "Freely.",
+      "avoid": ["Gold foil and metallic gradients", "Prices hidden behind enquiry forms unless the brief says so"]
+    },
+    {
+      "id": "black-and-gold",
+      "name": "Black and gold",
+      "summary": "A warm black ground with a flat brass or gold accent, for venues and brands seen at night.",
+      "defined_by": ["A near-black ground in a warm hue", "A flat gold or brass `primary`", "High-contrast serif heads"],
+      "fits": {
+        "kinds": ["place", "product", "service"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [5, 9],
+        "motion": [1, 5],
+        "density": [2, 5]
+      },
+      "colour": "Restrained dark: one metal-toned hue as flat colour.",
+      "type": "A high-contrast serif with a quiet sans.",
+      "surfaces": "Lightness steps and a white ring at 8%.",
+      "motion": "Feedback up to 3; hero entrance and one moment at 4 to 5.",
+      "effects": "None (E1); gold is flat colour, never a gradient or shimmer.",
+      "house_note": "Only when the brief names it or the use scene is night (C7); light is the default for these kinds.",
+      "avoid": ["Shimmer animations", "Gold text under 18px"]
+    },
+    {
+      "id": "fashion-editorial",
+      "name": "Fashion editorial",
+      "summary": "Large photographs, a didone at extreme sizes and very little else, like a fashion spread.",
+      "defined_by": ["Full-height photographs", "Extreme contrasts of scale in type", "Very little copy", "A didone or high-contrast serif"],
+      "fits": {
+        "kinds": ["product", "service"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [2, 6],
+        "density": [1, 3]
+      },
+      "colour": "Restrained or monochrome.",
+      "type": "A didone display face with a small grotesque.",
+      "surfaces": "Photographs bleed; no cards.",
+      "motion": "Feedback at 2 to 3; hero entrance at 4 to 5; at 6, one reveal family on photographs.",
+      "effects": "None (E1).",
+      "house_note": "At high variance.",
+      "avoid": ["Text over faces", "Generic stock models"]
+    },
+    {
+      "id": "hospitality-warm",
+      "name": "Hospitality warm",
+      "summary": "A hotel or restaurant page led by its rooms, food and light, with booking always close by.",
+      "defined_by": ["Photographs of rooms, tables and views", "A booking or reservation action always in view", "Menus, rates and directions as live text", "A warm serif or soft sans"],
+      "fits": {
+        "kinds": ["place", "service"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [3, 7],
+        "motion": [1, 5],
+        "density": [3, 5]
+      },
+      "colour": "Restrained, drawn from the photographs.",
+      "type": "A warm serif with a sans for practical text.",
+      "surfaces": "Ground steps; hairline room cards.",
+      "motion": "Feedback up to 3; hero entrance and one moment at 4 to 5.",
+      "effects": "None (E1).",
+      "house_note": "Freely for places.",
+      "avoid": ["Menus as images", "Autoplaying background video"]
+    },
+    {
+      "id": "wellness-calm",
+      "name": "Wellness calm",
+      "summary": "Soft tints, generous spacing and gentle type for therapists, spas and health services.",
+      "defined_by": ["Low-chroma tinted grounds", "Generous spacing at density 1 to 3", "Photographs of real rooms and hands", "Clear prices and durations"],
+      "fits": {
+        "kinds": ["service", "place"],
+        "visitor_modes": ["persuade"]
+      },
+      "dials": {
+        "variance": [2, 5],
+        "motion": [1, 3],
+        "density": [1, 3]
+      },
+      "colour": "Restrained: neutrals tinted toward one soft hue at low chroma.",
+      "type": "A humanist sans or a gentle serif.",
+      "surfaces": "Ground steps, `soft` radius.",
+      "motion": "State feedback only.",
+      "effects": "None (E1).",
+      "house_note": "Freely.",
+      "avoid": ["Stones, lotus flowers and water drops", "Slow ambient motion offered as calming"]
+    },
+    {
+      "id": "clinical-clarity",
+      "name": "Clinical clarity",
+      "summary": "Plain, highly legible and reassuring, for health services where trust and access come first.",
+      "defined_by": ["Large readable type at high contrast", "Booking, hours and contact in the first screen", "Photographs of the real staff", "Plain words for treatments and costs"],
+      "fits": {
+        "kinds": ["service", "place"],
+        "visitor_modes": ["persuade", "read"]
+      },
+      "dials": {
+        "variance": [1, 3],
+        "motion": [1, 3],
+        "density": [3, 5]
+      },
+      "colour": "Restrained: one calm hue and neutrals.",
+      "type": "A sans designed for legibility.",
+      "surfaces": "Hairline cards and muted bands.",
+      "motion": "State feedback only.",
+      "effects": "None (E1).",
+      "house_note": "Freely.",
+      "avoid": ["Medical stock imagery", "Colour as the only cue for urgent information"]
+    },
+    {
+      "id": "civic-plain",
+      "name": "Civic plain",
+      "summary": "The public-service manner: plain words, one column, strong contrast and forms that work.",
+      "defined_by": ["One start-aligned column", "Text-first pages with few pictures", "Large fields with labels above them", "Strong, visible focus states"],
+      "fits": {
+        "kinds": ["service"],
+        "visitor_modes": ["read", "operate"]
+      },
+      "dials": {
+        "variance": [1, 2],
+        "motion": [1, 2],
+        "density": [3, 6]
+      },
+      "colour": "Restrained: ink, white and one action colour.",
+      "type": "One plain sans, body 16 to 19px.",
+      "surfaces": "No cards; rules and space.",
+      "motion": "State feedback only.",
+      "effects": "None (E1).",
+      "house_note": "Freely for public and regulated services.",
+      "avoid": ["Decorative heroes", "Placeholders used as labels"]
+    },
+    {
+      "id": "kids-bright",
+      "name": "Kids bright",
+      "summary": "Bright colours, rounded shapes and big targets for products made for children and bought by parents.",
+      "defined_by": ["Several bright hues, each with a job", "Rounded type and the `round` preset", "Large touch targets", "A section for parents in plainer type"],
+      "fits": {
+        "kinds": ["product", "gaming", "service"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [6, 9],
+        "motion": [2, 6],
+        "density": [2, 5]
+      },
+      "colour": "Restrained with one bright hue; committed (one bright ground, others marking sections) at variance 8 or when the brand owns its colours.",
+      "type": "A rounded display face and a plain text face.",
+      "surfaces": "`round` preset, flat fills.",
+      "motion": "Feedback at 2 to 3; hero entrance and one moment at 4 to 5; at 6, one playful moment with gentle overshoot (M11).",
+      "effects": "None (E1).",
+      "house_note": "Freely when the audience is children and their parents; claims to parents stay plain.",
+      "avoid": ["Flashing or fast motion", "Rainbow gradients"]
+    },
+    {
+      "id": "sports-energy",
+      "name": "Sports energy",
+      "summary": "Action photographs, condensed capitals and tight crops, for teams, clubs and sports gear.",
+      "defined_by": ["Action photographs cropped tight", "Condensed capitals for heads", "Fixtures, results or specifications as real data", "One strong team colour"],
+      "fits": {
+        "kinds": ["place", "product", "service", "gaming"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [6, 9],
+        "motion": [2, 7],
+        "density": [4, 7]
+      },
+      "colour": "Committed, with the team or brand colour.",
+      "type": "A condensed capitals face with a sturdy text sans.",
+      "surfaces": "Flat colour bands, `square` or `sharp` radius.",
+      "motion": "Feedback at 2 to 3; hero entrance and one moment at 4 to 5; one reveal family at 6 to 7.",
+      "effects": "None (E1); no speed lines.",
+      "house_note": "Freely when the brand owns a colour; angled sections at high variance only.",
+      "avoid": ["Speed lines and motion blur", "Results the brief did not supply"]
+    },
+    {
+      "id": "game-hud",
+      "name": "Game HUD",
+      "summary": "Interface frames, stat bars and readouts borrowed from the game's own screens.",
+      "defined_by": ["Panels framed like the game's interface", "Stats and bars drawn from supplied data", "A squared, technical display face"],
+      "fits": {
+        "kinds": ["gaming"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [4, 9],
+        "density": [4, 7]
+      },
+      "colour": "From the game: committed or drenched dark.",
+      "type": "A squared or technical display face; a plain sans for text.",
+      "surfaces": "Framed panels, `sharp` radius.",
+      "motion": "Hero entrance and one moment at 4 to 5; one reveal family at 6 to 7; at 8 and up, one pinned sequence.",
+      "effects": "One effect family at most (E1).",
+      "house_note": "At high variance on gaming, in the game's own interface language.",
+      "avoid": ["Frames around every element", "Invented stats"]
+    },
+    {
+      "id": "illuminated-fantasy",
+      "name": "Illuminated fantasy",
+      "summary": "Capitals serifs, deep colours and the game's own art, for fantasy and role-playing titles.",
+      "defined_by": ["An inscriptional capitals display face", "Deep, saturated grounds", "Key art as the main image", "Lore set as readable text"],
+      "fits": {
+        "kinds": ["gaming"],
+        "visitor_modes": ["experience", "persuade"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [3, 9],
+        "density": [3, 6]
+      },
+      "colour": "Committed dark with a flat, metal-toned accent.",
+      "type": "A capitals serif for display; a humanist sans or serif for text.",
+      "surfaces": "Lightness steps and rings.",
+      "motion": "Hero entrance and one moment at 4 to 5; one reveal family at 6 to 7; at 8 and up, one pinned chapter sequence and one loop.",
+      "effects": "One effect family at most (E1); no parchment textures (E6).",
+      "house_note": "At high variance on gaming.",
+      "avoid": ["Parchment and torn edges", "Blackletter for reading text"]
+    },
+    {
+      "id": "outdoor-rugged",
+      "name": "Outdoor rugged",
+      "summary": "Earth tones, condensed type and photographs taken in real weather, for outdoor gear and places.",
+      "defined_by": ["Photographs in the field with the weather visible", "Earth and moss tones", "Condensed heads and practical specifications", "Maps or route data where supplied"],
+      "fits": {
+        "kinds": ["product", "place", "hardware"],
+        "visitor_modes": ["persuade"]
+      },
+      "dials": {
+        "variance": [4, 7],
+        "motion": [1, 6],
+        "density": [4, 6]
+      },
+      "colour": "Restrained earthy palette.",
+      "type": "A condensed display face and a clear text sans.",
+      "surfaces": "Flat grounds and hairline cards.",
+      "motion": "Feedback up to 3; hero entrance and one moment at 4 to 5; at 6, one reveal family.",
+      "effects": "None (E1); no contour patterns as decoration.",
+      "house_note": "Freely.",
+      "avoid": ["Topographic line backgrounds", "Studio shots passed off as outdoor ones"]
+    },
+    {
+      "id": "mission-control",
+      "name": "Mission control",
+      "summary": "Dark panels of telemetry and timelines, for aerospace, robotics and operations products.",
+      "defined_by": ["Dark panels with readouts from supplied data", "Timelines, with status shown by text and icon", "Figures in the system monospace stack"],
+      "fits": {
+        "kinds": ["hardware", "software"],
+        "visitor_modes": ["experience", "persuade", "operate"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [3, 9],
+        "density": [6, 9]
+      },
+      "colour": "Restrained dark with one signal hue.",
+      "type": "A technical grotesque; figures in the system monospace stack.",
+      "surfaces": "Lightness steps and a white ring at 8%.",
+      "motion": "Hero entrance and one moment at 4 to 5; one reveal family at 6 to 7; at 8 and up, one ambient readout loop of 8s or longer with a pause control.",
+      "effects": "One effect family at most on tech kinds (E1); no glow on readouts.",
+      "house_note": "At high variance on hardware and software.",
+      "avoid": ["Invented telemetry", "Blinking readouts"]
+    },
+    {
+      "id": "festival-poster",
+      "name": "Festival poster",
+      "summary": "A drenched ground and a stacked line-up in heavy type, for festivals and events.",
+      "defined_by": ["A drenched colour ground", "Line-up or programme set as stacked type", "Date and place at poster size", "Tickets in the first screen"],
+      "fits": {
+        "kinds": ["place", "service"],
+        "visitor_modes": ["persuade", "experience"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [2, 7],
+        "density": [4, 7]
+      },
+      "colour": "Drenched, in one or two inks.",
+      "type": "A heavy or condensed display face; a plain sans for practical text.",
+      "surfaces": "Flat; rules between the rows of the line-up.",
+      "motion": "Feedback at 2 to 3; hero entrance and one moment at 4 to 5; one reveal family at 6 to 7.",
+      "effects": "None (E1).",
+      "house_note": "At high variance.",
+      "avoid": ["Countdown timers", "Line-up names the brief did not supply"]
+    },
+    {
+      "id": "packaging-bright",
+      "name": "Packaging bright",
+      "summary": "The pack's own bold colours carried onto the page, for snacks, drinks and goods sold direct.",
+      "defined_by": ["Grounds in the packs' colours", "Packshots straight on and as cut-outs", "Flavours or variants as bands, each in its own colour", "Short, confident copy"],
+      "fits": {
+        "kinds": ["product"],
+        "visitor_modes": ["persuade"]
+      },
+      "dials": {
+        "variance": [8, 10],
+        "motion": [2, 7],
+        "density": [3, 6]
+      },
+      "colour": "Committed: one band per variant, each with its partner text colour.",
+      "type": "The brand's heavy display face, or a close open-licensed match.",
+      "surfaces": "Flat colour bands with cards flat on them.",
+      "motion": "Feedback at 2 to 3; hero entrance and one moment at 4 to 5; at 6 to 7, one reveal family on the variant bands.",
+      "effects": "None (E1).",
+      "house_note": "At high variance, or when the packs already own the colours.",
+      "avoid": ["Splash and drip renders", "Text in a pack colour on white that fails contrast"]
+    },
+    {
+      "id": "high-contrast",
+      "name": "High contrast",
+      "summary": "Body contrast near 7:1, large type and strong focus, for audiences who need it and pages that must never fail.",
+      "defined_by": ["Body text at 7:1 or more", "Body at 18px and controls at 48px", "Thick, visible focus rings", "No information carried by colour alone"],
+      "fits": {
+        "kinds": ["service", "software", "place"],
+        "visitor_modes": ["read", "operate", "persuade"]
+      },
+      "dials": {
+        "variance": [1, 3],
+        "motion": [1, 2],
+        "density": [2, 5]
+      },
+      "colour": "Restrained: ink, white and one dark action colour.",
+      "type": "A sans designed for legibility.",
+      "surfaces": "Strong 3:1 borders; no subtle step carries meaning on its own.",
+      "motion": "State feedback only.",
+      "effects": "None (E1).",
+      "house_note": "Freely; for public services and older audiences it is the starting point.",
+      "avoid": ["Pale greys for anything readable", "Cues that appear only on hover"]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: waitlist-physical-product
+expected_outcome: |
+  One self-contained HTML waitlist page for a physical product: what Kiln is in one sentence, the one photograph given pride of place as a labelled slot for the user's file, the date and price as stated, and an email form that says honestly what signing up means. It is short, it invents no specification, review or number, and it tells the user that the form needs somewhere to send its entries.

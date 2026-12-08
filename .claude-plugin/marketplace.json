@@ -1,0 +1,30 @@
+{
+  "name": "devault-page-design",
+  "owner": {
+    "name": "Devault",
+    "email": "founder@devault.design",
+    "url": "https://devault.design"
+  },
+  "metadata": {
+    "description": "devault-page-design by Devault: one agent skill, Devault's method for designing and writing web pages."
+  },
+  "plugins": [
+    {
+      "name": "devault-page-design",
+      "source": "./plugins/devault-page-design",
+      "description": "Devault's method for designing web pages: landing, pricing and waitlist pages, clones of a site or screenshot, critique and polish, motion with GSAP and Motion, three.js scenes and shaders, plus slides, diagrams and brand collateral.",
+      "version": "1.0.0",
+      "category": "design",
+      "tags": [
+        "design",
+        "landing-page",
+        "web-design",
+        "ui",
+        "gsap",
+        "threejs",
+        "shaders",
+        "accessibility"
+      ]
+    }
+  ]
+}

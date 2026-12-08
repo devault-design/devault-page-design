@@ -1,0 +1,906 @@
+{
+  "version": 1,
+  "about": "Devault's fifty diagram and chart types, each with the question it answers, how it is drawn and encoded, its density cap, labelling rule, pitfalls, text alternative and page use; the skill reads it to pick a figure's form after modules/diagrams-charts.md has decided that a figure earns its place.",
+  "types": [
+    {
+      "id": "flowchart",
+      "name": "Flowchart",
+      "family": "process",
+      "use": "What happens next, given the answer at each decision point?",
+      "not_for": "A fixed order with no branches (numbered steps) or work that changes hands between owners (swimlane diagram).",
+      "structure": "Rounded terminals for start and end, rectangles for actions, diamonds for decisions; rounded right-angle connectors running top to bottom or left to right, drawn before the boxes.",
+      "encoding": "Shape carries node type; position along one main direction carries order; dashed connectors mark a loop back; the one accent sits on the main route or the decision that matters most.",
+      "density_limit": "At most 9 nodes and 12 connectors; a decision has at most 3 exits.",
+      "labels": "Every exit from a diamond is labelled with its answer or condition on a masked label; actions open with a verb in four words or fewer.",
+      "pitfalls": [
+        "Diagonal connectors, or lines passing behind boxes, which hide the route",
+        "Every node in the accent, so the main path no longer stands out",
+        "Diamonds that ask which component to call: that is an architecture map, not a decision"
+      ],
+      "accessibility": "A title and a one-sentence description on the SVG, plus a numbered text version in which each branch reads 'if yes, go to step 4'; node kinds shown by shape and word, never hue.",
+      "on_a_page": "Rarely: a software or service how-it-works section whose value is a decision the product makes for you (triage, eligibility), in its shortest form."
+    },
+    {
+      "id": "numbered-steps",
+      "name": "Numbered steps",
+      "family": "process",
+      "use": "What are the stages from start to result, in order?",
+      "not_for": "Anything with branches, loops or more than one actor; those need a flowchart or a swimlane diagram.",
+      "structure": "One continuous horizontal rail split into equal stage segments, a numbered medallion on each, a short title and at most two lines of description beneath; no arrows between stages.",
+      "encoding": "Position along the rail carries order and the number repeats it for anyone not reading left to right; one stage may take the accent as a whole unit (number, segment, medallion and title).",
+      "density_limit": "3 to 7 stages; descriptions at most two lines of about 26 characters.",
+      "labels": "Stage titles are verbs or outcomes of one to three words; numbers in tabular figures; copy that does not fit is rewritten, never shrunk.",
+      "pitfalls": [
+        "A different hue per stage, which reads as categories instead of order",
+        "Arrows between stages repeating what the rail already says",
+        "Text shrunk under the figure's floor to squeeze in a seventh stage"
+      ],
+      "accessibility": "Marked up as an ordered list that the drawing decorates; icons are aria-hidden and the stage numbers are real text.",
+      "on_a_page": "The usual how-it-works figure on a landing page of any kind, one per section, restacked as a vertical list under 768 px."
+    },
+    {
+      "id": "swimlane",
+      "name": "Swimlane diagram",
+      "family": "process",
+      "use": "Which person, team or system does each step, and where does work change hands?",
+      "not_for": "A procedure with one actor (flowchart) or a service seen from the customer's side (service blueprint).",
+      "structure": "Parallel horizontal lanes, one per owner, each labelled at its left end; steps as boxes inside their owner's lane; connectors follow the time axis and cross lanes only at handoffs.",
+      "encoding": "Lane carries ownership and horizontal position carries order; the handoff connectors are the key edges, and the one that stalls or fails takes the accent.",
+      "density_limit": "At most 5 lanes and 9 steps, each step in exactly one lane.",
+      "labels": "Lane names are roles, not personal names; step labels open with a verb; a handoff is labelled only when what moves (a file, an approval) is not obvious.",
+      "pitfalls": [
+        "Lanes tinted in different hues instead of separated by hairlines and names",
+        "A step spanning two lanes, which hides who owns it",
+        "Lane names set vertically, which nobody reads"
+      ],
+      "accessibility": "A table of steps with owner and order columns next to the figure; lanes told apart by name and position, not tint.",
+      "on_a_page": "Rarely: a service or software page selling the handoff it removes (approvals, onboarding across teams), drawn small."
+    },
+    {
+      "id": "state-diagram",
+      "name": "State diagram",
+      "family": "process",
+      "use": "Which states can one thing be in, and which events move it from one to another?",
+      "not_for": "Steps people carry out (flowchart) or messages between systems over time (sequence diagram).",
+      "structure": "Rounded state nodes on a main left-to-right rail for the usual path, supporting states above or below it, end states with a double outline; labelled elbow connectors for transitions.",
+      "encoding": "Rail position carries the usual path; a double outline marks an end state; dashed transitions mark retries and timeouts; the accent goes on the one state or transition the reader must notice.",
+      "density_limit": "At most 9 states and 10 transitions, with at most 2 end states.",
+      "labels": "States are nouns or past participles (Paid, Shipped); transitions name their event or guard in at most 14 characters.",
+      "pitfalls": [
+        "Unlabelled transitions that leave the trigger to guesswork",
+        "A failure state with no way back when the real system retries",
+        "Status carried by colour alone, such as green for paid and red for failed"
+      ],
+      "accessibility": "A transition table (from, event, to) as the text alternative; end and failure states named in words and marked by outline, not hue.",
+      "on_a_page": "Rarely: a software page explaining an order, booking or payment lifecycle to technical buyers, in its simplified form."
+    },
+    {
+      "id": "sequence-diagram",
+      "name": "Sequence diagram",
+      "family": "process",
+      "use": "Who sends what to whom, and in which order, during one interaction?",
+      "not_for": "The static shape of a system (architecture map) or the states of one object (state diagram).",
+      "structure": "Participants as headed vertical lifelines across the top; messages as horizontal arrows between lifelines, stacked so that time only ever runs downward; an optional or alternative block in one labelled frame.",
+      "encoding": "Vertical position carries time order; solid arrows are calls, dashed arrows with a filled head are replies, dashed arrows with an open head are asynchronous; the one message that matters takes the accent.",
+      "density_limit": "At most 5 lifelines and 12 messages, with one framed block at most.",
+      "labels": "Each message names its action or endpoint in at most 14 characters on a masked label; participants use their product names, acronyms spelt out once.",
+      "pitfalls": [
+        "A message drawn upward, which reverses time",
+        "Self-messages for internal work, better written as a note on a real message",
+        "Replies drawn exactly like calls, so direction is lost"
+      ],
+      "accessibility": "A numbered list of messages (sender, receiver, what is sent) as the text alternative; calls, replies and async messages told apart by line style and words.",
+      "on_a_page": "Rarely: a developer tool or API page showing the one exchange the product makes simpler, cut to its essential messages."
+    },
+    {
+      "id": "service-blueprint",
+      "name": "Service blueprint",
+      "family": "process",
+      "use": "What does the customer see at each stage, and what must happen out of sight to make it work?",
+      "not_for": "One person's feelings across a journey (journey map) or internal handoffs with no customer in view (swimlane diagram).",
+      "structure": "Stage columns across the top; rows for customer actions, frontstage contact, backstage work and supporting systems; a strong horizontal line marking what the customer can and cannot see; no connectors.",
+      "encoding": "Row carries visibility and column carries stage; the visibility line is a 2 px stroke dark enough to pass 3:1; the accent marks the stage where backstage work makes or breaks the service.",
+      "density_limit": "At most 6 stages and 4 rows, with one or two short entries a cell.",
+      "labels": "Row names at the left in sentence case; cell entries open with a verb; an empty cell says 'Nothing here' instead of staying blank.",
+      "pitfalls": [
+        "Connectors between cells that turn the grid into noise",
+        "A pale visibility line under 3:1 that disappears",
+        "Backstage rows filled with invented systems to make the grid look complete"
+      ],
+      "accessibility": "An HTML table with stages as column headers and rows as row headers serves as both drawing and alternative; the visibility line is also named in a row heading.",
+      "on_a_page": "Rarely: a service page (agency, clinic, managed service) showing what the client never has to do, trimmed to three rows."
+    },
+    {
+      "id": "cycle-diagram",
+      "name": "Cycle diagram",
+      "family": "process",
+      "use": "Which stages feed one another in a repeating loop, and what keeps it turning?",
+      "not_for": "A process that finishes (numbered steps) or the causes behind one effect (a list or table).",
+      "structure": "Stations spaced evenly on a ring around an optional central hub; arcs between stations show the direction of travel; spokes to the hub only where a station draws on it.",
+      "encoding": "Angle around the ring carries order; every arrowhead points the same way round; the accent marks the station where a customer enters or where the product acts.",
+      "density_limit": "3 to 6 stations and one hub.",
+      "labels": "Station names of one to three words placed outside the ring; the hub names the shared asset in a word or two.",
+      "pitfalls": [
+        "A loop drawn for a sequence that really ends, to look strategic",
+        "Arrowheads in both directions, so the turning direction is unclear",
+        "Labels inside the ring colliding with the arcs"
+      ],
+      "accessibility": "An ordered list ending with 'then back to the first stage'; the direction stated in words as well as by arrowheads.",
+      "on_a_page": "A service or software page whose offer is a recurring routine (a subscription, a review cycle), once, in how-it-works or a showcase."
+    },
+    {
+      "id": "decision-tree",
+      "name": "Decision tree",
+      "family": "process",
+      "use": "Given a few questions answered in order, which outcome applies to me?",
+      "not_for": "Procedures with loops or merges (flowchart) or the parts of a thing (hierarchy tree).",
+      "structure": "One root question at the top; each answer branches to the next question or to an outcome leaf; branches never rejoin; sibling buses with short drops into each child.",
+      "encoding": "Depth carries question order; leaves carry outcomes and have a stronger outline; the accent marks the most common route or the recommended outcome.",
+      "density_limit": "At most 3 levels of questions and 8 outcomes.",
+      "labels": "Questions end with a question mark and fit on one line; branch labels are the answers in one or two words; outcomes name a plan, product or next action.",
+      "pitfalls": [
+        "Answers that overlap, so a reader fits two branches",
+        "Outcomes that are not mutually exclusive",
+        "A common case missing from the tree without a word"
+      ],
+      "accessibility": "A nested list of questions and answers, or a short form that asks the same questions, stands in for the drawing; outcomes marked by text, not colour.",
+      "on_a_page": "A pricing page may carry one small tree to answer 'which plan suits me' when plans differ on a few clear facts; otherwise the plan table does the job."
+    },
+    {
+      "id": "architecture-map",
+      "name": "Architecture map",
+      "family": "structure",
+      "use": "What are the main parts of a system, how do they connect, and where are its boundaries?",
+      "not_for": "The order of events (sequence diagram) or a feature list with no connections (a plain list).",
+      "structure": "Component boxes grouped in labelled zones for tiers or trust boundaries; one main flow direction; rounded elbow connectors with masked labels; stores and outside services in their own node treatments.",
+      "encoding": "Zone carries boundary; fill, stroke and dash carry node kind (service, store, external, optional); position along the flow carries the main path; one or two focal nodes take the accent.",
+      "density_limit": "At most 9 nodes, 12 connectors and 3 flat zones; beyond that, an overview plus one detail figure.",
+      "labels": "Real product and service names at weight 600; a technical sublabel only where it changes a decision; connector labels name the action or protocol.",
+      "pitfalls": [
+        "A managed database drawn inside a network zone it does not belong to",
+        "Vendor logos nobody supplied in place of names",
+        "Every box the same size and weight, so nothing reads first"
+      ],
+      "accessibility": "A title and description on the SVG plus a short list of components and what each sends where; kinds told apart by outline and dash, zones by name.",
+      "on_a_page": "A software page's features or showcase section when the point is how the parts connect; two such figures at most on a technical page."
+    },
+    {
+      "id": "layer-stack",
+      "name": "Layer stack",
+      "family": "structure",
+      "use": "What sits on top of what, and which level does each part belong to?",
+      "not_for": "Data moving between peers (data flow diagram) or reporting lines (org chart).",
+      "structure": "Full-width horizontal bands stacked vertically with the most abstract at the top; each band carries its name at the left and its members as small boxes; links only between neighbouring bands.",
+      "encoding": "Vertical position carries level; all bands share one width, so area carries nothing; the accent marks the layer the product occupies or replaces.",
+      "density_limit": "At most 6 layers and 5 members a layer.",
+      "labels": "Layer names at the start of each band in sentence case; member names in one or two words; no sublabel repeating the layer's name.",
+      "pitfalls": [
+        "Band widths varied for looks, which reads as a pyramid of quantities",
+        "A layer that does not really rest on the one beneath it",
+        "The product drawn as every layer at once"
+      ],
+      "accessibility": "An ordered list from top layer to bottom with members under each; the focal layer named in the description, not only tinted.",
+      "on_a_page": "A software or hardware page's features section showing where the product fits in a stack the buyer already knows."
+    },
+    {
+      "id": "hierarchy-tree",
+      "name": "Hierarchy tree",
+      "family": "structure",
+      "use": "How does one whole break into parts, and those parts into smaller ones?",
+      "not_for": "Items with more than one parent or with cycles (dependency graph), or people and reporting lines (org chart).",
+      "structure": "One root at the top; children below, joined by a short drop from the parent, a sibling bus and a short drop into each child's top edge; leaves on the lowest tier.",
+      "encoding": "Depth carries level; a thinner stroke or plain fill marks a leaf; the accent marks the root or the one critical leaf, never both.",
+      "density_limit": "Depth at most 4 (root plus 3 tiers) and at most 5 children under any node.",
+      "labels": "Node names of one to three words; no more than two node widths across the tree; a sublabel only for a count.",
+      "pitfalls": [
+        "Skipped levels that make siblings look unequal",
+        "Diagonal connectors fanning out of the parent",
+        "Box widths following label length, which breaks the rhythm"
+      ],
+      "accessibility": "A nested list that mirrors the tree exactly; leaves and branches differ by outline and position as well as fill.",
+      "on_a_page": "Rarely: a product or software page showing how a catalogue or set of plans is organised; a nested list often does it better."
+    },
+    {
+      "id": "org-chart",
+      "name": "Org chart",
+      "family": "structure",
+      "use": "Who or which agent owns what, and where should a request go?",
+      "not_for": "Breaking a product into parts (hierarchy tree) or a process across owners (swimlane diagram).",
+      "structure": "A tree of role cards from one front door at the top down to teams; each card holds a role, how to reach it and its scope; elbow connectors from parent to children.",
+      "encoding": "Depth carries reporting or routing; a dashed card marks an owner not yet in place; the accent marks the entry point a visitor should use.",
+      "density_limit": "At most 12 nodes, depth 4 and 5 direct reports under any node.",
+      "labels": "Role first, then a few words of scope; personal names only when supplied and agreed to; no photographs inside the figure.",
+      "pitfalls": [
+        "Headshots and long titles crammed into tiny cards",
+        "A routing chart that hides the real escalation path",
+        "Roles invented to make the shape symmetrical"
+      ],
+      "accessibility": "A nested list of roles with their scope; the entry point named in the description, and an unfilled role marked by the word as well as the dash.",
+      "on_a_page": "Rarely: a service page explaining who handles a client's work, or an agent product showing how requests are routed."
+    },
+    {
+      "id": "exploded-view",
+      "name": "Exploded view",
+      "family": "structure",
+      "use": "What is this object made of, and in which order do its parts go together?",
+      "not_for": "Software components (architecture map) or anything that is not a real physical object.",
+      "structure": "The parts of one object pulled apart along a single axis in one fixed dimetric projection, lit from one side; thin straight leaders from each part to its name in the margin.",
+      "encoding": "Order along the axis carries assembly order; gaps are equal so distance means nothing more; the accent marks the one part the claim is about.",
+      "density_limit": "2 to 5 parts on one axis, with one focal part.",
+      "labels": "Part names of one to three words at the end of each leader; a material or measurement in the sublabel when it is the selling point.",
+      "pitfalls": [
+        "Parts the real object does not have, added to look rich",
+        "Several explode axes at once, which reads as a broken object",
+        "A drawing standing in for a teardown photograph the brand already owns"
+      ],
+      "accessibility": "A list of parts in assembly order with what each one does; the focal part named in the description.",
+      "on_a_page": "A hardware or product page's hero or feature section, projected from the real object's parts; prefer a photograph of a real teardown when one exists."
+    },
+    {
+      "id": "entity-relationship",
+      "name": "Entity relationship diagram",
+      "family": "structure",
+      "use": "Which kinds of record exist, which fields identify them, and how many of one relate to how many of another?",
+      "not_for": "Running services (architecture map) or the movement of data (data flow diagram).",
+      "structure": "Entity boxes with a header and a field list, key fields first; relationship lines join the fields that link, with cardinality marks at both ends; a junction table sits between its two parents.",
+      "encoding": "Line ends carry cardinality (one, many, optional); a small 'key' tag marks identifiers; the accent marks the entity the question is about.",
+      "density_limit": "At most 8 entities and 6 fields shown in each.",
+      "labels": "Entity names are singular nouns; field names as written in the schema, set in the system monospace stack; a surprising cardinality is also written out in words.",
+      "pitfalls": [
+        "Cardinality marked at one end only",
+        "Every column of a wide table poured into its box",
+        "A self-reference drawn as a loop instead of a key field"
+      ],
+      "accessibility": "A list of entities with their key fields, and each relationship written as a sentence ('one customer has many orders'); cardinality never shown by colour.",
+      "on_a_page": "Rarely: a developer or data product page where the data model is the selling point, in its simplified form."
+    },
+    {
+      "id": "timeline",
+      "name": "Timeline",
+      "family": "time",
+      "use": "When did things happen, and how far apart were they?",
+      "not_for": "Planned work with durations and owners (Gantt chart) or quantities over time (line chart).",
+      "structure": "One horizontal hairline axis with ticks at honest boundaries (years, quarters); events as small dots placed by date with labels alternating above and below; a visible break where a long quiet span is cut out.",
+      "encoding": "Horizontal position carries date on a true scale; a larger dot marks a major milestone and only one takes the accent; planned events are hollow dots.",
+      "density_limit": "At most 12 events and one accented milestone.",
+      "labels": "Each event carries a date and at most five words; one date format throughout; the axis names its unit.",
+      "pitfalls": [
+        "Equal spacing for unequal gaps, which invents a steady pace",
+        "Labels piling into each other where dates cluster",
+        "Future events drawn exactly like past ones"
+      ],
+      "accessibility": "An ordered list of dated events; planned events say 'planned' in words as well as being hollow.",
+      "on_a_page": "An about or company section on a page of any kind (founding, history, a product's releases), once, with real dates."
+    },
+    {
+      "id": "gantt-chart",
+      "name": "Gantt chart",
+      "family": "time",
+      "use": "Which tasks run when, for how long, and which of them overlap?",
+      "not_for": "Single moments (timeline) or work whose dates are not yet committed (now, next, later roadmap).",
+      "structure": "Task rows down the left grouped by phase; a date axis across the top; each task a horizontal bar from start to finish; a vertical rule marking today.",
+      "encoding": "Bar position and length carry start and duration on one time scale; grouping carries phase; one focal bar takes the accent; dependency arrows only where they are essential.",
+      "density_limit": "At most 12 tasks and 5 running in parallel within a phase; collapse to phases beyond that.",
+      "labels": "Task names to the left of their bars; dates on the axis, not inside bars; a duration written out only when the axis cannot show it.",
+      "pitfalls": [
+        "Every bar given the same weight, so nothing reads as critical",
+        "A date axis that is not linear",
+        "Dependency arrows between every pair, which tangle"
+      ],
+      "accessibility": "A table of task, start, finish and owner; the critical task named in text as well as accented.",
+      "on_a_page": "Rarely: a service page selling a fixed-length engagement (a six-week build) may show its phases as a short Gantt chart."
+    },
+    {
+      "id": "roadmap-horizons",
+      "name": "Now, next, later roadmap",
+      "family": "time",
+      "use": "What is being built now, what comes next, and what lies further out, without promising dates?",
+      "not_for": "Committed dates (timeline or Gantt chart) or a team's work in progress (a board inside the product).",
+      "structure": "Three columns headed Now, Next and Later; short item cards in each; no connectors and no date axis.",
+      "encoding": "Column carries horizon and certainty; cards under Later may be outlined only, to signal less certainty; the accent marks the one item the page is about.",
+      "density_limit": "3 columns with at most 4 items each.",
+      "labels": "Items of two to five words with an optional one-line benefit; each column head says in a few words what its horizon means.",
+      "pitfalls": [
+        "Dates creeping into Later, which turns it into a promise",
+        "Shipped items left under Now",
+        "A dozen vague items that read as a wish list"
+      ],
+      "accessibility": "Three headed lists in reading order; certainty stated in each heading, not only by outline style.",
+      "on_a_page": "A software or gaming page's roadmap section, or beside a pricing table when buyers weigh what is coming; once a page."
+    },
+    {
+      "id": "journey-map",
+      "name": "Journey map",
+      "family": "time",
+      "use": "How does one kind of customer move through the stages, and where does it go wrong for them?",
+      "not_for": "What the business does out of sight (service blueprint) or conversion counts (funnel).",
+      "structure": "Stage columns across the top; rows for what the person does, thinks and uses; a sentiment line across five fixed levels; pain markers at the low points.",
+      "encoding": "Horizontal position carries stage; the height of the sentiment line carries mood on an ordinal five-level scale; pain markers carry where to act, the worst one in the accent.",
+      "density_limit": "One persona, at most 6 stages and 2 pain markers.",
+      "labels": "Stage names are verbs ('Compare', 'Sign up'); row entries of a few words; a pain marker carries a short phrase, never a face.",
+      "pitfalls": [
+        "Emoji faces standing in for the sentiment scale",
+        "Several personas overlaid so no single line can be followed",
+        "A sentiment line shown as measured when it is a team's estimate"
+      ],
+      "accessibility": "A table of stages with the mood written as a word in each (frustrated, neutral, pleased) and the pain points listed in text.",
+      "on_a_page": "Rarely: a service or research offer showing a client's journey before and after, the line declared illustrative unless it was measured."
+    },
+    {
+      "id": "line-chart",
+      "name": "Line chart",
+      "family": "time",
+      "use": "How has a value changed across a continuous period, and where did it turn?",
+      "not_for": "Unordered categories (bar chart), fewer than four time points (stat tiles), or two measures in different units.",
+      "structure": "A time axis across, one value axis up the left, 3 to 5 solid horizontal gridlines, straight segments joining real data points; each series named at its right-hand end.",
+      "encoding": "Horizontal position carries time and vertical position carries value on one linear scale; the argued series is 2 px in the accent, context series 1.2 px in muted ink with dashed or dotted styles; dots only at annotated points.",
+      "density_limit": "4 to 12 points a series and at most 5 series.",
+      "labels": "Direct labels at line ends with the latest value; the axis names its unit and granularity (day, week, month); one annotation at the turning point at most.",
+      "pitfalls": [
+        "A value axis that leaves out zero without saying so when size matters",
+        "Smoothed curves through sampled points, which invent values in between",
+        "A second y axis, which makes any two lines look related"
+      ],
+      "accessibility": "A data table or a one-sentence summary of the trend beside the chart; series told apart by line style and direct label, not hue.",
+      "on_a_page": "A stats or proof section on a page of any kind when change over time is the claim, as the page's one main chart with unit and period."
+    },
+    {
+      "id": "sparkline",
+      "name": "Sparkline",
+      "family": "time",
+      "use": "Which way has this number been moving lately, seen at a glance beside the number itself?",
+      "not_for": "Reading exact values or comparing series (line chart).",
+      "structure": "A small, word-sized line with no axes, gridlines or legend, set beside or beneath a figure; an optional dot on the latest point.",
+      "encoding": "Shape carries direction and volatility only; one colour; an optional fade to transparent under the line, the one gradient allowed in a mark.",
+      "density_limit": "One series of at most 60 points, and one sparkline per stat tile.",
+      "labels": "The number beside it is its label; a short period note ('last 30 days') in muted text.",
+      "pitfalls": [
+        "Neighbouring sparklines on different scales read as comparable",
+        "Decorative squiggles where no data exists",
+        "Axes and ticks added until it becomes a cramped full chart"
+      ],
+      "accessibility": "The text beside it states the change in words ('up 12% over 30 days'), and the SVG is aria-hidden when that text is present.",
+      "on_a_page": "Inside a stat tile or a product figure on a software page, and only with real data."
+    },
+    {
+      "id": "calendar-heatmap",
+      "name": "Calendar heatmap",
+      "family": "time",
+      "use": "On which days did activity happen, and are there patterns by weekday or season?",
+      "not_for": "Exact daily values (a table or column chart) or spans shorter than a few weeks.",
+      "structure": "A grid of small squares, one a day, with weeks as columns and weekdays as rows; month names above; a stepped shade key beneath.",
+      "encoding": "Position carries date and weekday; shade carries count in at most 5 lightness steps of one hue; a day with nothing keeps a visible outline instead of vanishing.",
+      "density_limit": "At most 53 weeks by 7 days and 5 shade steps.",
+      "labels": "Month names over the columns and weekday initials at the left; a 'fewer to more' key under the grid; exact counts on focus or in a table.",
+      "pitfalls": [
+        "A rainbow scale, which has no order",
+        "Neighbouring shade steps too close to tell apart",
+        "Weeks starting on different days across years with no note"
+      ],
+      "accessibility": "Monthly totals and the busiest days summarised in text; each cell's count announced on focus.",
+      "on_a_page": "Rarely: a software or gaming page whose product is about habit or activity (practice, streaks), with real or declared sample data."
+    },
+    {
+      "id": "horizontal-bar",
+      "name": "Horizontal bar chart",
+      "family": "comparison",
+      "use": "How do a handful of named items compare on one measure, and which is largest?",
+      "not_for": "Change over time (line chart) or shares of one whole (stacked 100% bar).",
+      "structure": "Category names at the left, bars growing right from a zero baseline, sorted by value unless the categories have a natural order; values printed at the bar ends.",
+      "encoding": "Bar length carries value from zero on one scale; order carries rank; the focal bar in the accent, the others in muted ink.",
+      "density_limit": "At most 8 bars on a page (up to 20 in product UI); past that, a table.",
+      "labels": "Names written in full at the left, never rotated; values at the bar ends in tabular numerals, the unit given once.",
+      "pitfalls": [
+        "A baseline above zero, which turns small gaps into chasms",
+        "A different colour per bar",
+        "Alphabetical order when the claim is about rank"
+      ],
+      "accessibility": "A table of names and values; the focal item named in the description; bars at 3:1 or more against the ground.",
+      "on_a_page": "A proof or comparison section on a page of any kind, with real, attributed numbers; preferred to columns when names are long."
+    },
+    {
+      "id": "column-chart",
+      "name": "Column chart",
+      "family": "comparison",
+      "use": "How do a few categories or time buckets compare when read from left to right?",
+      "not_for": "Long category names (horizontal bar chart) or a continuous trend with many points (line chart).",
+      "structure": "Vertical bars from a zero baseline, each at least half the width of its slot; 3 to 5 horizontal gridlines; a value printed above each bar; a second series only as side-by-side pairs.",
+      "encoding": "Bar height carries value from zero; horizontal order carries category or period; one focal bar in the accent; a second series in a lighter step of the same hue with a hatch.",
+      "density_limit": "4 to 8 bars and at most 2 series.",
+      "labels": "Short category labels under the bars, never rotated past 45 degrees; values above the bars; the unit stated once in the axis title or caption.",
+      "pitfalls": [
+        "3-D columns or gradients inside bars",
+        "Thin needles with wide gaps, which read as a barcode",
+        "Two accented bars, so the point is unclear"
+      ],
+      "accessibility": "A table of categories and values; a second series told apart by direct label and hatch, not hue alone.",
+      "on_a_page": "A stats section comparing a few periods or tiers (quarters, plan sizes) with real figures; switches to horizontal bars on a phone."
+    },
+    {
+      "id": "dot-plot",
+      "name": "Dot plot",
+      "family": "comparison",
+      "use": "How do many items compare on one measure when bars would be heavy, or where do two measures fall for each item?",
+      "not_for": "Totals that need a length from zero to read honestly (bar chart) or a two-moment change told as a story (slopegraph).",
+      "structure": "One row per item with a faint guide line; a dot at each value on a shared horizontal scale; rows sorted by value.",
+      "encoding": "Horizontal position carries value; filled or hollow markers carry which measure; the accent marks one item's dots.",
+      "density_limit": "At most 12 rows and 2 dots a row; more rows become a table.",
+      "labels": "Item names at the left; values printed beside the dots where there is room, otherwise in a table below; a scale that does not start at zero says so.",
+      "pitfalls": [
+        "A scale starting above zero read as if dots were bar ends",
+        "Rows left unsorted so no ranking appears",
+        "Two measures told apart only by hue"
+      ],
+      "accessibility": "A table of items and values; measures told apart by filled and hollow markers with a key in words.",
+      "on_a_page": "Rarely: a comparison section where a grid of numbers is too dense to scan and bars would weigh too much (results across many tasks)."
+    },
+    {
+      "id": "dumbbell",
+      "name": "Dumbbell chart",
+      "family": "comparison",
+      "use": "How far apart are two values for each item, and which gap is the largest?",
+      "not_for": "More than two values per item (dot plot or small multiples) or a trend over time (line chart).",
+      "structure": "Horizontal rows only; for each item a hollow dot at the reference value and a solid dot at the new one, joined by a thin connector drawn first; one shared scale from zero.",
+      "encoding": "Dot positions carry the two values and connector length carries the gap; hollow against solid carries which is which; the solid dot is in the accent on every row, so no further highlight is added.",
+      "density_limit": "At most 8 rows.",
+      "labels": "Both values printed outside the pair, never over the connector; the row order stated in the caption (largest gap first, or alphabetical).",
+      "pitfalls": [
+        "A dot moved sideways to dodge a label",
+        "An extra 'most changed' highlight on top of the accent dots",
+        "Unsorted rows that bury the largest gap in the middle"
+      ],
+      "accessibility": "A table with before, after and difference columns; hollow and solid markers explained by a key in words.",
+      "on_a_page": "A comparison or proof section only when a table of before and after figures has run out of room; a few measured metrics."
+    },
+    {
+      "id": "slopegraph",
+      "name": "Slopegraph",
+      "family": "comparison",
+      "use": "How did each item change between exactly two moments, and did the ranking shift?",
+      "not_for": "More than two moments (line chart) or the change of a single item (two stat tiles).",
+      "structure": "Two vertical axes, left and right, on one shared scale and origin; one straight line per item from its first value to its second; names and values printed at both ends; no gridlines.",
+      "encoding": "Slope carries the direction and size of change; end heights carry the values; the focal line is heavier (2.4 px against 1.2 px) and in the accent.",
+      "density_limit": "Exactly 2 moments and 4 to 10 items.",
+      "labels": "Name and value at each end of every line; a label never leaves its value's height; collisions are solved with short leaders or by dropping names, never by moving points.",
+      "pitfalls": [
+        "The two axes on different scales, which fakes every slope",
+        "Labels shifted for room until they no longer match their points",
+        "More than ten lines, which becomes a tangle"
+      ],
+      "accessibility": "A table with first value, second value and change for each item; the focal line marked by weight and a direct label, not colour alone.",
+      "on_a_page": "Rarely: a proof section showing several customers' or metrics' before and after values, each one attributed."
+    },
+    {
+      "id": "bullet-chart",
+      "name": "Bullet chart",
+      "family": "comparison",
+      "use": "How does one measured value stand against its target and its acceptable ranges?",
+      "not_for": "Comparing different items with each other (bar chart) or plain completion with no target or ranges (a progress bar).",
+      "structure": "A horizontal track split into up to three qualitative bands in steps of one neutral; a thick bar for the actual value starting at zero; a short vertical tick for the target.",
+      "encoding": "Bar length carries the actual value, tick position the target, band lightness the poor, fair and good ranges; the bar is the only accented mark.",
+      "density_limit": "At most 6 bullets stacked, each with at most 3 bands.",
+      "labels": "Measure name and unit at the left; actual and target printed in numerals at the right; band names in a key, not on the bands.",
+      "pitfalls": [
+        "Bands in red, amber and green carrying the meaning alone",
+        "A gauge dial drawn instead, which wastes space and reads worse",
+        "Targets set after the fact so the bar looks good"
+      ],
+      "accessibility": "A sentence per bullet such as 'Uptime 99.95% against a target of 99.9%, in the good band'; bands named in words.",
+      "on_a_page": "Rarely: a software or service page's reliability or results section, showing a real measured figure against a published target."
+    },
+    {
+      "id": "small-multiples",
+      "name": "Small multiples",
+      "family": "comparison",
+      "use": "Does one pattern hold across many groups, and which group breaks it?",
+      "not_for": "A single series (one chart) or reading exact values (a table).",
+      "structure": "A grid of identical small charts, one per group, sharing axes, scale and size; each panel draws its own group over all the others in faint grey for context.",
+      "encoding": "Panel position carries group; inside a panel the encoding is that of its chart form, usually line or bar; the accent marks the panel that breaks the pattern.",
+      "density_limit": "4 to 12 panels, one series each plus the grey context.",
+      "labels": "A short title in every panel; axis labels only along the outer row and column; one shared caption naming unit and period.",
+      "pitfalls": [
+        "Each panel scaled on its own, which makes every group look alike",
+        "Panels so small that their text drops below the floor",
+        "A different chart form in each panel"
+      ],
+      "accessibility": "A table with one row per group, or one sentence per group on its trend; the group that differs named in the description.",
+      "on_a_page": "Rarely: a research, data or service page where consistency across markets or customers is the claim; two columns on a phone."
+    },
+    {
+      "id": "radar-chart",
+      "name": "Radar chart",
+      "family": "comparison",
+      "use": "How do a few options compare in profile across a few measured criteria on one normalised scale?",
+      "not_for": "Two options (a grouped column chart or table), criteria on different raw scales, or readers who have not met the form before.",
+      "structure": "Spokes at equal angles from a centre, one per criterion; concentric rings at fixed fractions of the normalised scale; one closed outline per option; vertex dots on the focal option only.",
+      "encoding": "Distance from the centre carries the normalised value and the outline carries the profile; the focal option is solid and in the accent, the others muted and dashed.",
+      "density_limit": "3 to 5 spokes and at most 5 options on a page.",
+      "labels": "Each spoke named in one word; the caption states the scale and how it was normalised; values go in the table, not crowded at vertices.",
+      "pitfalls": [
+        "Spokes on different raw scales, so the shape means nothing",
+        "Filled shapes overlapping into mud",
+        "Spoke order picked to flatter one option's area"
+      ],
+      "accessibility": "The comparison table is the primary view and the radar supports it; options told apart by line style and direct label.",
+      "on_a_page": "Only in a comparison section where the table has run out of room, and then next to that table; never as decoration."
+    },
+    {
+      "id": "quadrant-matrix",
+      "name": "Quadrant matrix",
+      "family": "comparison",
+      "use": "Where do items fall on two criteria at once, and which land in the corner that matters?",
+      "not_for": "A single criterion (a ranked bar chart) or precise values (a scatter plot with real axes).",
+      "structure": "Two crossing axes divide a square into four named quadrants; items as dots with short labels placed by their scores; quadrant names in the corners.",
+      "encoding": "Horizontal and vertical position carry the two criteria and the quadrant carries the category; the accent marks the target quadrant or the one item the page is about.",
+      "density_limit": "At most 12 items.",
+      "labels": "Each axis says what low and high mean at both ends; quadrant names of two or three words; item labels beside their dots.",
+      "pitfalls": [
+        "Scores made up to put the product in the best corner",
+        "Axis ends that are not true opposites",
+        "Rivals placed without a fair, attributed basis"
+      ],
+      "accessibility": "A table of items with both scores and their quadrant; each placement stated in text, not only drawn.",
+      "on_a_page": "Rarely: a comparison section placing options on two honest criteria with the scoring method stated; rivals named only when their scores are attributed."
+    },
+    {
+      "id": "heatmap",
+      "name": "Heatmap",
+      "family": "comparison",
+      "use": "Which cell of a row-by-column grid stands out, and where do values cluster?",
+      "not_for": "Values that must be read exactly (a table) or a single dimension (bar chart).",
+      "structure": "A grid of equal cells with labelled rows and columns; each cell filled from one ink ramp with its value printed inside; a stepped low-to-high key beneath.",
+      "encoding": "Shade carries value on a ramp that never reverses; position carries the two categories; the one focal cell, chosen for the claim, gets an accent outline.",
+      "density_limit": "At most 6 columns by 5 rows on a page.",
+      "labels": "Row and column names written out; a value printed in every cell, its text switching to the ground colour on dark fills; the key reads low to high in steps.",
+      "pitfalls": [
+        "A rainbow ramp with no natural order",
+        "Values left out, so shade must be guessed",
+        "A continuous colour bar where a few discrete steps would read better"
+      ],
+      "accessibility": "The same grid as an HTML table with headers; printed values mean shade never carries the meaning alone.",
+      "on_a_page": "Rarely: a comparison or results section showing a small cross-tab (plan by feature use, region by month) with real numbers."
+    },
+    {
+      "id": "histogram",
+      "name": "Histogram",
+      "family": "distribution",
+      "use": "How are the values of one measure spread, and where do most of them fall?",
+      "not_for": "Comparing named categories (bar chart) or fewer than about 30 observations (a beeswarm plot or a sentence).",
+      "structure": "Adjacent vertical bars over bins of equal width along a continuous value axis; a count or share axis from zero; no gaps between bars.",
+      "encoding": "Bar height carries the count or share in each bin; horizontal position carries the value range; a vertical rule in the accent may mark the median or a threshold.",
+      "density_limit": "6 to 20 bins of equal width.",
+      "labels": "The value axis names its unit and bin width; the other axis says count or percentage; a marked threshold carries its value.",
+      "pitfalls": [
+        "Unequal bins drawn at equal widths",
+        "A bin width picked to manufacture a peak",
+        "Gaps between bars that make it read as categories"
+      ],
+      "accessibility": "A sentence giving the median, the range and where most values fall, with a table of bins available.",
+      "on_a_page": "Rarely: a software or research page where a spread is the claim (response times, delivery days), with the data's period and size stated."
+    },
+    {
+      "id": "box-plot",
+      "name": "Box plot",
+      "family": "distribution",
+      "use": "How do the middle, spread and outliers of one measure compare across a few groups?",
+      "not_for": "General readers unfamiliar with quartiles (a dot plot or a sentence) or a single group.",
+      "structure": "One horizontal row per group on a shared value axis; a box from the lower to the upper quartile, a full-ink tick at the median, whiskers to stated limits and dots for outliers.",
+      "encoding": "Position carries value; the box carries the middle half; the median is the only full-ink mark; one focal group takes the accent.",
+      "density_limit": "3 to 8 groups.",
+      "labels": "Group names at the left; each median printed by its tick; the caption says how the whiskers were drawn.",
+      "pitfalls": [
+        "Whisker limits left unstated",
+        "Tiny samples drawn as boxes as if they had a shape",
+        "A two-peaked spread hidden inside one box"
+      ],
+      "accessibility": "A table of minimum, quartiles, median and maximum per group, and a sentence naming the group that differs.",
+      "on_a_page": "Rarely: a technical or research page for an expert audience; never as a general proof chart."
+    },
+    {
+      "id": "beeswarm",
+      "name": "Beeswarm plot",
+      "family": "distribution",
+      "use": "Where does every single observation sit along one measure, and how do they cluster?",
+      "not_for": "Thousands of observations (histogram) or reading each value precisely (a table).",
+      "structure": "One shared horizontal value axis; one dot per observation, all of one radius, nudged vertically only to avoid overlap; separate rows when there are groups.",
+      "encoding": "Horizontal position carries value exactly; vertical offset carries nothing but packing; the accent marks one or two named observations.",
+      "density_limit": "20 to 300 dots of one radius.",
+      "labels": "The axis names its unit; at most 3 dots named; group names at the left.",
+      "pitfalls": [
+        "Dots pushed sideways to pack them, which changes their values",
+        "Dot sizes varied for interest when size means nothing",
+        "So many dots that the swarm turns into a solid band"
+      ],
+      "accessibility": "A summary of the spread naming the marked observations, with the data available as a table.",
+      "on_a_page": "Rarely: a gaming or research page placing a named result among many others, with real data."
+    },
+    {
+      "id": "scatter-plot",
+      "name": "Scatter plot",
+      "family": "relationship",
+      "use": "Do two measures move together, and which items sit apart from the rest?",
+      "not_for": "Ordered time data (line chart) or a single measure (dot plot or histogram).",
+      "structure": "Two value axes with light gridlines; one dot per item; a fitted trend line only when the relationship is plain; a third quantity only as dot area, which makes it a bubble chart.",
+      "encoding": "Horizontal and vertical position carry the two measures; dot area, when used, carries a third value with radius following the square root; the focal item is a larger dot in the accent.",
+      "density_limit": "5 to 30 points on a page with at most 3 named; 5 to 15 bubbles.",
+      "labels": "Both axes name measure and unit; only the points the claim mentions are named; a trend line says what it is (fitted, not causal).",
+      "pitfalls": [
+        "Cause implied by correlation",
+        "Bubble radius proportional to value, which inflates large items",
+        "Every point labelled until none can be read"
+      ],
+      "accessibility": "A sentence stating the relationship and the outliers, with a table of items and both values; the focal point named and enlarged, not only coloured.",
+      "on_a_page": "Rarely: a comparison or research section showing a real trade-off (price against performance) with its data credited."
+    },
+    {
+      "id": "dependency-graph",
+      "name": "Dependency graph",
+      "family": "relationship",
+      "use": "What relies on what, where several parents share a child or a cycle exists?",
+      "not_for": "Clean single-parent breakdowns (hierarchy tree) or runtime calls in order (sequence diagram).",
+      "structure": "Nodes in ranked layers from foundations to the things built on them; directed elbow connectors from dependant to dependency; a small count badge on nodes many others rely on.",
+      "encoding": "Layer carries depth and the badge carries fan-in; dashed edges carry optional or development-only links; the accent marks the most relied-on node or the cycle to break.",
+      "density_limit": "At most 9 nodes and 14 edges.",
+      "labels": "Node names as package or module names; edges stay unlabelled unless the kinds of dependency differ.",
+      "pitfalls": [
+        "Every entry of a lockfile drawn at once",
+        "Arrow direction mixing 'uses' and 'used by'",
+        "Cycles hidden by the layout instead of shown"
+      ],
+      "accessibility": "A list of nodes with what each depends on, and the arrow direction stated in words in the caption.",
+      "on_a_page": "Rarely: a developer tool page whose product untangles dependencies, as a small before and after."
+    },
+    {
+      "id": "venn-diagram",
+      "name": "Venn diagram",
+      "family": "relationship",
+      "use": "Where do two or three groups overlap, and what belongs only to the overlap?",
+      "not_for": "Counts or proportions (circles are not sized to data here) or more than three sets.",
+      "structure": "Two or three equal outlined circles overlapping evenly; each set's name outside its circle; items or a short phrase inside each region.",
+      "encoding": "Region carries membership and outlines carry the sets; the accent fills only the overlap that is the claim, as a light tint.",
+      "density_limit": "2 or 3 sets and at most 3 items in any region.",
+      "labels": "Set names outside the circles; region text of a few words; nothing written across an outline.",
+      "pitfalls": [
+        "Circle sizes hinting at quantities nobody measured",
+        "The product parked in the middle of a stock three-way overlap",
+        "Saturated fills that blend into a muddy colour where they meet"
+      ],
+      "accessibility": "A list of each region and what it holds ('in both A and B: shared reporting'); regions named in text, not only by tint.",
+      "on_a_page": "Rarely: once, when the product truly sits where two needs meet; a sentence often says it better."
+    },
+    {
+      "id": "stacked-100-bar",
+      "name": "Stacked 100% bar",
+      "family": "part-to-whole",
+      "use": "What share of one whole does each part take?",
+      "not_for": "Comparing absolute totals (bar chart) or more than about six parts (a table).",
+      "structure": "One horizontal bar split into segments summing to 100%, largest first or in a natural order; thin gaps between segments; a direct label above or below each.",
+      "encoding": "Segment length carries share; the focal segment is in the accent and the rest step through one neutral's lightness; a hatch separates two neighbours that are close in tone.",
+      "density_limit": "At most 6 segments, with a tail merged into a named Other.",
+      "labels": "Each segment named with its percentage; values rounded once, and the caption says so when they do not sum exactly.",
+      "pitfalls": [
+        "Several stacked bars compared on their middle segments, which share no baseline",
+        "A separate hue per segment",
+        "Shares that quietly add up to 99 or 101"
+      ],
+      "accessibility": "A list of parts with percentages; segments told apart by label and tone order, not hue alone.",
+      "on_a_page": "The page's way to show a share where a pie would tempt, on a page of any kind, with real figures."
+    },
+    {
+      "id": "waffle-grid",
+      "name": "Waffle grid",
+      "family": "part-to-whole",
+      "use": "How many out of a hundred, made countable?",
+      "not_for": "Exact values with decimals (a number) or tight space (a stat tile).",
+      "structure": "A 10 by 10 grid of equal square cells with small even gaps; filled cells in reading order from the top left; never a partial cell.",
+      "encoding": "The count of filled cells carries the share; with several categories each has its own tone and a symbol or pattern; one focal category takes the accent.",
+      "density_limit": "Exactly 100 cells and 1 to 5 categories; above 5, a stacked 100% bar.",
+      "labels": "The count stated in text beside the grid ('37 in 100'); each category named with its percentage.",
+      "pitfalls": [
+        "Fractional or merged cells to fit a decimal",
+        "More or fewer than 100 cells, which breaks the reading",
+        "Categories told apart by hue alone"
+      ],
+      "accessibility": "The text statement is the alternative; categories also carry a pattern or symbol.",
+      "on_a_page": "A stats or impact section on a service, product or place page when 'how many in a hundred' is the claim."
+    },
+    {
+      "id": "treemap",
+      "name": "Treemap",
+      "family": "part-to-whole",
+      "use": "Which parts dominate a whole, at a glance, when there are slightly too many for one bar?",
+      "not_for": "Precise comparison between similar sizes (bar chart) or fewer than four parts (stacked 100% bar).",
+      "structure": "A rectangle divided into near-square rectangles whose areas follow the values, largest at the top left; a small tail merged into Other.",
+      "encoding": "Area is the only carrier of value; an ink ramp from strongest to faintest follows rank; one accent cell for the part the claim is about.",
+      "density_limit": "4 to 8 cells.",
+      "labels": "Name and value inside each cell where they fit at the text floor, otherwise outside with a leader; the key says stronger tone means larger.",
+      "pitfalls": [
+        "Areas drifting from the data through rounding or padding",
+        "Labels shrunk under the floor to fit small cells",
+        "A hue per cell"
+      ],
+      "accessibility": "The ranked table is the primary view and the treemap supports it; cells named in text, not colour.",
+      "on_a_page": "Rarely: a proof section where the mix itself is the message (where a budget goes, which categories dominate), beside its table."
+    },
+    {
+      "id": "stacked-area",
+      "name": "Stacked area chart",
+      "family": "part-to-whole",
+      "use": "How has the make-up of a total changed over time?",
+      "not_for": "Reading any layer above the bottom one precisely (small multiples) or totals alone (line chart).",
+      "structure": "Layers stacked from a zero baseline along a time axis, the steadiest at the bottom; a thin line along the top of each layer; 3 to 5 gridlines.",
+      "encoding": "Each layer's thickness carries its value and the overall height carries the total; the focal layer in the accent, the others stepping through one neutral's lightness.",
+      "density_limit": "2 to 5 layers and 4 to 24 periods.",
+      "labels": "Layer names placed directly at the right edge, inside or beside their band; the axis names unit and granularity.",
+      "pitfalls": [
+        "Growth beneath a layer read as that layer's own growth",
+        "So many layers that the thin ones vanish",
+        "A wandering baseline with no stated reason"
+      ],
+      "accessibility": "A table of each layer by period and a sentence on what grew; layers told apart by tone order and direct labels.",
+      "on_a_page": "Rarely: a growth section on a software or service page where the mix shifted (use moving to a new feature), with real data."
+    },
+    {
+      "id": "waterfall",
+      "name": "Waterfall chart",
+      "family": "part-to-whole",
+      "use": "How does a starting total become an ending total, step by step?",
+      "not_for": "Unrelated categories (bar chart) or change across many periods (line chart).",
+      "structure": "Columns from zero for the starting and ending totals; floating bars between them for each rise or fall, linked by thin carry lines at the running total; one subtotal at most.",
+      "encoding": "Bar height carries each change; rises are filled and falls are hollow; the signed value is printed on every bar; the accent marks the change the claim is about.",
+      "density_limit": "3 to 8 bars including the totals, with at most one subtotal.",
+      "labels": "Each bar named beneath it with its signed value above; totals named and set in bold; the unit given once.",
+      "pitfalls": [
+        "Green for up and red for down as the only cue",
+        "Steps that do not add up exactly to the ending total",
+        "Floating bars with no carry line, so the running total is lost"
+      ],
+      "accessibility": "A table of the start, each signed change and the end; rises and falls told apart by fill style and sign.",
+      "on_a_page": "A pricing or proof section walking a cost or saving from before to after (what you pay now, what changes, what you pay with us), with real or declared figures."
+    },
+    {
+      "id": "pie-or-donut",
+      "name": "Pie or donut chart",
+      "family": "part-to-whole",
+      "use": "Which part of a whole is largest, when there are very few parts and the reader expects this form?",
+      "not_for": "Any marketing page, slices of similar size, more than five parts, or comparing two wholes.",
+      "structure": "A circle or ring cut into slices from twelve o'clock, largest first, clockwise; slices parted by a thin gap in the ground colour; labels outside.",
+      "encoding": "Angle and area carry share; one slice in the accent, the rest stepping through one neutral's lightness; a pattern on any slice that could be confused with its neighbour.",
+      "density_limit": "At most 5 slices, in product UI only.",
+      "labels": "Every slice labelled directly with name and percentage; never a legend matched by colour.",
+      "pitfalls": [
+        "Slices so close in size that their order cannot be read",
+        "A wall of gauges and donuts standing in for one honest number",
+        "A 3-D tilt, which distorts every angle"
+      ],
+      "accessibility": "The table of parts and shares is the primary view and the chart is supplementary; slices told apart by pattern and label.",
+      "on_a_page": "Never on a landing or pricing page; use a stacked 100% bar or a waffle grid. Allowed in product UI only when the brief asks for it."
+    },
+    {
+      "id": "sankey",
+      "name": "Sankey diagram",
+      "family": "flow",
+      "use": "Where does a quantity go as it splits and merges across stages?",
+      "not_for": "Ordered steps with no quantities (flowchart) or the shares of one whole (stacked 100% bar).",
+      "structure": "Three columns of nodes drawn as thin vertical bars; ribbons between columns with thickness in proportion to quantity; ribbons leave and arrive level; no arrowheads.",
+      "encoding": "Ribbon thickness carries quantity on one constant scale, outgoing ribbons summing to their node; node height carries throughput; one focal path in the accent, the rest muted.",
+      "density_limit": "3 columns, at most 8 nodes and 12 ribbons; ribbons thinner than 4 px fold into Other.",
+      "labels": "Node names and totals beside each node bar; middle-column labels in the gutter on clean ground; the unit stated once.",
+      "pitfalls": [
+        "Ribbons that do not add up to the node they leave",
+        "A hue per ribbon",
+        "Hairline ribbons kept for completeness until the figure is a tangle"
+      ],
+      "accessibility": "A table of from, to and amount; the focal path named in the description.",
+      "on_a_page": "Rarely: a service or software page explaining where money, traffic or material goes (a budget, a pipeline's yield), with credited numbers."
+    },
+    {
+      "id": "data-flow",
+      "name": "Data flow diagram",
+      "family": "flow",
+      "use": "How does data travel from where it enters to where it is used, and who holds it at each stage?",
+      "not_for": "The layout of running services (architecture map) or the call order of one request (sequence diagram).",
+      "structure": "Stages left to right as custody boundaries (collect, process, store, use) with nodes in each; elbow connectors labelled with the data they carry; parallel streams on separate rows.",
+      "encoding": "Column carries stage and custody; rows separate parallel streams; one labelled connector in the accent marks the main path; dashed connectors mark asynchronous or optional flows.",
+      "density_limit": "4 to 6 stages, at most 9 nodes and exactly one accented connector.",
+      "labels": "Connectors name the data (orders, invoices), not the transport; stage headers say who holds the data there.",
+      "pitfalls": [
+        "Connectors labelled with protocols when the reader cares about the data",
+        "A store drawn as a 3-D barrel",
+        "A stage where data appears with nothing flowing in"
+      ],
+      "accessibility": "An ordered list of stages with the data each one receives and passes on; asynchronous and optional flows named in words as well as dashed.",
+      "on_a_page": "A software page's features or privacy section showing where a customer's data goes and where it stops; one simplified figure."
+    },
+    {
+      "id": "funnel",
+      "name": "Funnel",
+      "family": "flow",
+      "use": "How many make it from one stage to the next, and where is the biggest drop?",
+      "not_for": "Stages that are not sequential or values that do not shrink (bar chart), or fewer than three stages.",
+      "structure": "Stages stacked top to bottom as centred bars with widths in proportion to their counts; the step-to-step conversion rate printed between stages.",
+      "encoding": "Bar width carries count, honestly proportional; the gap between bars carries conversion; the largest drop takes the accent.",
+      "density_limit": "3 to 8 stages; minor steps past 8 are grouped.",
+      "labels": "Stage name and count on each bar; conversion percentages between bars; period and population in the caption.",
+      "pitfalls": [
+        "Decorative trapezoids that taper evenly whatever the numbers say",
+        "Stages people can skip drawn as if everyone passes through",
+        "An upward pyramid and a downward funnel on the same page"
+      ],
+      "accessibility": "A table of stages, counts and conversion rates; the biggest drop named in text.",
+      "on_a_page": "Rarely: an analytics or growth software page showing what the product measures, with declared sample data labelled as such."
+    },
+    {
+      "id": "choropleth",
+      "name": "Choropleth map",
+      "family": "geography",
+      "use": "How does a rate vary across regions, and which regions stand out?",
+      "not_for": "Raw counts, where big regions dominate (symbols or a table), or places that matter as points (locator map).",
+      "structure": "Region outlines with a thin border in the ground colour; each region filled by its class on one lightness ramp; a stepped key; small regions given an inset or a callout.",
+      "encoding": "Fill lightness carries a normalised rate (per person, per area) in classes; the accent outlines the one region the claim is about.",
+      "density_limit": "At most 5 classes on one ramp and about 60 regions on a page.",
+      "labels": "The key states the rate, unit, class breaks and year; only the regions that matter are named.",
+      "pitfalls": [
+        "Totals mapped, so large empty regions look important",
+        "Class breaks chosen to dramatise",
+        "A rainbow ramp"
+      ],
+      "accessibility": "A sortable table of regions and values sits with the map; each region's value is announced on focus.",
+      "on_a_page": "Rarely: a service or place page showing coverage or availability by region, with the data's year and origin stated."
+    },
+    {
+      "id": "locator-map",
+      "name": "Locator map",
+      "family": "geography",
+      "use": "Where exactly is this place, and what is near it that a visitor will recognise?",
+      "not_for": "Data across regions (choropleth map) or turn-by-turn directions (a link to a maps service).",
+      "structure": "A simplified drawn base of streets, water and parks in two or three neutral tones; one marker for the place; a few named landmarks and transit stops; a north arrow only if north is not up.",
+      "encoding": "Position carries real geography from real coordinates; the place's marker is the one accent; landmarks in muted ink.",
+      "density_limit": "One subject place and at most 5 landmarks.",
+      "labels": "The place's name beside its marker; landmark and street names in muted text; the full address in text outside the map.",
+      "pitfalls": [
+        "A made-up base that does not match the real streets",
+        "An embedded third-party map that loads trackers before consent",
+        "The address only inside the picture, where it cannot be copied or read aloud"
+      ],
+      "accessibility": "Address, nearest stop and directions written beside the map; the drawing is supplementary.",
+      "on_a_page": "A place page's visit or contact section (a restaurant, studio, venue); it is a map, not a diagram card, and the address is always in text too."
+    },
+    {
+      "id": "floor-plan",
+      "name": "Floor plan",
+      "family": "geography",
+      "use": "How is a space laid out, and where is each room or feature within it?",
+      "not_for": "Abstract structures (hierarchy tree) or a whole neighbourhood (locator map).",
+      "structure": "Rooms as outlined shapes taken from a real plan, seen from above or in one fixed axonometric projection; doors as gaps; key fixtures as simple blocks; a scale bar.",
+      "encoding": "Position and size carry the real layout to scale; fill tone separates room types; the accent marks the room or route the visitor is looking for.",
+      "density_limit": "At most 8 rooms and 40 fixtures.",
+      "labels": "Room names inside the rooms at the text floor; capacity or size in a sublabel when it is the selling point; a scale bar and a north arrow.",
+      "pitfalls": [
+        "A plan drawn from imagination instead of the real one",
+        "Furniture clutter that hides the rooms",
+        "Step-free routes left unmarked when they exist"
+      ],
+      "accessibility": "A list of rooms with size, capacity and how to reach each, step-free routes included; the drawing is supplementary.",
+      "on_a_page": "A place page for spaces to book or hire (venue, studio, coworking) showing layout and capacity, drawn from the real plan."
+    },
+    {
+      "id": "stat-tile",
+      "name": "Stat tile",
+      "family": "other",
+      "use": "What is the one number that proves the point?",
+      "not_for": "A number that only means something next to a comparison or trend (bar or line chart).",
+      "structure": "A large figure with its unit, a short worded qualifier beneath and where the number comes from in small muted text; at most four in a row, of unequal weight; no icon box.",
+      "encoding": "Size and position carry importance and one tile may lead larger than the rest; colour stays within the text tokens.",
+      "density_limit": "One figure a tile and at most 4 tiles in a row.",
+      "labels": "Tabular numerals with the unit beside the number; the qualifier in plain words; the date and origin of the figure underneath.",
+      "pitfalls": [
+        "Count-up animations on every tile",
+        "Round, unattributed numbers (10x, 99%) that read as invented",
+        "Trend arrows nobody measured"
+      ],
+      "accessibility": "Number, unit and qualifier read as one sentence in reading order; no meaning carried by colour or an arrow alone.",
+      "on_a_page": "The most common proof figure on a landing or pricing page of any kind, when the number is real and attributed; count-up only when the change is the point."
+    }
+  ]
+}

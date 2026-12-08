@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pricing-three-plans
+expected_outcome: |
+  One self-contained HTML pricing page for Fernway: the three plans comparable at a glance with the right prices and limits, a monthly and yearly choice that shows the two free months correctly, what each plan adds, answers to the questions a buyer has before paying, and one clear action per plan. Nothing is stated that the brief did not give.

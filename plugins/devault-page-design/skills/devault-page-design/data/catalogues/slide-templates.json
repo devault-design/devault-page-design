@@ -1,0 +1,1402 @@
+{
+  "version": 1,
+  "about": "Thirty-four HTML slide-deck templates, Devault's own designs for the fixed 1920 by 1080 stage, each with its look, theme, six-role palette, type traits and sizes, the slide layouts it provides, its motion, the occasions it suits and what to avoid; the skill draws its bold previews from them and, once one is chosen, builds the whole deck inside that one closed system.",
+  "templates": [
+    {
+      "id": "quarter-mark",
+      "name": "Quarter mark",
+      "summary": "Warm white pages, near-black figures and one deep green for the number that moved: a deck that lets results speak.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.985 0.004 95)",
+        "foreground": "oklch(0.190 0.012 95)",
+        "primary": "oklch(0.450 0.090 160)",
+        "primary-foreground": "oklch(0.985 0.004 95)",
+        "muted": "oklch(0.945 0.006 95)",
+        "muted-foreground": "oklch(0.470 0.012 95)"
+      },
+      "type": {
+        "display_trait": "a neo-grotesque with tabular figures, set at 500",
+        "text_trait": "the same neo-grotesque at 400, figures tabular",
+        "title_size_px": 112,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title",
+        "big number with a one-line takeaway",
+        "metrics row of four",
+        "chart with takeaway",
+        "two-column comparison",
+        "risks and asks",
+        "closing with contact"
+      ],
+      "motion": "Slides cross-fade over 400ms; figures count up over 1s on cubic-bezier(0.22, 1, 0.36, 1); reduced motion shows the final figures at once.",
+      "fits": [
+        "investor update",
+        "quarterly business review",
+        "board pack summary"
+      ],
+      "avoid": [
+        "Story-led launch decks: it has no full-bleed image layout.",
+        "More than one green highlight on a slide, which empties the signal."
+      ]
+    },
+    {
+      "id": "field-guide",
+      "name": "Field guide",
+      "summary": "Khaki-tinted pages with rust step numbers, for a workshop that alternates explanation with exercises.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.970 0.012 110)",
+        "foreground": "oklch(0.200 0.015 110)",
+        "primary": "oklch(0.520 0.140 42)",
+        "primary-foreground": "oklch(0.985 0.008 110)",
+        "muted": "oklch(0.930 0.015 110)",
+        "muted-foreground": "oklch(0.460 0.015 110)"
+      },
+      "type": {
+        "display_trait": "a sturdy slab serif at 600",
+        "text_trait": "a humanist sans at 400",
+        "title_size_px": 104,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title",
+        "agenda",
+        "section divider with step number",
+        "concept with diagram",
+        "exercise card with timer",
+        "checklist",
+        "debrief questions",
+        "resources"
+      ],
+      "motion": "Instant cuts between slides; exercise timers count down in linear time; nothing else moves.",
+      "fits": [
+        "workshop",
+        "training day",
+        "team offsite",
+        "onboarding course"
+      ],
+      "avoid": [
+        "Investor decks: the tinted ground and step numbers read as teaching.",
+        "An exercise slide without a task and a time limit stated on it."
+      ]
+    },
+    {
+      "id": "red-pencil",
+      "name": "Red pencil",
+      "summary": "A reading deck set like an annotated manuscript: serif paragraphs on white, with an editor's red kept for marks and corrections.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.003 250)",
+        "foreground": "oklch(0.180 0.012 255)",
+        "primary": "oklch(0.470 0.160 24)",
+        "primary-foreground": "oklch(0.990 0.003 250)",
+        "muted": "oklch(0.950 0.006 250)",
+        "muted-foreground": "oklch(0.460 0.014 255)"
+      },
+      "type": {
+        "display_trait": "a transitional text serif at 500",
+        "text_trait": "the same serif at 400 on a 60ch measure",
+        "title_size_px": 88,
+        "body_size_px": 24
+      },
+      "layouts": [
+        "title",
+        "executive summary",
+        "argument with margin note",
+        "evidence table",
+        "quote",
+        "recommendation",
+        "appendix"
+      ],
+      "motion": "None: slides cut instantly so the deck reads like pages.",
+      "fits": [
+        "memo read before a meeting",
+        "strategy paper",
+        "policy brief",
+        "research findings"
+      ],
+      "avoid": [
+        "Live keynotes: reading-size paragraphs are too small for a large room.",
+        "Red on anything but marks, which turns emphasis into alarm."
+      ]
+    },
+    {
+      "id": "open-kitchen",
+      "name": "Open kitchen",
+      "summary": "Full-bleed food photographs with tomato-red labels and short captions, for a place that sells by appetite.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.980 0.008 60)",
+        "foreground": "oklch(0.200 0.020 40)",
+        "primary": "oklch(0.530 0.190 28)",
+        "primary-foreground": "oklch(0.990 0.004 60)",
+        "muted": "oklch(0.940 0.012 60)",
+        "muted-foreground": "oklch(0.460 0.020 40)"
+      },
+      "type": {
+        "display_trait": "a heavy old-style serif at 600",
+        "text_trait": "a plain grotesque at 400",
+        "title_size_px": 120,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title over a full-bleed photograph",
+        "full-bleed image with caption",
+        "menu highlights grid",
+        "two-column story and photograph",
+        "opening hours and location",
+        "quote from a regular",
+        "closing with booking details"
+      ],
+      "motion": "Photographs cross-fade over 500ms; captions rise 12px on cubic-bezier(0.22, 1, 0.36, 1); no zooms.",
+      "fits": [
+        "restaurant opening",
+        "investor pitch for a food venue",
+        "franchise proposal",
+        "supplier presentation"
+      ],
+      "avoid": [
+        "Decks without real photographs: the layouts depend on them.",
+        "Text over the busy part of a picture; captions sit on its calm third or on a solid band."
+      ]
+    },
+    {
+      "id": "shop-floor",
+      "name": "Shop floor",
+      "summary": "Cool grey pages, safety-orange panels under dark type and dense tables, for operations teams who want the numbers on one slide.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.965 0.004 250)",
+        "foreground": "oklch(0.200 0.010 250)",
+        "primary": "oklch(0.720 0.170 55)",
+        "primary-foreground": "oklch(0.200 0.010 250)",
+        "muted": "oklch(0.925 0.005 250)",
+        "muted-foreground": "oklch(0.460 0.010 250)"
+      },
+      "type": {
+        "display_trait": "a condensed grotesque at 600",
+        "text_trait": "a neo-grotesque at 400 with tabular figures",
+        "title_size_px": 96,
+        "body_size_px": 24
+      },
+      "layouts": [
+        "title",
+        "board of six KPIs",
+        "table with a highlighted row",
+        "process flow",
+        "issue and fix pairs",
+        "timeline",
+        "owners and dates"
+      ],
+      "motion": "Cross-fades of 300ms; a highlighted table row fills once over 200ms; reduced motion drops the fill transition.",
+      "fits": [
+        "operations review",
+        "manufacturing update",
+        "supplier review",
+        "safety briefing"
+      ],
+      "avoid": [
+        "Orange as text or thin marks on the grey ground: it is a fill colour only.",
+        "Sparse statement slides, which look unfinished in a system built for density."
+      ]
+    },
+    {
+      "id": "clinic-hours",
+      "name": "Clinic hours",
+      "summary": "Calm white pages with a muted teal for steps and times, written for patients, carers and clinical staff.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.985 0.005 200)",
+        "foreground": "oklch(0.200 0.015 210)",
+        "primary": "oklch(0.480 0.080 190)",
+        "primary-foreground": "oklch(0.990 0.004 200)",
+        "muted": "oklch(0.945 0.010 200)",
+        "muted-foreground": "oklch(0.470 0.015 210)"
+      },
+      "type": {
+        "display_trait": "a soft transitional serif at 500",
+        "text_trait": "a sans drawn for legibility, at 400",
+        "title_size_px": 96,
+        "body_size_px": 30
+      },
+      "layouts": [
+        "title",
+        "patient pathway in steps",
+        "what to expect",
+        "two-column do and don't",
+        "contact and opening times",
+        "questions to ask",
+        "closing"
+      ],
+      "motion": "Slides cross-fade over 400ms; steps appear one at a time on the presenter's click, never on a timer.",
+      "fits": [
+        "patient information session",
+        "clinical training",
+        "service proposal to a health board",
+        "care home family evening"
+      ],
+      "avoid": [
+        "Red or alarm colours for anything that is not a real warning.",
+        "Medical claims or outcomes the clinic has not supplied."
+      ]
+    },
+    {
+      "id": "gallery-wall",
+      "name": "Gallery wall",
+      "summary": "White walls and one ink: works fill the slide and captions sit small and exact beneath them.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.995 0.002 30)",
+        "foreground": "oklch(0.170 0.005 30)",
+        "primary": "oklch(0.240 0.010 30)",
+        "primary-foreground": "oklch(0.990 0.002 30)",
+        "muted": "oklch(0.955 0.003 30)",
+        "muted-foreground": "oklch(0.470 0.008 30)"
+      },
+      "type": {
+        "display_trait": "a high-contrast didone at 400",
+        "text_trait": "a narrow grotesque at 400",
+        "title_size_px": 128,
+        "body_size_px": 24
+      },
+      "layouts": [
+        "title",
+        "single work at full height with caption",
+        "pair of works",
+        "wall text",
+        "artist's timeline",
+        "floor plan",
+        "closing with dates and address"
+      ],
+      "motion": "Slow cross-fades of 700ms between works; text never moves.",
+      "fits": [
+        "exhibition opening",
+        "acquisition proposal",
+        "artist talk",
+        "donor evening"
+      ],
+      "avoid": [
+        "Colour in the chrome: the works carry all of it.",
+        "Cropping a work to fill the frame; works are shown whole, with margin."
+      ]
+    },
+    {
+      "id": "spec-sheet",
+      "name": "Spec sheet",
+      "summary": "Blue-white engineering pages with an electric blue for callouts on product renders and specification tables.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.975 0.006 240)",
+        "foreground": "oklch(0.190 0.020 245)",
+        "primary": "oklch(0.520 0.170 255)",
+        "primary-foreground": "oklch(0.990 0.004 240)",
+        "muted": "oklch(0.935 0.010 240)",
+        "muted-foreground": "oklch(0.470 0.020 245)"
+      },
+      "type": {
+        "display_trait": "a wide grotesque at 500",
+        "text_trait": "a neo-grotesque at 400 with tabular figures",
+        "title_size_px": 104,
+        "body_size_px": 26
+      },
+      "layouts": [
+        "title with product render",
+        "annotated product render",
+        "specification table",
+        "comparison with the previous model",
+        "exploded view with callouts",
+        "pricing and availability",
+        "closing"
+      ],
+      "motion": "Callout lines draw over 500ms on cubic-bezier(0.22, 1, 0.36, 1), 80ms apart; reduced motion shows them already drawn.",
+      "fits": [
+        "hardware product launch",
+        "retailer briefing",
+        "engineering design review",
+        "trade show"
+      ],
+      "avoid": [
+        "Renders the customer has not supplied: the layouts need real product images or drawn diagrams.",
+        "Specification figures without units or test conditions."
+      ]
+    },
+    {
+      "id": "show-and-tell",
+      "name": "Show and tell",
+      "summary": "Sunflower-yellow panels with dark lettering, big pictures and few words, for a classroom or a family audience.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.985 0.012 95)",
+        "foreground": "oklch(0.210 0.020 70)",
+        "primary": "oklch(0.870 0.160 92)",
+        "primary-foreground": "oklch(0.210 0.020 70)",
+        "muted": "oklch(0.945 0.020 95)",
+        "muted-foreground": "oklch(0.470 0.020 70)"
+      },
+      "type": {
+        "display_trait": "a rounded sans at 600",
+        "text_trait": "a geometric sans with simple letterforms, at 400",
+        "title_size_px": 120,
+        "body_size_px": 32
+      },
+      "layouts": [
+        "title",
+        "big picture with one word",
+        "question to the room",
+        "three-step how-to",
+        "true or false",
+        "recap",
+        "thank you"
+      ],
+      "motion": "Pictures scale in from 0.96 over 500ms; answers reveal on click; reduced motion makes both instant.",
+      "fits": [
+        "school assembly",
+        "museum learning session",
+        "children's workshop",
+        "parents evening"
+      ],
+      "avoid": [
+        "Dense charts or tables: one idea a slide, in a few words.",
+        "Yellow as text on the white ground; it is a panel colour under dark lettering."
+      ]
+    },
+    {
+      "id": "town-meeting",
+      "name": "Town meeting",
+      "summary": "Slate-blue headings and plain-English slides for consulting residents, with maps and options laid side by side.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.980 0.005 225)",
+        "foreground": "oklch(0.200 0.015 235)",
+        "primary": "oklch(0.440 0.090 232)",
+        "primary-foreground": "oklch(0.990 0.004 225)",
+        "muted": "oklch(0.940 0.008 225)",
+        "muted-foreground": "oklch(0.470 0.015 235)"
+      },
+      "type": {
+        "display_trait": "a neo-grotesque at 600",
+        "text_trait": "a neo-grotesque at 400, set large",
+        "title_size_px": 96,
+        "body_size_px": 30
+      },
+      "layouts": [
+        "title",
+        "what is proposed",
+        "map with callouts",
+        "options side by side",
+        "timeline of decisions",
+        "how to respond",
+        "questions"
+      ],
+      "motion": "Cross-fades of 300ms and nothing else.",
+      "fits": [
+        "public consultation",
+        "council briefing",
+        "community meeting",
+        "charity trustees meeting"
+      ],
+      "avoid": [
+        "Jargon in titles; every heading is a plain sentence.",
+        "Persuasion formulas or urgency: the deck informs, it does not sell."
+      ]
+    },
+    {
+      "id": "harvest-report",
+      "name": "Harvest report",
+      "summary": "Wheat-tinted pages and olive charts, for a food or farming business telling its year in figures and photographs.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.975 0.012 85)",
+        "foreground": "oklch(0.200 0.020 80)",
+        "primary": "oklch(0.470 0.100 122)",
+        "primary-foreground": "oklch(0.985 0.008 85)",
+        "muted": "oklch(0.935 0.018 85)",
+        "muted-foreground": "oklch(0.460 0.020 80)"
+      },
+      "type": {
+        "display_trait": "an old-style serif at 500",
+        "text_trait": "a humanist sans at 400",
+        "title_size_px": 104,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title over a photograph",
+        "year in numbers",
+        "chart with takeaway",
+        "full-bleed image with caption",
+        "supplier map",
+        "goals for next year",
+        "closing"
+      ],
+      "motion": "Charts grow from the baseline over 600ms on cubic-bezier(0.22, 1, 0.36, 1); photographs cross-fade over 500ms.",
+      "fits": [
+        "annual review",
+        "impact report",
+        "cooperative members' meeting",
+        "buyer presentation"
+      ],
+      "avoid": [
+        "Olive marks laid over photographs of fields, where they vanish.",
+        "Yields or impact figures the business has not supplied; placeholders are marked."
+      ]
+    },
+    {
+      "id": "close-plan",
+      "name": "Close plan",
+      "summary": "Bright white slides, near-black type and one rose-red for the customer's problem and the price.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.002 350)",
+        "foreground": "oklch(0.180 0.010 350)",
+        "primary": "oklch(0.520 0.190 5)",
+        "primary-foreground": "oklch(0.990 0.002 350)",
+        "muted": "oklch(0.950 0.005 350)",
+        "muted-foreground": "oklch(0.470 0.012 350)"
+      },
+      "type": {
+        "display_trait": "a grotesque at 600",
+        "text_trait": "the same grotesque at 400",
+        "title_size_px": 112,
+        "body_size_px": 30
+      },
+      "layouts": [
+        "title with the customer's name",
+        "their problem in one sentence",
+        "cost of doing nothing",
+        "how it works in three steps",
+        "proof from a customer result",
+        "pricing",
+        "next steps with dates"
+      ],
+      "motion": "Cross-fades of 300ms; the pricing slide shows its total last, 200ms after the rest.",
+      "fits": [
+        "sales pitch",
+        "renewal meeting",
+        "partnership proposal",
+        "agency new business"
+      ],
+      "avoid": [
+        "Scarcity or deadline slides without a real limit from the brief.",
+        "Rose-red on more than one element a slide."
+      ]
+    },
+    {
+      "id": "atelier-notes",
+      "name": "Atelier notes",
+      "summary": "Blush-tinted pages, chocolate-brown accents and generous photographs, for a collection or a lookbook.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.975 0.008 20)",
+        "foreground": "oklch(0.190 0.015 30)",
+        "primary": "oklch(0.360 0.050 45)",
+        "primary-foreground": "oklch(0.980 0.006 20)",
+        "muted": "oklch(0.935 0.012 20)",
+        "muted-foreground": "oklch(0.470 0.015 30)"
+      },
+      "type": {
+        "display_trait": "a condensed didone at 400",
+        "text_trait": "a humanist sans at 400",
+        "title_size_px": 140,
+        "body_size_px": 26
+      },
+      "layouts": [
+        "title over a full-bleed photograph",
+        "look with caption and price",
+        "pair of looks",
+        "material close-up with notes",
+        "collection grid",
+        "stockists",
+        "closing"
+      ],
+      "motion": "Photographs cross-fade over 600ms; captions fade in 150ms after; nothing slides.",
+      "fits": [
+        "lookbook",
+        "wholesale buyer meeting",
+        "press preview",
+        "collection launch"
+      ],
+      "avoid": [
+        "Small product shots: each look needs at least half the stage.",
+        "Pricing tables; prices sit in the captions."
+      ]
+    },
+    {
+      "id": "due-diligence",
+      "name": "Due diligence",
+      "summary": "Formal navy and white with numbered sections and footnotes, for decks that will be read, minuted and filed.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.985 0.004 260)",
+        "foreground": "oklch(0.180 0.015 262)",
+        "primary": "oklch(0.360 0.090 262)",
+        "primary-foreground": "oklch(0.985 0.004 260)",
+        "muted": "oklch(0.945 0.006 260)",
+        "muted-foreground": "oklch(0.470 0.015 262)"
+      },
+      "type": {
+        "display_trait": "a transitional serif at 500",
+        "text_trait": "a neo-grotesque at 400",
+        "title_size_px": 96,
+        "body_size_px": 24
+      },
+      "layouts": [
+        "title with date and confidentiality line",
+        "agenda",
+        "numbered section divider",
+        "findings table",
+        "risk matrix",
+        "recommendation with footnotes",
+        "appendix"
+      ],
+      "motion": "Instant cuts and no motion at all.",
+      "fits": [
+        "board meeting",
+        "legal briefing",
+        "audit committee",
+        "regulator submission"
+      ],
+      "avoid": [
+        "Big statement slides: every claim carries its footnote.",
+        "Colour beyond navy; status is written in words, never shown as traffic lights."
+      ]
+    },
+    {
+      "id": "wayfinder",
+      "name": "Wayfinder",
+      "summary": "Green markers on white: maps, routes and first-week steps for welcoming new staff or visitors.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.985 0.006 150)",
+        "foreground": "oklch(0.190 0.015 155)",
+        "primary": "oklch(0.500 0.130 145)",
+        "primary-foreground": "oklch(0.990 0.004 150)",
+        "muted": "oklch(0.945 0.010 150)",
+        "muted-foreground": "oklch(0.460 0.015 155)"
+      },
+      "type": {
+        "display_trait": "a grotesque at 600 in the manner of signage",
+        "text_trait": "a humanist sans at 400",
+        "title_size_px": 104,
+        "body_size_px": 30
+      },
+      "layouts": [
+        "title",
+        "map with numbered points",
+        "first week in steps",
+        "who to ask",
+        "where things are",
+        "checklist",
+        "welcome close"
+      ],
+      "motion": "Numbered points appear in order, 80ms apart, on cubic-bezier(0.22, 1, 0.36, 1); reduced motion shows them all at once.",
+      "fits": [
+        "staff onboarding",
+        "volunteer induction",
+        "visitor orientation",
+        "site induction"
+      ],
+      "avoid": [
+        "Organisation charts of more than a dozen boxes; split them by team.",
+        "Green on every element; it marks routes and steps only."
+      ]
+    },
+    {
+      "id": "data-room",
+      "name": "Data room",
+      "summary": "A dense reading deck: white pages, small exact tables and raspberry only on the figure each slide is about.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.990 0.003 340)",
+        "foreground": "oklch(0.180 0.010 340)",
+        "primary": "oklch(0.450 0.140 345)",
+        "primary-foreground": "oklch(0.990 0.003 340)",
+        "muted": "oklch(0.950 0.005 340)",
+        "muted-foreground": "oklch(0.470 0.012 340)"
+      },
+      "type": {
+        "display_trait": "a neo-grotesque at 600",
+        "text_trait": "a neo-grotesque at 400, figures tabular",
+        "title_size_px": 72,
+        "body_size_px": 22
+      },
+      "layouts": [
+        "title",
+        "summary of findings",
+        "full-width table",
+        "chart with annotation",
+        "cohort grid",
+        "method and data notes",
+        "appendix index"
+      ],
+      "motion": "None; it is read on a laptop, page by page.",
+      "fits": [
+        "diligence pack",
+        "analyst briefing",
+        "research appendix",
+        "pre-read for a decision meeting"
+      ],
+      "avoid": [
+        "Presenting it live: body at 22px is for reading on a screen, not across a room.",
+        "Highlighting more than one figure a slide."
+      ]
+    },
+    {
+      "id": "kickoff",
+      "name": "Kickoff",
+      "summary": "Amber panels under dark type on warm white, for starting a project with goals, roles and a calendar everyone can see.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.980 0.008 80)",
+        "foreground": "oklch(0.200 0.015 70)",
+        "primary": "oklch(0.780 0.150 75)",
+        "primary-foreground": "oklch(0.200 0.015 70)",
+        "muted": "oklch(0.940 0.012 80)",
+        "muted-foreground": "oklch(0.460 0.015 70)"
+      },
+      "type": {
+        "display_trait": "a geometric sans at 600",
+        "text_trait": "a grotesque at 400",
+        "title_size_px": 112,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title",
+        "goals and non-goals",
+        "team and roles grid",
+        "timeline with milestones",
+        "how we work",
+        "risks",
+        "first two weeks",
+        "questions"
+      ],
+      "motion": "Cross-fades of 300ms; the timeline draws left to right over 700ms on cubic-bezier(0.77, 0, 0.175, 1).",
+      "fits": [
+        "project kickoff",
+        "agency client onboarding",
+        "sprint planning",
+        "partner launch meeting"
+      ],
+      "avoid": [
+        "Amber as text on the white ground; it is a fill colour.",
+        "Persuasion layouts: the work is already agreed."
+      ]
+    },
+    {
+      "id": "road-show",
+      "name": "Road show",
+      "summary": "Huge type on white with aquamarine blocks, for a talk to a large room where each slide holds one sentence.",
+      "stage": "1920x1080",
+      "theme": "light",
+      "palette": {
+        "background": "oklch(0.995 0.002 200)",
+        "foreground": "oklch(0.170 0.012 200)",
+        "primary": "oklch(0.760 0.140 172)",
+        "primary-foreground": "oklch(0.170 0.012 200)",
+        "muted": "oklch(0.955 0.006 200)",
+        "muted-foreground": "oklch(0.470 0.014 200)"
+      },
+      "type": {
+        "display_trait": "a heavy grotesque at 700",
+        "text_trait": "the same grotesque at 400",
+        "title_size_px": 160,
+        "body_size_px": 36
+      },
+      "layouts": [
+        "title",
+        "one-sentence statement",
+        "big number",
+        "quote",
+        "image with one word",
+        "three-point recap",
+        "closing with contact"
+      ],
+      "motion": "The words of a statement fade in over 300ms, 80ms apart; slides cut instantly between ideas.",
+      "fits": [
+        "conference talk",
+        "keynote",
+        "meetup talk",
+        "product vision talk"
+      ],
+      "avoid": [
+        "More than one sentence a slide; split instead.",
+        "Aquamarine as text or thin lines on white: it is a block colour under dark type."
+      ]
+    },
+    {
+      "id": "night-shift",
+      "name": "Night shift",
+      "summary": "Dark blue-grey screens with amber for alerts and timelines, for engineering reviews held after something broke.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.160 0.015 250)",
+        "foreground": "oklch(0.950 0.006 250)",
+        "primary": "oklch(0.800 0.150 70)",
+        "primary-foreground": "oklch(0.180 0.015 250)",
+        "muted": "oklch(0.210 0.018 250)",
+        "muted-foreground": "oklch(0.740 0.012 250)"
+      },
+      "type": {
+        "display_trait": "a neo-grotesque at 600",
+        "text_trait": "a neo-grotesque at 400, with code in the system ui-monospace stack",
+        "title_size_px": 104,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title",
+        "timeline of the incident",
+        "what we saw, with graph",
+        "root cause diagram",
+        "what we changed",
+        "actions with owners",
+        "questions"
+      ],
+      "motion": "Cross-fades of 300ms; the timeline advances on click; no ambient motion.",
+      "fits": [
+        "incident review",
+        "engineering all-hands",
+        "architecture review",
+        "on-call handover"
+      ],
+      "avoid": [
+        "Blame in titles: headings name systems, never people.",
+        "Amber on anything but the incident's key moments."
+      ]
+    },
+    {
+      "id": "launch-window",
+      "name": "Launch window",
+      "summary": "A deep blue-black stage with aqua accents and one product screen a slide, for a software launch watched on a stream.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.140 0.020 240)",
+        "foreground": "oklch(0.960 0.006 240)",
+        "primary": "oklch(0.820 0.120 205)",
+        "primary-foreground": "oklch(0.160 0.020 240)",
+        "muted": "oklch(0.200 0.022 240)",
+        "muted-foreground": "oklch(0.740 0.015 240)"
+      },
+      "type": {
+        "display_trait": "a tightly spaced grotesque at 600",
+        "text_trait": "a grotesque at 400",
+        "title_size_px": 136,
+        "body_size_px": 30
+      },
+      "layouts": [
+        "title",
+        "product screen across the stage",
+        "feature with annotated screen",
+        "before and after",
+        "big number",
+        "pricing and availability",
+        "closing with a link"
+      ],
+      "motion": "Screens rise 16px and fade in over 500ms on cubic-bezier(0.22, 1, 0.36, 1); slides cross-fade over 400ms; reduced motion cuts.",
+      "fits": [
+        "product launch",
+        "livestream keynote",
+        "release event",
+        "customer conference"
+      ],
+      "avoid": [
+        "Mock screens passed off as the product; real captures or declared placeholders only.",
+        "Aqua in paragraphs; it marks callouts only."
+      ]
+    },
+    {
+      "id": "matchday",
+      "name": "Matchday",
+      "summary": "Near-black pitch green with a lime accent, scorelines and fixtures, for esports teams and sports clubs.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.160 0.020 150)",
+        "foreground": "oklch(0.960 0.010 140)",
+        "primary": "oklch(0.860 0.200 128)",
+        "primary-foreground": "oklch(0.170 0.020 150)",
+        "muted": "oklch(0.210 0.022 150)",
+        "muted-foreground": "oklch(0.740 0.018 145)"
+      },
+      "type": {
+        "display_trait": "a condensed sans at 700",
+        "text_trait": "a grotesque at 400 with tabular figures",
+        "title_size_px": 144,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title",
+        "fixture list",
+        "scoreline as a big number",
+        "player cards grid",
+        "season stats table",
+        "sponsor wall",
+        "closing"
+      ],
+      "motion": "Score figures count up over 1s; player cards stagger in 40ms apart; reduced motion shows them still.",
+      "fits": [
+        "season launch",
+        "sponsor pitch",
+        "tournament briefing",
+        "fan event"
+      ],
+      "avoid": [
+        "Lime over more than a quarter of the slide; it glares on a dark stage.",
+        "Team or league marks the client has not supplied."
+      ]
+    },
+    {
+      "id": "dusk-session",
+      "name": "Dusk session",
+      "summary": "Dark plum-black with a hot pink accent and big line-up type, for venues, festivals and the artists they book.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.160 0.020 340)",
+        "foreground": "oklch(0.950 0.008 340)",
+        "primary": "oklch(0.740 0.170 350)",
+        "primary-foreground": "oklch(0.170 0.020 340)",
+        "muted": "oklch(0.210 0.022 340)",
+        "muted-foreground": "oklch(0.740 0.015 340)"
+      },
+      "type": {
+        "display_trait": "an extra condensed sans at 700",
+        "text_trait": "a humanist sans at 400",
+        "title_size_px": 152,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title",
+        "line-up poster",
+        "artist with photograph",
+        "dates and stages grid",
+        "venue map",
+        "ticket tiers",
+        "closing"
+      ],
+      "motion": "Line-up names fade in by billing order, 60ms apart; photographs cross-fade over 600ms.",
+      "fits": [
+        "festival line-up announcement",
+        "venue programme launch",
+        "promoter pitch",
+        "event sponsor deck"
+      ],
+      "avoid": [
+        "Glow or neon effects; the pink is flat colour.",
+        "Artist photographs the venue has no rights to."
+      ]
+    },
+    {
+      "id": "pitch-black",
+      "name": "Pitch black",
+      "summary": "Black and white only, one statement a slide in large type, for a founder telling a seed story with nothing to hide behind.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.140 0.004 90)",
+        "foreground": "oklch(0.950 0.005 90)",
+        "primary": "oklch(0.960 0.005 90)",
+        "primary-foreground": "oklch(0.150 0.005 90)",
+        "muted": "oklch(0.200 0.005 90)",
+        "muted-foreground": "oklch(0.720 0.006 90)"
+      },
+      "type": {
+        "display_trait": "a grotesque at 600",
+        "text_trait": "the same grotesque at 400",
+        "title_size_px": 144,
+        "body_size_px": 32
+      },
+      "layouts": [
+        "title",
+        "the problem in one sentence",
+        "the insight in one sentence",
+        "product image",
+        "big number",
+        "team",
+        "the ask"
+      ],
+      "motion": "Slides cut instantly; the only motion is a 300ms fade on the ask.",
+      "fits": [
+        "seed fundraising",
+        "accelerator interview",
+        "founder story talk",
+        "angel meeting"
+      ],
+      "avoid": [
+        "Charts with more than one series; there is no colour to tell them apart.",
+        "Traction slides without real figures."
+      ]
+    },
+    {
+      "id": "blueprint-room",
+      "name": "Blueprint room",
+      "summary": "Deep blueprint blue with pale yellow lines and drawings, for architects and builders showing plans and sections.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.200 0.060 255)",
+        "foreground": "oklch(0.960 0.010 250)",
+        "primary": "oklch(0.920 0.090 95)",
+        "primary-foreground": "oklch(0.200 0.060 255)",
+        "muted": "oklch(0.260 0.065 255)",
+        "muted-foreground": "oklch(0.780 0.030 250)"
+      },
+      "type": {
+        "display_trait": "a wide grotesque at 500",
+        "text_trait": "a neo-grotesque at 400",
+        "title_size_px": 112,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title",
+        "plan drawing across the stage",
+        "section with callouts",
+        "project in three photographs",
+        "material palette",
+        "programme timeline",
+        "closing"
+      ],
+      "motion": "Drawn lines reveal along their length over 700ms on cubic-bezier(0.77, 0, 0.175, 1); reduced motion shows them complete.",
+      "fits": [
+        "architecture practice credentials",
+        "planning presentation",
+        "design review",
+        "construction client pitch"
+      ],
+      "avoid": [
+        "Photographs straight on the blue ground; they sit inside a pale yellow frame.",
+        "Yellow body text; it is for lines, labels and the title."
+      ]
+    },
+    {
+      "id": "level-select",
+      "name": "Level select",
+      "summary": "Dark teal-black screens with a hot orange accent and hard 8px offset panels, for a game studio pitching a title.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.150 0.030 220)",
+        "foreground": "oklch(0.960 0.008 220)",
+        "primary": "oklch(0.720 0.180 45)",
+        "primary-foreground": "oklch(0.150 0.030 220)",
+        "muted": "oklch(0.200 0.032 220)",
+        "muted-foreground": "oklch(0.740 0.020 220)"
+      },
+      "type": {
+        "display_trait": "a squared techno sans at 600",
+        "text_trait": "a grotesque at 400",
+        "title_size_px": 128,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title over key art",
+        "the game in one sentence",
+        "gameplay loop diagram",
+        "screenshot with callouts",
+        "comparable titles",
+        "roadmap",
+        "budget and ask"
+      ],
+      "motion": "Panels step in with a 200ms snap on cubic-bezier(0.22, 1, 0.36, 1); key art holds still; reduced motion drops the snap.",
+      "fits": [
+        "publisher pitch",
+        "game jam showcase",
+        "platform partner meeting",
+        "studio investor pitch"
+      ],
+      "avoid": [
+        "Fake screenshots; gameplay is captured from the build or marked as a mock-up.",
+        "More than one offset panel a slide."
+      ]
+    },
+    {
+      "id": "cold-open",
+      "name": "Cold open",
+      "summary": "Warm black, off-white type and a film red used once a slide, for a production company or agency pitching a story.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.130 0.006 30)",
+        "foreground": "oklch(0.940 0.008 60)",
+        "primary": "oklch(0.620 0.200 25)",
+        "primary-foreground": "oklch(0.130 0.006 30)",
+        "muted": "oklch(0.190 0.008 30)",
+        "muted-foreground": "oklch(0.720 0.010 40)"
+      },
+      "type": {
+        "display_trait": "a condensed serif at 400",
+        "text_trait": "a grotesque at 400",
+        "title_size_px": 136,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title card",
+        "logline",
+        "full-bleed still with caption",
+        "mood board of four stills",
+        "director's statement",
+        "schedule",
+        "credits close"
+      ],
+      "motion": "Fades through black over 600ms between scenes; a title card holds for a beat before its text fades in.",
+      "fits": [
+        "film pitch",
+        "creative agency treatment",
+        "documentary funding pitch",
+        "brand film proposal"
+      ],
+      "avoid": [
+        "Red in paragraphs; it is a single mark a slide.",
+        "Stills the production does not own."
+      ]
+    },
+    {
+      "id": "members-room",
+      "name": "Members' room",
+      "summary": "Bottle-green grounds with copper rules and a serif voice, for a hotel, a club or a members' space.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.180 0.030 160)",
+        "foreground": "oklch(0.940 0.012 150)",
+        "primary": "oklch(0.720 0.110 50)",
+        "primary-foreground": "oklch(0.180 0.030 160)",
+        "muted": "oklch(0.230 0.032 160)",
+        "muted-foreground": "oklch(0.750 0.020 150)"
+      },
+      "type": {
+        "display_trait": "an old-style serif at 400",
+        "text_trait": "a humanist sans at 400",
+        "title_size_px": 120,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title over an interior photograph",
+        "rooms and spaces grid",
+        "full-bleed image with caption",
+        "membership tiers",
+        "events calendar",
+        "location",
+        "closing"
+      ],
+      "motion": "Photographs cross-fade over 700ms; nothing else moves.",
+      "fits": [
+        "hotel sales presentation",
+        "membership launch",
+        "events programme",
+        "investor pitch for a venue"
+      ],
+      "avoid": [
+        "Copper as a fill behind text; it is rules and small marks.",
+        "Gloss or shine; the green is flat and the photographs do the work."
+      ]
+    },
+    {
+      "id": "midnight-lab",
+      "name": "Midnight lab",
+      "summary": "Blue-green black with mint for live output, for AI and developer tools demonstrated on screen.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.150 0.015 200)",
+        "foreground": "oklch(0.950 0.008 190)",
+        "primary": "oklch(0.820 0.120 165)",
+        "primary-foreground": "oklch(0.150 0.015 200)",
+        "muted": "oklch(0.200 0.017 200)",
+        "muted-foreground": "oklch(0.740 0.014 195)"
+      },
+      "type": {
+        "display_trait": "a grotesque at 500",
+        "text_trait": "a grotesque at 400, with code and prompts in the system ui-monospace stack",
+        "title_size_px": 112,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title",
+        "the problem as a screenshot",
+        "prompt and result side by side",
+        "architecture diagram",
+        "benchmark chart with method note",
+        "pricing",
+        "try it"
+      ],
+      "motion": "Real output appears line by line, 80ms apart; slides cross-fade over 400ms; reduced motion shows the whole output.",
+      "fits": [
+        "developer tool demo",
+        "AI product launch",
+        "technical webinar",
+        "hackathon final"
+      ],
+      "avoid": [
+        "Invented benchmarks; every chart names its method and is marked when a placeholder.",
+        "Mint over large areas; it marks output and links only."
+      ]
+    },
+    {
+      "id": "tasting-notes",
+      "name": "Tasting notes",
+      "summary": "Deep burgundy-black with gold numerals and labels, for a winery, distillery or drinks brand presenting a range.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.170 0.030 15)",
+        "foreground": "oklch(0.940 0.012 40)",
+        "primary": "oklch(0.800 0.110 85)",
+        "primary-foreground": "oklch(0.170 0.030 15)",
+        "muted": "oklch(0.220 0.032 15)",
+        "muted-foreground": "oklch(0.750 0.020 30)"
+      },
+      "type": {
+        "display_trait": "a high-contrast serif at 400",
+        "text_trait": "a humanist sans at 400",
+        "title_size_px": 128,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title",
+        "bottle with tasting notes",
+        "range grid",
+        "estate photograph with caption",
+        "awards and press",
+        "price list",
+        "closing"
+      ],
+      "motion": "Bottles fade in over 500ms and their notes 150ms later; reduced motion shows both at once.",
+      "fits": [
+        "trade tasting",
+        "distributor pitch",
+        "range launch",
+        "restaurant buyer meeting"
+      ],
+      "avoid": [
+        "Gold as a gradient or a shine; it is flat.",
+        "Awards the producer has not won."
+      ]
+    },
+    {
+      "id": "pit-wall",
+      "name": "Pit wall",
+      "summary": "Black telemetry screens with vermilion lines and big numerals, for motorsport, electric vehicles and performance hardware.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.140 0.010 260)",
+        "foreground": "oklch(0.960 0.005 260)",
+        "primary": "oklch(0.680 0.200 38)",
+        "primary-foreground": "oklch(0.140 0.010 260)",
+        "muted": "oklch(0.190 0.012 260)",
+        "muted-foreground": "oklch(0.740 0.010 260)"
+      },
+      "type": {
+        "display_trait": "a wide grotesque at 700",
+        "text_trait": "a neo-grotesque at 400 with tabular figures",
+        "title_size_px": 128,
+        "body_size_px": 26
+      },
+      "layouts": [
+        "title",
+        "big number with unit",
+        "telemetry chart",
+        "specification comparison table",
+        "lap or route map",
+        "team grid",
+        "closing"
+      ],
+      "motion": "Chart lines draw left to right over 700ms in linear time, like live data; numbers count up over 1s; reduced motion shows final states.",
+      "fits": [
+        "vehicle or bike launch",
+        "motorsport sponsor pitch",
+        "engineering results review",
+        "trade show stage"
+      ],
+      "avoid": [
+        "Speed lines or motion blur as decoration.",
+        "Figures without units or test conditions."
+      ]
+    },
+    {
+      "id": "deep-field",
+      "name": "Deep field",
+      "summary": "Near-black indigo with ice-blue accents, for science talks, space hardware and anything shown against the night sky.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.130 0.025 265)",
+        "foreground": "oklch(0.950 0.010 240)",
+        "primary": "oklch(0.840 0.070 230)",
+        "primary-foreground": "oklch(0.130 0.025 265)",
+        "muted": "oklch(0.185 0.028 265)",
+        "muted-foreground": "oklch(0.740 0.020 250)"
+      },
+      "type": {
+        "display_trait": "a light wide sans at 500",
+        "text_trait": "a humanist sans at 400",
+        "title_size_px": 120,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title over a supplied image",
+        "scale comparison",
+        "diagram with labels",
+        "timeline",
+        "big number",
+        "findings",
+        "closing"
+      ],
+      "motion": "Slow cross-fades of 800ms; labels fade in once the image has settled; no star fields or particles.",
+      "fits": [
+        "science talk",
+        "satellite or space hardware briefing",
+        "observatory public evening",
+        "research grant pitch"
+      ],
+      "avoid": [
+        "Generated star fields or nebula backgrounds; images are supplied or the ground stays plain.",
+        "Ice-blue body text; it is for labels and key figures."
+      ]
+    },
+    {
+      "id": "demo-day",
+      "name": "Demo day",
+      "summary": "Dark indigo-black with coral headlines and a strict three-minute rhythm, for accelerator cohorts and student showcases.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.160 0.020 280)",
+        "foreground": "oklch(0.950 0.008 280)",
+        "primary": "oklch(0.720 0.150 20)",
+        "primary-foreground": "oklch(0.160 0.020 280)",
+        "muted": "oklch(0.210 0.022 280)",
+        "muted-foreground": "oklch(0.740 0.015 280)"
+      },
+      "type": {
+        "display_trait": "a geometric sans at 600",
+        "text_trait": "a grotesque at 400",
+        "title_size_px": 136,
+        "body_size_px": 30
+      },
+      "layouts": [
+        "title with team name",
+        "the problem in one line",
+        "demo screen",
+        "traction as a big number",
+        "market in one chart",
+        "team",
+        "the ask"
+      ],
+      "motion": "Cross-fades of 300ms, and a progress bar along the foot of the stage that fills in linear time across the talk.",
+      "fits": [
+        "accelerator demo day",
+        "student showcase",
+        "pitch competition",
+        "internal innovation day"
+      ],
+      "avoid": [
+        "More than seven slides; the format is short by design.",
+        "Coral over large areas; it marks headlines and the ask."
+      ]
+    },
+    {
+      "id": "evening-session",
+      "name": "Evening session",
+      "summary": "Dark moss green with pale sage accents and slow pacing, for wellness, retreats and guided practice.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.180 0.020 140)",
+        "foreground": "oklch(0.940 0.012 130)",
+        "primary": "oklch(0.820 0.060 140)",
+        "primary-foreground": "oklch(0.180 0.020 140)",
+        "muted": "oklch(0.230 0.022 140)",
+        "muted-foreground": "oklch(0.750 0.018 135)"
+      },
+      "type": {
+        "display_trait": "a humanist serif at 400",
+        "text_trait": "a humanist sans at 400",
+        "title_size_px": 112,
+        "body_size_px": 30
+      },
+      "layouts": [
+        "title",
+        "intention for the session",
+        "breathing count",
+        "practice in steps",
+        "quote",
+        "reflection questions",
+        "close with next dates"
+      ],
+      "motion": "Cross-fades of 1s; a breathing guide grows and shrinks on an 8s linear loop with a pause control; reduced motion shows a still count.",
+      "fits": [
+        "wellness retreat",
+        "yoga or meditation class",
+        "mental health workshop",
+        "spa staff training"
+      ],
+      "avoid": [
+        "Medical or therapeutic claims the practitioner has not made.",
+        "Fast cuts or bright colour; the pace is the point."
+      ]
+    },
+    {
+      "id": "case-file",
+      "name": "Case file",
+      "summary": "Graphite pages with one electric blue for annotations, for design critiques and case studies that walk through the work.",
+      "stage": "1920x1080",
+      "theme": "dark",
+      "palette": {
+        "background": "oklch(0.170 0.008 60)",
+        "foreground": "oklch(0.950 0.006 60)",
+        "primary": "oklch(0.700 0.140 250)",
+        "primary-foreground": "oklch(0.170 0.008 60)",
+        "muted": "oklch(0.220 0.010 60)",
+        "muted-foreground": "oklch(0.740 0.008 60)"
+      },
+      "type": {
+        "display_trait": "a grotesque at 600",
+        "text_trait": "the same grotesque at 400",
+        "title_size_px": 104,
+        "body_size_px": 28
+      },
+      "layouts": [
+        "title",
+        "the brief",
+        "before and after",
+        "annotated screen",
+        "process timeline",
+        "results with method note",
+        "lessons",
+        "closing"
+      ],
+      "motion": "Annotations draw in 80ms apart on cubic-bezier(0.22, 1, 0.36, 1); slides cross-fade over 400ms.",
+      "fits": [
+        "design critique",
+        "case study presentation",
+        "portfolio review",
+        "agency credentials"
+      ],
+      "avoid": [
+        "Results without a stated method; placeholder figures are marked.",
+        "Blue on anything that is not an annotation."
+      ]
+    }
+  ]
+}

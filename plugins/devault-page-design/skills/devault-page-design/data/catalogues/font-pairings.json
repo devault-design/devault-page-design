@@ -1,0 +1,2618 @@
+{
+  "version": 1,
+  "about": "Devault's own pairings of open-licensed type families, each with the class, licence and weights of its display and text face, a mood, the business kinds and visitor modes it fits and a note on scale; the skill reads it only when the brief, the brand kit and the evidence have left a type role empty, chooses by trait and fit, and names the pick as a default.",
+  "pairings": [
+    {
+      "id": "newsreader-hanken-grotesk",
+      "display": {
+        "family": "Newsreader",
+        "classification": "transitional serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "text": {
+        "family": "Hanken Grotesk",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "considered, literate, steady",
+      "fits": {
+        "kinds": [
+          "software",
+          "service"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "read"
+        ]
+      },
+      "scale_note": "Serif h1 at 72px and weight 400 with -0.03em, leading 1.05; grotesque body 16px at 0 tracking, leading 1.5.",
+      "needs_a_reason": false,
+      "notes": "Newsreader's optical sizes keep its hairlines firm at display size; for a writing, research or advisory product that wants to sound unhurried."
+    },
+    {
+      "id": "martian-mono-public-sans",
+      "display": {
+        "family": "Martian Mono",
+        "classification": "mono",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "text": {
+        "family": "Public Sans",
+        "classification": "neo-grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "literal, technical, dry",
+      "fits": {
+        "kinds": [
+          "software",
+          "hardware"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "operate"
+        ]
+      },
+      "scale_note": "Mono h1 at 60px with -0.02em, since a wide monospace needs less tightening than a proportional face; body 16px at 0.",
+      "needs_a_reason": false,
+      "notes": "Mono as material only when the direction names it: headings only, while labels, buttons and body stay in Public Sans."
+    },
+    {
+      "id": "schibsted-grotesk-literata",
+      "display": {
+        "family": "Schibsted Grotesk",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Literata",
+        "classification": "contemporary serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "bookish, direct, patient",
+      "fits": {
+        "kinds": [
+          "software",
+          "service"
+        ],
+        "visitor_modes": [
+          "read"
+        ]
+      },
+      "scale_note": "Body 18px in read mode on 65ch with leading 1.6; grotesque section heads 48px at -0.02em, item titles 24px at -0.01em.",
+      "needs_a_reason": false,
+      "notes": "A sans for finding your way over a serif for reading: documentation, a changelog or a knowledge base meant to be read end to end."
+    },
+    {
+      "id": "ibm-plex-serif-plex-sans",
+      "display": {
+        "family": "IBM Plex Serif",
+        "classification": "transitional serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "text": {
+        "family": "IBM Plex Sans",
+        "classification": "neo-grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "institutional, exact, sober",
+      "fits": {
+        "kinds": [
+          "software",
+          "service"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "operate"
+        ]
+      },
+      "scale_note": "Serif h1 at 60px with -0.03em and leading 1.1; sans body 16px; tables and figures in tabular numerals.",
+      "needs_a_reason": false,
+      "notes": "One superfamily drawn in two classes, so the pair agrees on proportion; for fintech, insurance and compliance tools where trust is the brief."
+    },
+    {
+      "id": "inter-single",
+      "display": {
+        "family": "Inter",
+        "classification": "neo-grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Inter",
+        "classification": "neo-grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": true,
+      "mood": "neutral, dense, functional",
+      "fits": {
+        "kinds": [
+          "software"
+        ],
+        "visitor_modes": [
+          "operate"
+        ]
+      },
+      "scale_note": "Display 60px at -0.03em; body 16px and labels 14px at 0; leave the optical size axis on auto so it follows the size.",
+      "needs_a_reason": true,
+      "notes": "Take it only when the product already ships Inter or the brand kit names it; otherwise ask for a neo-grotesque by trait."
+    },
+    {
+      "id": "host-grotesk-single",
+      "display": {
+        "family": "Host Grotesk",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Host Grotesk",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": true,
+      "mood": "plain, sturdy, quick",
+      "fits": {
+        "kinds": [
+          "software",
+          "service"
+        ],
+        "visitor_modes": [
+          "operate",
+          "persuade"
+        ]
+      },
+      "scale_note": "h1 72px at -0.03em, section heads 48px at -0.02em, body 16px at 0; three weights in all.",
+      "needs_a_reason": false,
+      "notes": "A grotesque with some warmth in its curves, for a product page and its app screens that should speak in one voice."
+    },
+    {
+      "id": "space-grotesk-source-serif-4",
+      "display": {
+        "family": "Space Grotesk",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Source Serif 4",
+        "classification": "transitional serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "quirky, technical, readable",
+      "fits": {
+        "kinds": [
+          "software"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "read"
+        ]
+      },
+      "scale_note": "h1 72px at -0.03em; serif body 16px on a landing page and 18px in read mode, leading 1.5 to 1.6.",
+      "needs_a_reason": true,
+      "notes": "Space Grotesk is on a great many developer pages; take it only when the brand already uses it, and let the serif body carry the difference."
+    },
+    {
+      "id": "epilogue-spectral",
+      "display": {
+        "family": "Epilogue",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Spectral",
+        "classification": "transitional serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "crisp, thoughtful, editorial",
+      "fits": {
+        "kinds": [
+          "software",
+          "service"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "read"
+        ]
+      },
+      "scale_note": "Grotesque h1 72px at -0.03em; Spectral body 16px with leading 1.55; item titles 24px at -0.01em.",
+      "needs_a_reason": false,
+      "notes": "Spectral was drawn for screens and holds up as running text; for a writing assistant, a notes app or an editorial service."
+    },
+    {
+      "id": "mona-sans-single",
+      "display": {
+        "family": "Mona Sans",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Mona Sans",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": true,
+      "mood": "assertive, engineered, open",
+      "fits": {
+        "kinds": [
+          "software",
+          "hardware"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "experience"
+        ]
+      },
+      "scale_note": "Display at an expanded width (wdth 115 to 125) and 96px with -0.03em; body at normal width, 16px at 0.",
+      "needs_a_reason": false,
+      "notes": "One variable file carries both widths, so the contrast between display and text comes from width rather than a second family."
+    },
+    {
+      "id": "unbounded-atkinson-next",
+      "display": {
+        "family": "Unbounded",
+        "classification": "wide sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Atkinson Hyperlegible Next",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "bold, friendly, legible",
+      "fits": {
+        "kinds": [
+          "software",
+          "gaming"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Wide display at 60px with tracking 0 to -0.015em, as a broad heavy face allows; body 16px at 0.",
+      "needs_a_reason": false,
+      "notes": "A broad display over a face drawn for readers with low vision; for a consumer app or a game launcher addressed to everyone."
+    },
+    {
+      "id": "onest-piazzolla",
+      "display": {
+        "family": "Onest",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Piazzolla",
+        "classification": "contemporary serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "compact, scholarly, calm",
+      "fits": {
+        "kinds": [
+          "software",
+          "service"
+        ],
+        "visitor_modes": [
+          "read"
+        ]
+      },
+      "scale_note": "Piazzolla body 18px on 65ch with leading 1.6; Onest section heads 48px at -0.02em, 36px at high density.",
+      "needs_a_reason": false,
+      "notes": "Piazzolla sets tight without cramping, good for long help articles; Onest also covers Cyrillic."
+    },
+    {
+      "id": "readex-pro-single",
+      "display": {
+        "family": "Readex Pro",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Readex Pro",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": true,
+      "mood": "even, bilingual, open",
+      "fits": {
+        "kinds": [
+          "software",
+          "service"
+        ],
+        "visitor_modes": [
+          "operate",
+          "persuade"
+        ]
+      },
+      "scale_note": "Arabic runs take tracking 0 and body leading 1.6 to 1.8; Latin heads keep -0.02em at 48px.",
+      "needs_a_reason": false,
+      "notes": "Arabic and Latin drawn as one family, so a bilingual product needs no second face; set lang and dir on every run."
+    },
+    {
+      "id": "pixelify-sans-lexend",
+      "display": {
+        "family": "Pixelify Sans",
+        "classification": "pixel",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Lexend",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "playful, retro, clear",
+      "fits": {
+        "kinds": [
+          "gaming"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "experience"
+        ]
+      },
+      "scale_note": "Pixel display at 60 or 96px only, tracking 0 as for any heavy face; Lexend body 16px, leading 1.5.",
+      "needs_a_reason": false,
+      "notes": "Keep the pixel face to headings and scores; anything read for longer than a line goes in Lexend."
+    },
+    {
+      "id": "silkscreen-karla",
+      "display": {
+        "family": "Silkscreen",
+        "classification": "pixel",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          700
+        ]
+      },
+      "text": {
+        "family": "Karla",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "arcade, terse, cheerful",
+      "fits": {
+        "kinds": [
+          "gaming"
+        ],
+        "visitor_modes": [
+          "experience"
+        ]
+      },
+      "scale_note": "Pixel headings at 48 or 60px with tracking 0; Karla body 16px, leading 1.5.",
+      "needs_a_reason": false,
+      "notes": "Silkscreen has two weights only, so size carries its hierarchy and Karla takes everything a player has to read."
+    },
+    {
+      "id": "chakra-petch-fira-sans",
+      "display": {
+        "family": "Chakra Petch",
+        "classification": "squared sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Fira Sans",
+        "classification": "humanist sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "fast, angular, competitive",
+      "fits": {
+        "kinds": [
+          "gaming"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "operate"
+        ]
+      },
+      "scale_note": "h1 72px at -0.02em, as its squared counters crowd sooner; stats in tabular numerals; body 16px.",
+      "needs_a_reason": false,
+      "notes": "Squared letters for an esports team or tournament page, with a humanist text face that keeps schedules and rules readable."
+    },
+    {
+      "id": "tektur-barlow",
+      "display": {
+        "family": "Tektur",
+        "classification": "squared sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Barlow",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "mechanical, futuristic, measured",
+      "fits": {
+        "kinds": [
+          "gaming",
+          "hardware"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "experience"
+        ]
+      },
+      "scale_note": "Display at 96px at its narrow width with -0.015em; body 16px at 0, leading 1.5.",
+      "needs_a_reason": false,
+      "notes": "Tektur has a width axis whose narrow end fits long titles on one line; for a strategy or simulation game, or drone hardware."
+    },
+    {
+      "id": "big-shoulders-chivo",
+      "display": {
+        "family": "Big Shoulders Display",
+        "classification": "condensed sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          700
+        ]
+      },
+      "text": {
+        "family": "Chivo",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "loud, civic, athletic",
+      "fits": {
+        "kinds": [
+          "gaming",
+          "place"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Condensed display at 96px and weight 700 with tracking 0 to -0.015em, in sentence case; Chivo body 16px.",
+      "needs_a_reason": false,
+      "notes": "Tall and narrow for scoreboards, fixtures and venue signs; Chivo keeps ticket and access details plain."
+    },
+    {
+      "id": "grandstander-be-vietnam-pro",
+      "display": {
+        "family": "Grandstander",
+        "classification": "rounded display",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Be Vietnam Pro",
+        "classification": "neo-grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "bouncy, warm, young",
+      "fits": {
+        "kinds": [
+          "gaming",
+          "product"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Display 60 to 72px with tracking 0, since it is loose and heavy by design; body 16px at 0.",
+      "needs_a_reason": false,
+      "notes": "For a family game or a toy brand; the display stays on headings, never buttons, so controls still look like controls."
+    },
+    {
+      "id": "baloo-2-figtree",
+      "display": {
+        "family": "Baloo 2",
+        "classification": "rounded sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Figtree",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "chunky, cheerful, approachable",
+      "fits": {
+        "kinds": [
+          "gaming",
+          "product"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "h1 72px at -0.015em; section heads 48px; Figtree body 16px with leading 1.5.",
+      "needs_a_reason": false,
+      "notes": "Baloo 2 also covers Devanagari, useful for a casual mobile game or snack brand launching in India."
+    },
+    {
+      "id": "cinzel-alegreya-sans",
+      "display": {
+        "family": "Cinzel",
+        "classification": "glyphic capitals",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Alegreya Sans",
+        "classification": "humanist sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "mythic, carved, grand",
+      "fits": {
+        "kinds": [
+          "gaming"
+        ],
+        "visitor_modes": [
+          "experience",
+          "persuade"
+        ]
+      },
+      "scale_note": "Cinzel is a capitals face: h1 72px with tracking 0, nothing under 24px; Alegreya Sans body 16px.",
+      "needs_a_reason": false,
+      "notes": "For a fantasy or historical game; carved capitals for titles only, a humanist sans for lore, rules and patch notes."
+    },
+    {
+      "id": "anybody-archivo",
+      "display": {
+        "family": "Anybody",
+        "classification": "wide sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          700
+        ]
+      },
+      "text": {
+        "family": "Archivo",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "kinetic, stretched, loud",
+      "fits": {
+        "kinds": [
+          "gaming",
+          "hardware"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "experience"
+        ]
+      },
+      "scale_note": "Display at its widest (wdth 130 to 150) and 96px with tracking 0; Archivo body 16px at 0.",
+      "needs_a_reason": false,
+      "notes": "Width read as speed: for a racing game, an e-bike or a motorsport product."
+    },
+    {
+      "id": "handjet-spline-sans",
+      "display": {
+        "family": "Handjet",
+        "classification": "modular display",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "text": {
+        "family": "Spline Sans",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "electronic, rhythmic, odd",
+      "fits": {
+        "kinds": [
+          "gaming",
+          "hardware"
+        ],
+        "visitor_modes": [
+          "experience"
+        ]
+      },
+      "scale_note": "Display at 96px only, tracking 0, its element axes fixed once chosen; body 16px.",
+      "needs_a_reason": false,
+      "notes": "Built from modular elements like a light-up board; for a rhythm game or a synthesiser, never for running text."
+    },
+    {
+      "id": "syncopate-red-hat-text",
+      "display": {
+        "family": "Syncopate",
+        "classification": "wide capitals",
+        "licence": "Apache-2.0",
+        "weights": [
+          400,
+          700
+        ]
+      },
+      "text": {
+        "family": "Red Hat Text",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "broad, cool, precise",
+      "fits": {
+        "kinds": [
+          "hardware"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "experience"
+        ]
+      },
+      "scale_note": "Wide capitals at 60px with tracking 0, never under 24px; Red Hat Text body 16px at 0.",
+      "needs_a_reason": false,
+      "notes": "A wide capitals face for audio gear, cameras or lighting; give it a short product name and let the grotesque carry the specs."
+    },
+    {
+      "id": "doto-radio-canada",
+      "display": {
+        "family": "Doto",
+        "classification": "dot matrix",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          700
+        ]
+      },
+      "text": {
+        "family": "Radio Canada",
+        "classification": "humanist sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "digital, signalling, exact",
+      "fits": {
+        "kinds": [
+          "hardware",
+          "gaming"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "experience"
+        ]
+      },
+      "scale_note": "Dot display at 96px on one line, tracking 0; body 16px with leading 1.5.",
+      "needs_a_reason": false,
+      "notes": "Reads like a device's own readout; keep it to a model name or one figure and set every sentence in Radio Canada."
+    },
+    {
+      "id": "sofia-sans-extra-condensed-golos-text",
+      "display": {
+        "family": "Sofia Sans Extra Condensed",
+        "classification": "condensed sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          700
+        ]
+      },
+      "text": {
+        "family": "Golos Text",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "tall, efficient, urban",
+      "fits": {
+        "kinds": [
+          "hardware",
+          "place"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Extra condensed h1 at 96px and weight 700 with tracking 0; section heads 48px; Golos body 16px at 0.",
+      "needs_a_reason": false,
+      "notes": "Fits long product or route names on one line, for an e-bike, a scooter or a city venue; Golos covers Cyrillic too."
+    },
+    {
+      "id": "hubot-sans-source-serif-4",
+      "display": {
+        "family": "Hubot Sans",
+        "classification": "wide grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Source Serif 4",
+        "classification": "transitional serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "robust, curious, technical",
+      "fits": {
+        "kinds": [
+          "hardware",
+          "software"
+        ],
+        "visitor_modes": [
+          "read",
+          "persuade"
+        ]
+      },
+      "scale_note": "Display at an expanded width and 72px with -0.02em; serif body 18px in read mode, leading 1.6.",
+      "needs_a_reason": false,
+      "notes": "Engineered heads over a long-form serif, for a robotics lab's research notes or a hardware maker's build log."
+    },
+    {
+      "id": "archivo-crimson-pro",
+      "display": {
+        "family": "Archivo",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Crimson Pro",
+        "classification": "old-style serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "solid, crafted, plainspoken",
+      "fits": {
+        "kinds": [
+          "hardware",
+          "product"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Archivo h1 72px at a semi-expanded width and -0.03em; Crimson Pro body 16px, leading 1.55, its small x-height judged on the render.",
+      "needs_a_reason": false,
+      "notes": "For tools, workwear or cameras with a maker's story: a sturdy grotesque for claims, an old-style serif for how the thing is made."
+    },
+    {
+      "id": "azeret-mono-figtree",
+      "display": {
+        "family": "Azeret Mono",
+        "classification": "mono",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Figtree",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "precise, hobbyist, crisp",
+      "fits": {
+        "kinds": [
+          "hardware",
+          "software"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Mono display at 60px with -0.02em; Figtree body 16px; code and part numbers stay in the system ui-monospace stack.",
+      "needs_a_reason": false,
+      "notes": "Mono as material only when the direction says so, for a keyboard, a development board or a maker kit; never the label voice."
+    },
+    {
+      "id": "kumbh-sans-brygada-1918",
+      "display": {
+        "family": "Kumbh Sans",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Brygada 1918",
+        "classification": "old-style serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "heritage, optical, careful",
+      "fits": {
+        "kinds": [
+          "hardware",
+          "product"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "read"
+        ]
+      },
+      "scale_note": "h1 72px at -0.03em; Brygada body 16px, leading 1.55; specifications in tabular numerals.",
+      "needs_a_reason": false,
+      "notes": "A geometric head over a revived book serif, for lenses, watches or instruments with a long history."
+    },
+    {
+      "id": "funnel-display-gelasio",
+      "display": {
+        "family": "Funnel Display",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Gelasio",
+        "classification": "transitional serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "quirky, domestic, friendly",
+      "fits": {
+        "kinds": [
+          "hardware",
+          "product"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Display 72px at -0.03em; Gelasio body 16px, and because it shares Georgia's metrics the fallback barely shifts the layout.",
+      "needs_a_reason": false,
+      "notes": "For a smart home device or a kitchen appliance that should feel at home on a shelf rather than in a lab."
+    },
+    {
+      "id": "encode-sans-expanded-labrada",
+      "display": {
+        "family": "Encode Sans Expanded",
+        "classification": "wide sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Labrada",
+        "classification": "contemporary serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "spacious, sober, grounded",
+      "fits": {
+        "kinds": [
+          "hardware",
+          "service"
+        ],
+        "visitor_modes": [
+          "read",
+          "persuade"
+        ]
+      },
+      "scale_note": "Expanded heads at 48px with -0.015em; Labrada body 18px in read mode and 16px elsewhere.",
+      "needs_a_reason": false,
+      "notes": "For an energy, battery or grid company that publishes long explanations; the wide heads give the page a horizon."
+    },
+    {
+      "id": "roboto-slab-roboto",
+      "display": {
+        "family": "Roboto Slab",
+        "classification": "slab serif",
+        "licence": "Apache-2.0",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Roboto",
+        "classification": "neo-grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "familiar, mechanical, dependable",
+      "fits": {
+        "kinds": [
+          "hardware",
+          "software"
+        ],
+        "visitor_modes": [
+          "operate"
+        ]
+      },
+      "scale_note": "Slab heads 48px at -0.02em, item titles 24px; Roboto body 16px, labels 14px at 0.",
+      "needs_a_reason": true,
+      "notes": "Right only where the device's own interface or an Android-first product already sets Roboto; otherwise ask for a slab and a grotesque by trait."
+    },
+    {
+      "id": "fraunces-albert-sans",
+      "display": {
+        "family": "Fraunces",
+        "classification": "soft old-style serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          600
+        ]
+      },
+      "text": {
+        "family": "Albert Sans",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "warm, baked, generous",
+      "fits": {
+        "kinds": [
+          "product",
+          "place"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Fraunces h1 72px at weight 400 and -0.03em with its soft axis fixed; Albert Sans body 16px.",
+      "needs_a_reason": true,
+      "notes": "Fraunces is a very common pick for food brands; take it when the packaging already uses it, and keep its soft and wonky axes still."
+    },
+    {
+      "id": "bodoni-moda-jost",
+      "display": {
+        "family": "Bodoni Moda",
+        "classification": "didone",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "text": {
+        "family": "Jost",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "poised, fashionable, sharp",
+      "fits": {
+        "kinds": [
+          "product",
+          "service"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "experience"
+        ]
+      },
+      "scale_note": "Didone h1 at 96px, weight 400 and -0.03em, optical size matched to the size; Jost body 16px.",
+      "needs_a_reason": false,
+      "notes": "High contrast needs size: never under 36px, where the hairlines thin away; for cosmetics, eyewear or a fashion label."
+    },
+    {
+      "id": "playfair-display-schibsted-grotesk",
+      "display": {
+        "family": "Playfair Display",
+        "classification": "high-contrast serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "text": {
+        "family": "Schibsted Grotesk",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "classic, celebratory, assured",
+      "fits": {
+        "kinds": [
+          "product",
+          "place"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "h1 72px at weight 400 and -0.03em; section heads 48px; grotesque body 16px at 0.",
+      "needs_a_reason": true,
+      "notes": "Playfair is one of the most used serifs on generated pages; take it when a wine label or a printed menu already sets it."
+    },
+    {
+      "id": "bitter-cabin",
+      "display": {
+        "family": "Bitter",
+        "classification": "slab serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Cabin",
+        "classification": "humanist sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "rugged, honest, outdoorsy",
+      "fits": {
+        "kinds": [
+          "product",
+          "hardware"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Slab h1 72px at -0.02em, as slabs are dense; Cabin body 16px, leading 1.5.",
+      "needs_a_reason": false,
+      "notes": "For tents, boots or tools sold on durability; the slab carries product names, the humanist sans carries care and sizing notes."
+    },
+    {
+      "id": "zilla-slab-hanken-grotesk",
+      "display": {
+        "family": "Zilla Slab",
+        "classification": "slab serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Hanken Grotesk",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "roasted, direct, neighbourly",
+      "fits": {
+        "kinds": [
+          "product",
+          "place"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Zilla Slab h1 60px at -0.02em; prices and weights in tabular numerals; body 16px.",
+      "needs_a_reason": false,
+      "notes": "For a coffee roaster or a deli that also ships: a slab with a stamped feel, a grotesque for the order details."
+    },
+    {
+      "id": "imbue-ysabeau-office",
+      "display": {
+        "family": "Imbue",
+        "classification": "condensed didone",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "text": {
+        "family": "Ysabeau Office",
+        "classification": "humanist sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "slender, perfumed, quiet",
+      "fits": {
+        "kinds": [
+          "product",
+          "service"
+        ],
+        "visitor_modes": [
+          "experience",
+          "persuade"
+        ]
+      },
+      "scale_note": "Condensed didone at 96px, weight 400 and -0.02em, its optical size set high; Ysabeau Office body 16px.",
+      "needs_a_reason": false,
+      "notes": "Tall and narrow for a fragrance, candle or atelier; the humanist sans keeps ingredients and care notes readable."
+    },
+    {
+      "id": "petrona-rethink-sans",
+      "display": {
+        "family": "Petrona",
+        "classification": "contemporary serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "text": {
+        "family": "Rethink Sans",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "gentle, clinical, honest",
+      "fits": {
+        "kinds": [
+          "product",
+          "service"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Serif h1 60px at -0.03em; Rethink Sans body 16px; ingredient lists at 14px, never smaller.",
+      "needs_a_reason": false,
+      "notes": "For skincare or supplements that want calm rather than glamour; the serif softens, the sans states the facts."
+    },
+    {
+      "id": "vollkorn-radio-canada",
+      "display": {
+        "family": "Vollkorn",
+        "classification": "old-style serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Radio Canada",
+        "classification": "humanist sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "literary, hearty, unpretentious",
+      "fits": {
+        "kinds": [
+          "product",
+          "place"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "read"
+        ]
+      },
+      "scale_note": "Vollkorn h1 60px at weight 500 and -0.03em; Radio Canada body 16px, leading 1.5.",
+      "needs_a_reason": false,
+      "notes": "For an independent publisher or a bookshop; Vollkorn's dark colour holds its own beside book covers."
+    },
+    {
+      "id": "fredoka-atkinson-next",
+      "display": {
+        "family": "Fredoka",
+        "classification": "rounded sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Atkinson Hyperlegible Next",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "soft, kind, clear",
+      "fits": {
+        "kinds": [
+          "product",
+          "gaming"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Rounded h1 72px at -0.015em; body 16px at 0; age ranges and safety notes 14px at least.",
+      "needs_a_reason": false,
+      "notes": "For toys and learning games bought by parents: rounded for the child, a legibility face for the adult reading the box."
+    },
+    {
+      "id": "poppins-literata",
+      "display": {
+        "family": "Poppins",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Literata",
+        "classification": "contemporary serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "round, bright, bookish",
+      "fits": {
+        "kinds": [
+          "product",
+          "service"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "h1 60px at -0.03em, since Poppins runs wide; Literata body 16px with leading 1.55.",
+      "needs_a_reason": true,
+      "notes": "Poppins is among the most used faces on generated pages; take it only when brand guidelines already name it, and let the serif body set the page apart."
+    },
+    {
+      "id": "montserrat-libre-baskerville",
+      "display": {
+        "family": "Montserrat",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Libre Baskerville",
+        "classification": "transitional serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "formal, poised, traditional",
+      "fits": {
+        "kinds": [
+          "service",
+          "place"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Montserrat h1 60px at -0.03em in sentence case; Libre Baskerville body 16px, leading 1.6, as it is wide and dark.",
+      "needs_a_reason": true,
+      "notes": "Common on venue and wedding pages; right when the client's printed stationery already pairs these two."
+    },
+    {
+      "id": "dynapuff-lexend",
+      "display": {
+        "family": "DynaPuff",
+        "classification": "rounded display",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Lexend",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "puffy, snackable, upbeat",
+      "fits": {
+        "kinds": [
+          "product"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Display 72px with tracking 0, one display heading per screen at most; Lexend body 16px.",
+      "needs_a_reason": false,
+      "notes": "For a snack, sweets or soft-drinks brand with a loud pack; prices, allergens and ingredients stay in Lexend."
+    },
+    {
+      "id": "libre-bodoni-funnel-sans",
+      "display": {
+        "family": "Libre Bodoni",
+        "classification": "didone",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "text": {
+        "family": "Funnel Sans",
+        "classification": "neo-grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "polished, exacting, restrained",
+      "fits": {
+        "kinds": [
+          "product",
+          "service"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Didone h1 72px, weight 400, -0.03em; Funnel Sans body 16px; prices in tabular numerals.",
+      "needs_a_reason": false,
+      "notes": "For watches, jewellery or a tailor; a text-weight didone that still reads at 36px, where display didones break up."
+    },
+    {
+      "id": "cormorant-garamond-sofia-sans",
+      "display": {
+        "family": "Cormorant Garamond",
+        "classification": "old-style serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Sofia Sans",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "airy, refined, hushed",
+      "fits": {
+        "kinds": [
+          "place",
+          "product"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "experience"
+        ]
+      },
+      "scale_note": "Cormorant h1 96px at weight 500 and -0.02em, as it is light and small on the body; Sofia Sans body 16px.",
+      "needs_a_reason": true,
+      "notes": "Cormorant is a habitual choice for hotels and spas; use it when the brand already does, and never under 24px, where its fine strokes fade."
+    },
+    {
+      "id": "eb-garamond-libre-franklin",
+      "display": {
+        "family": "EB Garamond",
+        "classification": "old-style serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "text": {
+        "family": "Libre Franklin",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "learned, discreet, trustworthy",
+      "fits": {
+        "kinds": [
+          "service"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "read"
+        ]
+      },
+      "scale_note": "Garamond h1 60px at weight 400 and -0.03em; Franklin body 16px, long policies 18px in read mode.",
+      "needs_a_reason": false,
+      "notes": "For a law, accountancy or advisory firm; the old-style head carries the history, Franklin keeps fees and contact details plain."
+    },
+    {
+      "id": "faustina-atkinson-next",
+      "display": {
+        "family": "Faustina",
+        "classification": "transitional serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Atkinson Hyperlegible Next",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "reassuring, plain, careful",
+      "fits": {
+        "kinds": [
+          "service",
+          "place"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "operate"
+        ]
+      },
+      "scale_note": "Serif h1 60px at -0.03em; body 16px at 0; booking inputs 16px with 14px helper text.",
+      "needs_a_reason": false,
+      "notes": "For a clinic, a dentist or a care home: a soft serif to welcome, a face drawn for low vision for times, forms and directions."
+    },
+    {
+      "id": "lexend-single",
+      "display": {
+        "family": "Lexend",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Lexend",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": true,
+      "mood": "patient, spacious, even",
+      "fits": {
+        "kinds": [
+          "service"
+        ],
+        "visitor_modes": [
+          "read",
+          "persuade"
+        ]
+      },
+      "scale_note": "Body 18px in read mode with leading 1.6; heads 48px at -0.02em; its default spacing kept, never tightened.",
+      "needs_a_reason": false,
+      "notes": "Lexend was drawn to ease reading fluency; for tutoring, adult literacy or speech therapy services."
+    },
+    {
+      "id": "alegreya-alegreya-sans",
+      "display": {
+        "family": "Alegreya",
+        "classification": "humanist serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "text": {
+        "family": "Alegreya Sans",
+        "classification": "humanist sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "warm, calligraphic, human",
+      "fits": {
+        "kinds": [
+          "service"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "read"
+        ]
+      },
+      "scale_note": "Serif h1 60px at weight 400 and -0.03em; sans body 16px, leading 1.55.",
+      "needs_a_reason": false,
+      "notes": "One design in two classes with a written rhythm, for a therapist, a doula or a small counselling practice."
+    },
+    {
+      "id": "public-sans-andada-pro",
+      "display": {
+        "family": "Public Sans",
+        "classification": "neo-grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Andada Pro",
+        "classification": "contemporary serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "civic, plain, accountable",
+      "fits": {
+        "kinds": [
+          "service",
+          "place"
+        ],
+        "visitor_modes": [
+          "read"
+        ]
+      },
+      "scale_note": "Sans heads 48px at -0.02em; Andada Pro body 18px in read mode on 65ch, leading 1.6.",
+      "needs_a_reason": false,
+      "notes": "For a council, a charity or a public service publishing guidance; Public Sans was made for government interfaces."
+    },
+    {
+      "id": "besley-golos-text",
+      "display": {
+        "family": "Besley",
+        "classification": "clarendon serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Golos Text",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "friendly, solid, old-fashioned",
+      "fits": {
+        "kinds": [
+          "service",
+          "product"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Besley h1 72px at -0.02em; Golos body 16px; rates and fees in tabular numerals.",
+      "needs_a_reason": false,
+      "notes": "A Clarendon for a bookkeeper, an estate agent or an ironmonger that wants to sound like an old shopfront."
+    },
+    {
+      "id": "manuale-onest",
+      "display": {
+        "family": "Manuale",
+        "classification": "contemporary serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Onest",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "editorial, sharp, confident",
+      "fits": {
+        "kinds": [
+          "service",
+          "software"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "read"
+        ]
+      },
+      "scale_note": "Serif h1 72px at -0.03em; Onest body 16px, case studies 18px in read mode.",
+      "needs_a_reason": false,
+      "notes": "For a consultancy, an agency or a research firm whose case studies are the proof."
+    },
+    {
+      "id": "antonio-rethink-sans",
+      "display": {
+        "family": "Antonio",
+        "classification": "condensed sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          700
+        ]
+      },
+      "text": {
+        "family": "Rethink Sans",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "vertical, energetic, blunt",
+      "fits": {
+        "kinds": [
+          "place",
+          "service"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Condensed h1 96px at weight 700 with tracking 0; timetables in tabular numerals; body 16px.",
+      "needs_a_reason": false,
+      "notes": "For a climbing wall, a gym or a dance school; the narrow display fits a timetable's long class names."
+    },
+    {
+      "id": "shippori-mincho-zen-kaku-gothic-new",
+      "display": {
+        "family": "Shippori Mincho",
+        "classification": "mincho serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Zen Kaku Gothic New",
+        "classification": "gothic sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "still, seasonal, exact",
+      "fits": {
+        "kinds": [
+          "place",
+          "product"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "experience"
+        ]
+      },
+      "scale_note": "Japanese text at leading 1.75 to 1.85, tracking 0 and no capitals; Latin heads 60px at -0.02em.",
+      "needs_a_reason": false,
+      "notes": "Covers Japanese and Latin for a ryokan, a tea house or a ceramics maker; set lang on each run so the right forms are drawn."
+    },
+    {
+      "id": "josefin-sans-petrona",
+      "display": {
+        "family": "Josefin Sans",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Petrona",
+        "classification": "contemporary serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "deco, nocturnal, playful",
+      "fits": {
+        "kinds": [
+          "place"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "experience"
+        ]
+      },
+      "scale_note": "Josefin h1 72px at -0.02em, size judged on the render as its x-height is low; Petrona body 16px.",
+      "needs_a_reason": false,
+      "notes": "For a cocktail bar or a supper club; the geometric heads carry the evening, the serif carries the menu."
+    },
+    {
+      "id": "amiri-ibm-plex-sans-arabic",
+      "display": {
+        "family": "Amiri",
+        "classification": "naskh serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          700
+        ]
+      },
+      "text": {
+        "family": "IBM Plex Sans Arabic",
+        "classification": "Arabic sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "classical, hospitable, clear",
+      "fits": {
+        "kinds": [
+          "place",
+          "service"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "read"
+        ]
+      },
+      "scale_note": "Arabic body 16 or 18px by the render, leading 1.7, tracking 0, no italic; Amiri heads at 400 and item titles at 700.",
+      "needs_a_reason": false,
+      "notes": "For a restaurant, a museum or a practice serving Arabic readers; Amiri is a traditional naskh, Plex Sans Arabic carries forms and menus."
+    },
+    {
+      "id": "archivo-narrow-ibarra-real-nova",
+      "display": {
+        "family": "Archivo Narrow",
+        "classification": "condensed sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Ibarra Real Nova",
+        "classification": "transitional serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "curatorial, spare, archival",
+      "fits": {
+        "kinds": [
+          "place"
+        ],
+        "visitor_modes": [
+          "experience",
+          "read"
+        ]
+      },
+      "scale_note": "Narrow heads at 48px with -0.015em; Ibarra body 18px in read mode for exhibition texts, leading 1.6.",
+      "needs_a_reason": false,
+      "notes": "For a museum or gallery: narrow captions and heads, a revived eighteenth-century Spanish serif for the wall texts."
+    },
+    {
+      "id": "kreon-overpass",
+      "display": {
+        "family": "Kreon",
+        "classification": "slab serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Overpass",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "outdoor, signposted, sturdy",
+      "fits": {
+        "kinds": [
+          "place"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "operate"
+        ]
+      },
+      "scale_note": "Slab h1 60px at -0.02em; Overpass body 16px; opening times and trail lengths in tabular numerals.",
+      "needs_a_reason": false,
+      "notes": "For a national park, a campsite or a visitor centre; Overpass recalls road signage, which suits maps and directions."
+    },
+    {
+      "id": "old-standard-tt-mukta",
+      "display": {
+        "family": "Old Standard TT",
+        "classification": "didone",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          700
+        ]
+      },
+      "text": {
+        "family": "Mukta",
+        "classification": "humanist sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "theatrical, nineteenth-century, lively",
+      "fits": {
+        "kinds": [
+          "place"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "h1 72px at weight 400 and -0.03em, 700 kept for item titles; Mukta body 16px.",
+      "needs_a_reason": false,
+      "notes": "For a theatre or music venue with a long history; Mukta also covers Devanagari for a bilingual programme."
+    },
+    {
+      "id": "domine-karla",
+      "display": {
+        "family": "Domine",
+        "classification": "transitional serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Karla",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "bustling, fresh, straightforward",
+      "fits": {
+        "kinds": [
+          "place",
+          "product"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Domine h1 60px at -0.03em; Karla body 16px; stall lists at 14px are labels, never prose.",
+      "needs_a_reason": false,
+      "notes": "For a food market, a farm shop or a greengrocer; a sturdy serif made for screens beside an informal grotesque."
+    },
+    {
+      "id": "gabarito-literata",
+      "display": {
+        "family": "Gabarito",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Literata",
+        "classification": "contemporary serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "bright, sociable, thoughtful",
+      "fits": {
+        "kinds": [
+          "place",
+          "service"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "h1 72px at -0.03em; section heads 48px; Literata body 16px with leading 1.55.",
+      "needs_a_reason": false,
+      "notes": "For a co-working space or a community centre: a geometric display that reads as signage and a serif that reads as a newsletter."
+    },
+    {
+      "id": "sofia-sans-condensed-crimson-pro",
+      "display": {
+        "family": "Sofia Sans Condensed",
+        "classification": "condensed sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Crimson Pro",
+        "classification": "old-style serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "cinematic, literate, late-night",
+      "fits": {
+        "kinds": [
+          "place"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "experience"
+        ]
+      },
+      "scale_note": "Condensed h1 96px at -0.015em; showtimes in tabular numerals; Crimson Pro body 16px.",
+      "needs_a_reason": false,
+      "notes": "For an independent cinema or a film festival: condensed titles like a marquee, a serif for reviews and programme notes."
+    },
+    {
+      "id": "rokkitt-albert-sans",
+      "display": {
+        "family": "Rokkitt",
+        "classification": "slab serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Albert Sans",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "homely, sturdy, early-rising",
+      "fits": {
+        "kinds": [
+          "place",
+          "product"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "Slab h1 60px at -0.02em; Albert Sans body 16px; menu prices in tabular numerals.",
+      "needs_a_reason": false,
+      "notes": "For a bakery, a café or a breakfast spot that sells over the counter and online."
+    },
+    {
+      "id": "ysabeau-single",
+      "display": {
+        "family": "Ysabeau",
+        "classification": "humanist sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "text": {
+        "family": "Ysabeau",
+        "classification": "humanist sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": true,
+      "mood": "graceful, light, calm",
+      "fits": {
+        "kinds": [
+          "place",
+          "service"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "experience"
+        ]
+      },
+      "scale_note": "Display 72px at weight 400 and -0.02em; body 16px with leading 1.5; two weights in all.",
+      "needs_a_reason": false,
+      "notes": "A sans built on a Garamond skeleton, for a spa, a florist or a yoga school that wants grace without a serif."
+    },
+    {
+      "id": "suse-single",
+      "display": {
+        "family": "SUSE",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "SUSE",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": true,
+      "mood": "open, engineered, matter-of-fact",
+      "fits": {
+        "kinds": [
+          "software"
+        ],
+        "visitor_modes": [
+          "operate",
+          "persuade"
+        ]
+      },
+      "scale_note": "Display 60px at -0.03em; body 16px at 0; dashboard figures in tabular numerals.",
+      "needs_a_reason": false,
+      "notes": "For open infrastructure or a developer platform that wants one plain voice from the landing page to the console."
+    },
+    {
+      "id": "parkinsans-spectral",
+      "display": {
+        "family": "Parkinsans",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Spectral",
+        "classification": "transitional serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "upbeat, legible, caring",
+      "fits": {
+        "kinds": [
+          "service",
+          "product"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "h1 60px at -0.03em; Spectral body 16px with leading 1.55.",
+      "needs_a_reason": false,
+      "notes": "A geometric sans with open, friendly forms over a screen serif, for a physiotherapist or a health product that wants warmth without softness."
+    },
+    {
+      "id": "teko-hind",
+      "display": {
+        "family": "Teko",
+        "classification": "condensed sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Hind",
+        "classification": "humanist sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "punchy, sporty, direct",
+      "fits": {
+        "kinds": [
+          "gaming",
+          "hardware"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "operate"
+        ]
+      },
+      "scale_note": "Teko h1 96px with tracking 0, as it is very condensed; Hind body 16px; stats in tabular numerals.",
+      "needs_a_reason": false,
+      "notes": "For a fighting or sports game, or fitness hardware; both faces cover Devanagari, useful for a launch in India."
+    },
+    {
+      "id": "zalando-sans-expanded-newsreader",
+      "display": {
+        "family": "Zalando Sans Expanded",
+        "classification": "wide sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Newsreader",
+        "classification": "transitional serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "level, composed, scientific",
+      "fits": {
+        "kinds": [
+          "hardware",
+          "software"
+        ],
+        "visitor_modes": [
+          "read",
+          "persuade"
+        ]
+      },
+      "scale_note": "Wide heads at 48px with -0.015em; Newsreader body 18px in read mode, leading 1.6.",
+      "needs_a_reason": false,
+      "notes": "For a lab instrument or medical device maker that publishes its methods; the wide heads give structure, the serif carries the argument."
+    },
+    {
+      "id": "darker-grotesque-gelasio",
+      "display": {
+        "family": "Darker Grotesque",
+        "classification": "narrow grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Gelasio",
+        "classification": "transitional serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "tight, contemporary, homely",
+      "fits": {
+        "kinds": [
+          "product"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "h1 72px at -0.015em, sizes judged on the render as it runs small; Gelasio body 16px.",
+      "needs_a_reason": false,
+      "notes": "For kitchenware, ceramics or furniture sold online: a narrow head over a serif that reads like a catalogue."
+    },
+    {
+      "id": "league-spartan-libre-franklin",
+      "display": {
+        "family": "League Spartan",
+        "classification": "geometric sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          700
+        ]
+      },
+      "text": {
+        "family": "Libre Franklin",
+        "classification": "grotesque",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "bold, democratic, upbeat",
+      "fits": {
+        "kinds": [
+          "place",
+          "service"
+        ],
+        "visitor_modes": [
+          "persuade"
+        ]
+      },
+      "scale_note": "h1 72px at weight 700 and -0.015em, as it is heavy; section heads 48px at 500; Franklin body 16px.",
+      "needs_a_reason": false,
+      "notes": "For a concert venue, a sports club or a festival with a busy listings page; the heavy geometric reads at a distance."
+    },
+    {
+      "id": "commissioner-single",
+      "display": {
+        "family": "Commissioner",
+        "classification": "humanist sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Commissioner",
+        "classification": "humanist sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": true,
+      "mood": "measured, courteous, flexible",
+      "fits": {
+        "kinds": [
+          "service",
+          "software"
+        ],
+        "visitor_modes": [
+          "operate",
+          "read"
+        ]
+      },
+      "scale_note": "Display 60px at -0.03em with its flare axis at 30 to 50; text 16px at flare 0.",
+      "needs_a_reason": false,
+      "notes": "One variable family whose flare axis gives headings character while text stays plain; for a booking or billing tool for small firms."
+    },
+    {
+      "id": "grenze-mukta",
+      "display": {
+        "family": "Grenze",
+        "classification": "blackletter hybrid",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Mukta",
+        "classification": "humanist sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "gothic, adventurous, strange",
+      "fits": {
+        "kinds": [
+          "gaming",
+          "place"
+        ],
+        "visitor_modes": [
+          "experience",
+          "persuade"
+        ]
+      },
+      "scale_note": "Grenze h1 72px at -0.02em, never under 36px; Mukta body 16px, leading 1.5.",
+      "needs_a_reason": false,
+      "notes": "A roman with blackletter bones, for a dark fantasy game or a board-game café; headings only."
+    },
+    {
+      "id": "saira-condensed-piazzolla",
+      "display": {
+        "family": "Saira Condensed",
+        "classification": "condensed sans",
+        "licence": "OFL-1.1",
+        "weights": [
+          500,
+          600
+        ]
+      },
+      "text": {
+        "family": "Piazzolla",
+        "classification": "contemporary serif",
+        "licence": "OFL-1.1",
+        "weights": [
+          400,
+          500
+        ]
+      },
+      "single_family": false,
+      "mood": "aerial, compact, precise",
+      "fits": {
+        "kinds": [
+          "hardware",
+          "service"
+        ],
+        "visitor_modes": [
+          "persuade",
+          "read"
+        ]
+      },
+      "scale_note": "Condensed h1 72px at -0.015em; Piazzolla body 16px; flight times and ranges in tabular numerals.",
+      "needs_a_reason": false,
+      "notes": "For drone, survey or mapping hardware and the services built on it; Piazzolla packs long specifications into little space."
+    }
+  ]
+}
